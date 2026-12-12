@@ -448,6 +448,24 @@
     ],
     "status": "ok"
   },
+  "congress_bills": {
+    "name": "Congress.gov bill data (bills, actions, cosponsors, CRS summaries)",
+    "publisher": "Library of Congress",
+    "url": "https://api.congress.gov/",
+    "download_url": "https://api.congress.gov/v3/bill/119",
+    "vintage": "119th Congress, pulled 2026-12-12",
+    "retrieved": "2026-12-12",
+    "citation": "Library of Congress. Congress.gov API, bill data for the 119th Congress. https://api.congress.gov/. Accessed 2026-12-12.",
+    "script": "scripts/fetch_congress_bills.py",
+    "outputs": [
+      "data/clean/ks/congress_bills.csv",
+      "data/clean/ks/congress_bills.json",
+      "data/clean/tn/congress_bills.csv",
+      "data/clean/tn/congress_bills.json"
+    ],
+    "status": "ok",
+    "notes": "Bills are matched to lab levers by title keywords (LEVERS) plus a pinned list. Stage is derived from the action history. Home delegation counts use the state's own members only."
+  },
   "ers_ruca_2020_tract": {
     "name": "Rural-Urban Commuting Area Codes, 2020 (census tracts)",
     "publisher": "USDA Economic Research Service",
