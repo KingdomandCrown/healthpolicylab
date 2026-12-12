@@ -37,6 +37,8 @@ HOSTS = {
     "www.medicaid.gov": "https://www.medicaid.gov/medicaid/managed-care/index.html",
     "meps.ahrq.gov": "https://meps.ahrq.gov/data_stats/summ_tables/insr/state/series_2/2024/tiic1.htm",
     "datatools.ahrq.gov": "https://datatools.ahrq.gov/meps-ic",
+    "d7k0rj9u1dp84.cloudfront.net": "https://d7k0rj9u1dp84.cloudfront.net/non_aso_directory.json",  # BCBST TiC directory
+    "download.medicaid.gov": "https://download.medicaid.gov/data/",
 }
 # Hosts whose root answers 403 to scripts but whose real files download (signed TiC links, tn.gov with a browser agent)
 ROOT_403_OK = {"bcbsks.mrf.bcbs.com", "mrf.secure.bcbsks.com"}

@@ -1,15 +1,21 @@
 {
   "ahrq_meps_ic_state": {
-    "name": "MEPS Insurance Component State Tables, Series II (private sector)",
+    "name": "MEPS Insurance Component State Tables, Table II (private sector by firm size)",
     "publisher": "Agency for Healthcare Research and Quality",
-    "url": "https://meps.ahrq.gov/mepsweb/data_stats/quick_tables_search.jsp?component=2&subcomponent=2",
-    "vintage": "2015-2025 (planned)",
+    "url": "https://meps.ahrq.gov/mepsweb/data_stats/state_tables.jsp",
+    "download_url": "https://meps.ahrq.gov/mepsweb/data_stats/summ_tables/insr/excel/",
+    "vintage": "1996-2025 (no 2007 survey)",
     "retrieved": "2026-12-12",
-    "citation": "Agency for Healthcare Research and Quality. Medical Expenditure Panel Survey Insurance Component, State Tables Series II.",
+    "citation": "Agency for Healthcare Research and Quality. Medical Expenditure Panel Survey Insurance Component, State Tables (Table II), 1996-2025. meps.ahrq.gov. https://meps.ahrq.gov/mepsweb/data_stats/state_tables.jsp. Accessed 2026-12-12.",
     "script": "scripts/fetch_meps_ic.py",
-    "outputs": [],
-    "status": "blocked",
-    "notes": "Not yet pulled: meps.ahrq.gov is blocked by the environment's network policy (Dec 12, 2026)."
+    "outputs": [
+      "data/clean/ks/meps_ic_premiums.csv",
+      "data/clean/ks/meps_ic_state_tables.csv",
+      "data/clean/tn/meps_ic_premiums.csv",
+      "data/clean/tn/meps_ic_state_tables.csv"
+    ],
+    "status": "ok",
+    "notes": "Private-sector establishments. Nominal dollars. Percent values stored as fractions. '*' flag = AHRQ relative standard error warning. Pooled 3-year files are in the state_tables file only."
   },
   "bcbsks_tic_in_network": {
     "name": "Blue Cross and Blue Shield of Kansas Transparency in Coverage in-network rate files",
@@ -38,7 +44,7 @@
     "script": "scripts/fetch_bcbs_tic.py",
     "outputs": [],
     "status": "blocked",
-    "notes": "Not yet pulled: www.bcbst.com is blocked; the in-network files may sit on a second host named in its table of contents."
+    "notes": "Not yet pulled. www.bcbst.com/tcr is reachable, but its ASO and non-ASO directory files are on d7k0rj9u1dp84.cloudfront.net, which the environment blocks; the in-network files may sit on further hosts listed there."
   },
   "cdc_places_county": {
     "name": "PLACES: Local Data for Better Health, County Data, 2025 release",
@@ -105,6 +111,21 @@
     ],
     "status": "ok",
     "notes": "ZCTAs are assigned to a state by ZIP3 prefix; a few border ZCTAs may straddle states."
+  },
+  "cms64_fmr": {
+    "name": "Medicaid Financial Management Report (CMS-64 net expenditures)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes",
+    "vintage": "FY2014-FY2025",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Medicaid Financial Management Reports, FY 2014-2025 (Expenditure Reports From MBES/CBES). www.medicaid.gov. https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms64_fmr.py",
+    "outputs": [
+      "data/clean/ks/cms64_fmr.csv",
+      "data/clean/tn/cms64_fmr.csv"
+    ],
+    "status": "ok",
+    "notes": "Net of collections. Federal fiscal years. MCO capitation is the 'Medicaid - MCO' line."
   },
   "cms_compare_complications_deaths": {
     "name": "Care Compare: Complications and Deaths - Hospital",
@@ -660,22 +681,85 @@
     "vintage": "planned",
     "retrieved": "2026-12-12",
     "citation": "Kansas Department of Health and Environment. KanCare reports. https://www.kancare.ks.gov/.",
-    "script": "scripts/fetch_tenncare_actuarial.py",
+    "script": "scripts/fetch_cms64_fmr.py",
     "outputs": [],
     "status": "blocked",
-    "notes": "Not yet pulled: www.kancare.ks.gov and www.kdhe.ks.gov are blocked (kancare.ks.gov and kdheks.gov redirect there). Kansas does not post MCO rate certifications; a KORA request is the route for rate-cell detail."
+    "notes": "Not pulled. www.kancare.ks.gov and www.kdhe.ks.gov are allowed by the network but the sites answer 403 to scripted downloads. KanCare MCO capitation by year is covered from CMS-64 (cms64_fmr) and MCO enrollment from data.medicaid.gov. Kansas does not post MCO rate certifications; a KORA request is the route for rate-cell detail."
   },
-  "medicaid_gov_managed_care": {
-    "name": "Medicaid managed care enrollment and T-MSIS-based data (data.medicaid.gov); managed care rate review",
-    "publisher": "Centers for Medicare & Medicaid Services",
-    "url": "https://data.medicaid.gov/",
-    "vintage": "planned",
+  "medicaid_gov_applications_enrollment": {
+    "name": "State Medicaid and CHIP Applications, Eligibility Determinations, and Enrollment Data",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/6165f45b-ca93-5bb5-9d06-db29c692a360/0",
+    "vintage": "latest release on data.medicaid.gov",
     "retrieved": "2026-12-12",
-    "citation": "Centers for Medicare & Medicaid Services. data.medicaid.gov.",
-    "script": "scripts/fetch_tenncare_actuarial.py",
-    "outputs": [],
-    "status": "blocked",
-    "notes": "Not yet pulled: data.medicaid.gov and www.medicaid.gov are blocked. CMS does not publish state rate certifications; T-MSIS (TAF) research files require a DUA."
+    "citation": "Centers for Medicare & Medicaid Services. State Medicaid and CHIP Applications, Eligibility Determinations, and Enrollment Data. data.medicaid.gov. https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_applications_enrollment.csv",
+      "data/clean/tn/medicaid_gov_applications_enrollment.csv"
+    ],
+    "status": "ok"
+  },
+  "medicaid_gov_mc_enrollment_by_plan": {
+    "name": "Managed Care Enrollment by Program and Plan",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/0bef7b8a-c663-5b14-9a46-0b5c2b86b0fe",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/0bef7b8a-c663-5b14-9a46-0b5c2b86b0fe/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Managed Care Enrollment by Program and Plan. data.medicaid.gov. https://data.medicaid.gov/dataset/0bef7b8a-c663-5b14-9a46-0b5c2b86b0fe. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_mc_enrollment_by_plan.csv",
+      "data/clean/tn/medicaid_gov_mc_enrollment_by_plan.csv"
+    ],
+    "status": "ok"
+  },
+  "medicaid_gov_mc_enrollment_summary": {
+    "name": "Managed Care Enrollment Summary",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/52ed908b-0cb8-5dd2-846d-99d4af12b369",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/52ed908b-0cb8-5dd2-846d-99d4af12b369/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Managed Care Enrollment Summary. data.medicaid.gov. https://data.medicaid.gov/dataset/52ed908b-0cb8-5dd2-846d-99d4af12b369. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_mc_enrollment_summary.csv",
+      "data/clean/tn/medicaid_gov_mc_enrollment_summary.csv"
+    ],
+    "status": "ok"
+  },
+  "medicaid_gov_mc_programs": {
+    "name": "Managed Care Programs by State",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/0e112ea8-8e8e-5dee-a7e2-7ed551c3baa4",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/0e112ea8-8e8e-5dee-a7e2-7ed551c3baa4/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Managed Care Programs by State. data.medicaid.gov. https://data.medicaid.gov/dataset/0e112ea8-8e8e-5dee-a7e2-7ed551c3baa4. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_mc_programs.csv",
+      "data/clean/tn/medicaid_gov_mc_programs.csv"
+    ],
+    "status": "ok"
+  },
+  "medicaid_gov_mc_share": {
+    "name": "Share of Medicaid Enrollees in Managed Care",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/79692ea5-21e1-56bf-8149-97d437120c4b",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/79692ea5-21e1-56bf-8149-97d437120c4b/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Share of Medicaid Enrollees in Managed Care. data.medicaid.gov. https://data.medicaid.gov/dataset/79692ea5-21e1-56bf-8149-97d437120c4b. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_mc_share.csv",
+      "data/clean/tn/medicaid_gov_mc_share.csv"
+    ],
+    "status": "ok"
   },
   "nppes": {
     "name": "NPPES NPI Registry Data Dissemination (monthly full file)",

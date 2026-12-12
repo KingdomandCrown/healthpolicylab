@@ -1,0 +1,9 @@
+state,notes,total_medicaid_enrollees,total_medicaid_enrollment_in_any_type_of_managed_care,medicaid_enrollment_in_comprehensive_managed_care,medicaid_newly_eligible_adults_enrolled_in_comprehensive_mcos,year
+Tennessee,,"1,522,658","1,409,555","1,409,555",0,2017
+Tennessee,,"1,510,045","1,386,664","1,386,664",0,2018
+Tennessee,,"1,565,485","1,437,688","1,437,688",0,2019
+Tennessee,,"1,582,708","1,464,590","1,464,590",0,2020
+Tennessee,,"1,717,984","1,596,482","1,596,482",0,2021
+Tennessee,,"1,817,119","1,697,632","1,697,632",0,2022
+Tennessee,"Tennessee’s 2023 data submission indicated that they were unable to provide an unduplicated count of enrollees in comprehensive MCO programs. Because Tennessee operates a comprehensive MCO program and a PACE program, their reported “Total Medicaid Enrollment in Any Type of Managed Care” was used to populate “Medicaid Enrollment in Comprehensive Managed Care” in Table 1. ","1,887,683","1,771,460","1,771,460", -- ,2023
+Tennessee,"Tennessee's 2024 data submission indicated that they were unable to provide an unduplicated count of enrollees in comprehensive MCO programs. Because Tennessee operates a comprehensive MCO program and a PACE program, their reported ""Total Medicaid Enrollment in Any Type of Managed Care"" was used to populate ""Medicaid Enrollment in Comprehensive Managed Care"" in Table 1.","1,526,625","1,436,583","1,436,583",--,2024

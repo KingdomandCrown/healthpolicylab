@@ -80,8 +80,8 @@
     "tested": "2026-12-12"
   },
   "www.bcbst.com": {
-    "status": "blocked",
-    "http": null,
+    "status": "ok",
+    "http": 200,
     "tested": "2026-12-12"
   },
   "www.tn.gov": {
@@ -90,31 +90,41 @@
     "tested": "2026-12-12"
   },
   "www.kancare.ks.gov": {
-    "status": "blocked",
-    "http": null,
+    "status": "site_refused",
+    "http": 403,
     "tested": "2026-12-12"
   },
   "www.kdhe.ks.gov": {
-    "status": "blocked",
-    "http": null,
+    "status": "site_refused",
+    "http": 403,
     "tested": "2026-12-12"
   },
   "data.medicaid.gov": {
-    "status": "blocked",
-    "http": null,
+    "status": "ok",
+    "http": 200,
     "tested": "2026-12-12"
   },
   "www.medicaid.gov": {
-    "status": "blocked",
-    "http": null,
+    "status": "ok",
+    "http": 404,
     "tested": "2026-12-12"
   },
   "meps.ahrq.gov": {
+    "status": "ok",
+    "http": 404,
+    "tested": "2026-12-12"
+  },
+  "datatools.ahrq.gov": {
+    "status": "ok",
+    "http": 301,
+    "tested": "2026-12-12"
+  },
+  "d7k0rj9u1dp84.cloudfront.net": {
     "status": "blocked",
     "http": null,
     "tested": "2026-12-12"
   },
-  "datatools.ahrq.gov": {
+  "download.medicaid.gov": {
     "status": "blocked",
     "http": null,
     "tested": "2026-12-12"

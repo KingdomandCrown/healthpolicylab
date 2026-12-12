@@ -1,0 +1,43 @@
+state,notes,program_name,plan_name,geographic_region,medicaidonly_enrollment,dual_enrollment,total_enrollment,year,parent_organization
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),Amerigroup,Statewide,"371,379","41,677","413,056",2019,Amerigroup
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),DentaQuest USA Insurance Company,Statewide,"844,663",371,"845,034",2019,DentaQuest USA Insurance Company
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),Magellan Health Services,Statewide,"1,290,689",371,"1,291,060",2019,Magellan Health Services
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),UnitedHealthcare Community Plan,Statewide,"378,655","50,223","428,878",2019,UnitedHealth Group
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),Volunteer State Health Plan (BlueCare),Statewide,"474,286","51,885","526,171",2019,Blue Cross Blue Shield Association
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),Volunteer State Health Plan (TennCare Select),Statewide,"66,369","2,928","69,297",2019,Blue Cross Blue Shield Association
+Tennessee,,Program of All-Inclusive Care for the Elderly (Program of All-inclusive Care for the Elderly (PACE)),Alexian Brothers Community Services,Hamilton County,16,269,285,2019,Alexian Brothers Community Services
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),Amerigroup,Statewide,"381,877","47,133","429,010",2020,Amerigroup
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),DentaQuest USA Insurance Company,Statewide,"861,653",364,"862,017",2020,DentaQuest USA Insurance Company
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),OptumRx,Statewide,"1,311,865",364,"1,312,229",2020,"OptumRx Holdings, LLC"
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),UnitedHealthcare Community Plan,Statewide,"382,376","50,028","432,404",2020,UnitedHealth Group
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),Volunteer State Health Plan (BlueCare),Statewide,"486,621","52,489","539,110",2020,Blue Cross Blue Shield Association
+Tennessee,,TennCare II (Comprehensive MCO + MLTSS),Volunteer State Health Plan (TennCare Select),Statewide,"60,990","2,802","63,792",2020,Blue Cross Blue Shield Association
+Tennessee,,Program of All-Inclusive Care for the Elderly (Program of All-inclusive Care for the Elderly (PACE)),Alexian Brothers Community Services,Hamilton County,13,260,273,2020,Alexian Brothers Community Services
+Tennessee,,TennCare III (Comprehensive MCO + MLTSS),Amerigroup,Statewide,"426,169","50,372","476,541",2021,Amerigroup
+Tennessee,,TennCare III (Comprehensive MCO + MLTSS),DentaQuest USA Insurance Company,Statewide,"928,957",420,"929,377",2021,DentaQuest USA Insurance Company
+Tennessee,,TennCare III (Comprehensive MCO + MLTSS),OptumRx,Statewide,"1,438,179",420,"1,438,599",2021,"OptumRx Holdings, LLC"
+Tennessee,,TennCare III (Comprehensive MCO + MLTSS),UnitedHealthcare Community Plan,Statewide,"425,863","51,153","477,016",2021,UnitedHealth Group
+Tennessee,,TennCare III (Comprehensive MCO + MLTSS),Volunteer State Health Plan (BlueCare),Statewide,"537,282","53,640","590,922",2021,Blue Cross Blue Shield Association
+Tennessee,,TennCare III (Comprehensive MCO + MLTSS),Volunteer State Health Plan (TennCare Select),Statewide,"48,862","2,870","51,732",2021,Blue Cross Blue Shield Association
+Tennessee,,Program of All-Inclusive Care for the Elderly (Program of All-inclusive Care for the Elderly (PACE)),Alexian Brothers Community Services,Hamilton county,16,255,271,2021,Alexian Brothers Community Services
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Amerigroup,Statewide,"453,931",53805,"507,736",2022,Amerigroup
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),DentaQuest USA Insurance Company,Statewide,"1,009,736",590,"1,010,326",2022,DentaQuest USA Insurance Company
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),OptumRx,Statewide,"1,530,543",409,"1,530,952",2022,"OptumRx Holdings, LLC"
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),UnitedHealthcare Community Plan,Statewide,"454,218",54042,"508,260",2022,UnitedHealth Group
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Volunteer State Health Plan (BlueCare),Statewide,"572,469",55832,"628,301",2022,Blue Cross Blue Shield Association
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Volunteer State Health Plan (TennCare Select),Statewide,"49,925",3124,"53,049",2022,Blue Cross Blue Shield Association
+Tennessee,--,Program of All-Inclusive Care for the Elderly (PACE),Alexian Brothers Community Services,Hamilton County,13,273,286,2022,Alexian Brothers Community Services
+Tennessee,--,Program of All-Inclusive Care for the Elderly (PACE),Alexian Brothers Community Services,Hamilton County,12,272,284,2023,Alexian Brothers Community Services
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Amerigroup,Statewide,"474,246","57,440","531,686",2023,Amerigroup
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),DentaQuest USA Insurance Company,Statewide,"1,588,976","176,036","1,765,012",2023,DentaQuest USA Insurance Company
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),OptumRx,Statewide,"1,594,375",524,"1,594,899",2023,"OptumRx Holdings, LLC"
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),UnitedHealthcare Community Plan,Statewide,"474,262","57,331","531,593",2023,UnitedHealth Group
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Volunteer State Health Plan (BlueCare),Statewide,"595,925","58,680","654,605",2023,Blue Cross Blue Shield Association
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Volunteer State Health Plan (TennCare Select),Statewide,"49,942","3,350","53,292",2023,Blue Cross Blue Shield Association
+Tennessee,--,Program of All-Inclusive Care for the Elderly (PACE),Alexian Brothers Community Services,Hamilton County,14,256,270,2024,Alexian Brothers Community Services
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),DentaQuest USA Insurance Company,Statewide,"1,272,319","161,478","1,433,797",2024,DentaQuest USA Insurance Company
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),OptumRx,Statewide,"1,274,352",753,"1,275,105",2024,"OptumRx Holdings, LLC"
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),UnitedHealthcare Community Plan,Statewide,"377,335","52,170","429,505",2024,UnitedHealth Group
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Volunteer State Health Plan (BlueCare),Statewide,"488,558","53,343","541,901",2024,Blue Cross Blue Shield Association
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Volunteer State Health Plan (TennCare Select),Statewide,"31,572","4,104","35,676",2024,Blue Cross Blue Shield Association
+Tennessee,--,TennCare III (Comprehensive MCO + MLTSS),Wellpoint,Statewide,"376,887","52,344","429,231",2024,Elevance Health

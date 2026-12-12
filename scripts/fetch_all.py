@@ -26,6 +26,8 @@ ORDER = [
     ("payment_rates", ["fetch_cms_payment_rates.py"]),
     ("tenncare", ["fetch_tenncare_actuarial.py"]),
     ("meps_ic", ["fetch_meps_ic.py"]),
+    ("medicaid_gov", ["fetch_medicaid_gov.py"]),
+    ("cms64_fmr", ["fetch_cms64_fmr.py"]),
     # TiC files need signed links: run fetch_bcbs_tic.py by hand with --urls or --toc
 ]
 
