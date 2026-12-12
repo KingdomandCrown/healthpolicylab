@@ -23,6 +23,10 @@ ORDER = [
     ("places", ["fetch_cdc_places.py"]),
     ("census", ["fetch_census_acs.py"]),
     ("nppes", ["fetch_nppes.py"]),
+    ("meps_ic", ["fetch_meps_ic.py"]),
+    ("affordability", ["fetch_affordability.py"]),
+    ("afford_build", ["build_affordability.py"]),
+    ("afford_js", ["build_afford_js.py"]),
 ]
 
 
