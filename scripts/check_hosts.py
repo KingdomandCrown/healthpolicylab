@@ -26,12 +26,26 @@ HOSTS = {
     "api.stlouisfed.org": "https://api.stlouisfed.org/fred/series?series_id=GDP",
     "apps.bea.gov": "https://apps.bea.gov/api/data",
     "api.congress.gov": "https://api.congress.gov/",
+    # Added Dec 2026 for rate and premium data
+    "bcbsks.mrf.bcbs.com": "https://bcbsks.mrf.bcbs.com/",
+    "mrf.secure.bcbsks.com": "https://mrf.secure.bcbsks.com/",
+    "www.bcbst.com": "https://www.bcbst.com/tcr",
+    "www.tn.gov": "https://www.tn.gov/tenncare/information-statistics/actuarial-report.html",
+    "www.kancare.ks.gov": "https://www.kancare.ks.gov/",
+    "www.kdhe.ks.gov": "https://www.kdhe.ks.gov/",
+    "data.medicaid.gov": "https://data.medicaid.gov/api/1/metastore/schemas/dataset/items?show-reference-ids=false",
+    "www.medicaid.gov": "https://www.medicaid.gov/medicaid/managed-care/index.html",
+    "meps.ahrq.gov": "https://meps.ahrq.gov/data_stats/summ_tables/insr/state/series_2/2024/tiic1.htm",
+    "datatools.ahrq.gov": "https://datatools.ahrq.gov/meps-ic",
 }
+# Hosts whose root answers 403 to scripts but whose real files download (signed TiC links, tn.gov with a browser agent)
+ROOT_403_OK = {"bcbsks.mrf.bcbs.com", "mrf.secure.bcbsks.com"}
 
 
 def check(url):
     try:
-        r = SESSION.get(url, timeout=30, stream=True, allow_redirects=False)
+        r = SESSION.get(url, timeout=30, stream=True, allow_redirects=False,
+                        headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120"} if "tn.gov" in url else None)
         r.close()
         if r.status_code == 403:
             return "site_refused", r.status_code
@@ -46,6 +60,8 @@ def main():
     res = {}
     for host, url in HOSTS.items():
         st, code = check(url)
+        if st == "site_refused" and host in ROOT_403_OK:
+            st = "ok (root 403; signed file links work)"
         res[host] = {"status": st, "http": code, "tested": TODAY}
         log(f"  {st:13s} {host}")
     (DATA / "host_check.json").write_text(json.dumps(res, indent=2) + "\n")

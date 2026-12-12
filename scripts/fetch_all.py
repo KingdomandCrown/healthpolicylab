@@ -23,6 +23,10 @@ ORDER = [
     ("places", ["fetch_cdc_places.py"]),
     ("census", ["fetch_census_acs.py"]),
     ("nppes", ["fetch_nppes.py"]),
+    ("payment_rates", ["fetch_cms_payment_rates.py"]),
+    ("tenncare", ["fetch_tenncare_actuarial.py"]),
+    ("meps_ic", ["fetch_meps_ic.py"]),
+    # TiC files need signed links: run fetch_bcbs_tic.py by hand with --urls or --toc
 ]
 
 

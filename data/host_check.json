@@ -10,8 +10,8 @@
     "tested": "2026-12-12"
   },
   "downloads.cms.gov": {
-    "status": "blocked",
-    "http": null,
+    "status": "ok",
+    "http": 404,
     "tested": "2026-12-12"
   },
   "www.cms.gov": {
@@ -67,6 +67,56 @@
   "api.congress.gov": {
     "status": "ok",
     "http": 200,
+    "tested": "2026-12-12"
+  },
+  "bcbsks.mrf.bcbs.com": {
+    "status": "ok (root 403; signed file links work)",
+    "http": 403,
+    "tested": "2026-12-12"
+  },
+  "mrf.secure.bcbsks.com": {
+    "status": "ok (root 403; signed file links work)",
+    "http": 403,
+    "tested": "2026-12-12"
+  },
+  "www.bcbst.com": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-12"
+  },
+  "www.tn.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "www.kancare.ks.gov": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-12"
+  },
+  "www.kdhe.ks.gov": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-12"
+  },
+  "data.medicaid.gov": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-12"
+  },
+  "www.medicaid.gov": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-12"
+  },
+  "meps.ahrq.gov": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-12"
+  },
+  "datatools.ahrq.gov": {
+    "status": "blocked",
+    "http": null,
     "tested": "2026-12-12"
   }
 }

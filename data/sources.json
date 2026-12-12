@@ -1,4 +1,45 @@
 {
+  "ahrq_meps_ic_state": {
+    "name": "MEPS Insurance Component State Tables, Series II (private sector)",
+    "publisher": "Agency for Healthcare Research and Quality",
+    "url": "https://meps.ahrq.gov/mepsweb/data_stats/quick_tables_search.jsp?component=2&subcomponent=2",
+    "vintage": "2015-2025 (planned)",
+    "retrieved": "2026-12-12",
+    "citation": "Agency for Healthcare Research and Quality. Medical Expenditure Panel Survey Insurance Component, State Tables Series II.",
+    "script": "scripts/fetch_meps_ic.py",
+    "outputs": [],
+    "status": "blocked",
+    "notes": "Not yet pulled: meps.ahrq.gov is blocked by the environment's network policy (Dec 12, 2026)."
+  },
+  "bcbsks_tic_in_network": {
+    "name": "Blue Cross and Blue Shield of Kansas Transparency in Coverage in-network rate files",
+    "publisher": "Blue Cross and Blue Shield of Kansas",
+    "url": "https://www.bcbsks.com/machine-readable-files",
+    "vintage": "2026-12 release; networks 150_20D0, 150_20B0, 150_20K0, 150_20L0",
+    "retrieved": "2026-12-12",
+    "citation": "Blue Cross and Blue Shield of Kansas. Transparency in Coverage machine-readable in-network rate files (2026-12; 150_20D0, 150_20B0, 150_20K0, 150_20L0). https://www.bcbsks.com/machine-readable-files. Accessed 2026-12-12.",
+    "script": "scripts/fetch_bcbs_tic.py",
+    "outputs": [
+      "data/clean/ks/bcbs_tic_drg_rates.csv",
+      "data/clean/ks/bcbs_tic_hospital_ratios.csv",
+      "data/clean/ks/bcbs_tic_opps_rates.csv",
+      "data/clean/ks/bcbs_tic_service_rates.csv"
+    ],
+    "status": "ok",
+    "notes": "Institutional rates only, for hospitals in this state's CMS enrollment file. Inpatient ratio: top 60 MS-DRGs weighted by 2024 state Medicare discharges, vs FY2026 IPPS simulated payment. Outpatient ratio: median over all separately paid OPPS codes (SI S,T,V,Q1,Q3,J2) with a dollar rate; C-APC ratio: top 40 APCs weighted by 2024 state Medicare OPPS payment; APC price = median negotiated $ across its HCPCS codes, vs CY2026 OPPS rate wage-adjusted. Percent-of-charge contracts are counted but not priced. Signed file links expire monthly and are not stored."
+  },
+  "bcbst_tic_in_network": {
+    "name": "BlueCross BlueShield of Tennessee Transparency in Coverage in-network rate files",
+    "publisher": "BlueCross BlueShield of Tennessee",
+    "url": "https://www.bcbst.com/tcr",
+    "vintage": "planned",
+    "retrieved": "2026-12-12",
+    "citation": "BlueCross BlueShield of Tennessee. Transparency in Coverage machine-readable files. https://www.bcbst.com/tcr.",
+    "script": "scripts/fetch_bcbs_tic.py",
+    "outputs": [],
+    "status": "blocked",
+    "notes": "Not yet pulled: www.bcbst.com is blocked; the in-network files may sit on a second host named in its table of contents."
+  },
   "cdc_places_county": {
     "name": "PLACES: Local Data for Better Health, County Data, 2025 release",
     "publisher": "Centers for Disease Control and Prevention",
@@ -401,6 +442,38 @@
     "status": "ok",
     "notes": "MS-DRG level; CMS suppresses DRGs with fewer than 11 discharges at a hospital."
   },
+  "cms_ipps_fy2026_final": {
+    "name": "FY 2026 IPPS Final Rule: Table 5, Tables 2-3, Impact File",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page",
+    "download_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-5.zip",
+    "vintage": "FY 2026 final rule (CMS-1833-F)",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. FY 2026 IPPS Final Rule (CMS-1833-F) Tables 2, 3, 5 and Impact File. www.cms.gov. https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_payment_rates.py",
+    "outputs": [
+      "data/clean/ks/medicare_hospital_factors.csv",
+      "data/clean/tn/medicare_hospital_factors.csv",
+      "data/reference/ipps_drg_weights.csv"
+    ],
+    "status": "ok",
+    "notes": "Simulated Medicare per DRG = weight x (operating std x (labor share x WI + non-labor) x (1 + IME + 0.25 x operating DSH) + capital std x WI^0.6848). No outliers, UCP, or quality adjustments. CAHs priced as if paid under IPPS/OPPS (RAND convention)."
+  },
+  "cms_opps_addendum_b": {
+    "name": "OPPS Addendum B (October 2026)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates/october-2026-addendum-b",
+    "download_url": "https://www.cms.gov/files/zip/October-2026-OPPS-Addendum-B.zip",
+    "vintage": "CY 2026, october-2026 quarterly update",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Addendum B: OPPS Payment by HCPCS Code for CY 2026 (October 2026 update). www.cms.gov. https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates/october-2026-addendum-b. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_payment_rates.py",
+    "outputs": [
+      "data/reference/opps_addendum_b.csv"
+    ],
+    "status": "ok",
+    "notes": "National unadjusted OPPS rates. Wage-adjust with 60% labor share. CPT codes copyright AMA."
+  },
   "cms_outpatient_by_provider_service": {
     "name": "Medicare Outpatient Hospitals - by Provider and Service",
     "publisher": "Centers for Medicare & Medicaid Services",
@@ -580,6 +653,30 @@
     "status": "ok",
     "notes": "State column used: Primary State Abbreviation."
   },
+  "kancare_capitation": {
+    "name": "KanCare capitation, MCO financial and encounter reports (KDHE Medical Assistance Report, KanCare quarterly reports)",
+    "publisher": "Kansas Department of Health and Environment",
+    "url": "https://www.kancare.ks.gov/",
+    "vintage": "planned",
+    "retrieved": "2026-12-12",
+    "citation": "Kansas Department of Health and Environment. KanCare reports. https://www.kancare.ks.gov/.",
+    "script": "scripts/fetch_tenncare_actuarial.py",
+    "outputs": [],
+    "status": "blocked",
+    "notes": "Not yet pulled: www.kancare.ks.gov and www.kdhe.ks.gov are blocked (kancare.ks.gov and kdheks.gov redirect there). Kansas does not post MCO rate certifications; a KORA request is the route for rate-cell detail."
+  },
+  "medicaid_gov_managed_care": {
+    "name": "Medicaid managed care enrollment and T-MSIS-based data (data.medicaid.gov); managed care rate review",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.medicaid.gov/",
+    "vintage": "planned",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. data.medicaid.gov.",
+    "script": "scripts/fetch_tenncare_actuarial.py",
+    "outputs": [],
+    "status": "blocked",
+    "notes": "Not yet pulled: data.medicaid.gov and www.medicaid.gov are blocked. CMS does not publish state rate certifications; T-MSIS (TAF) research files require a DUA."
+  },
   "nppes": {
     "name": "NPPES NPI Registry Data Dissemination (monthly full file)",
     "publisher": "Centers for Medicare & Medicaid Services",
@@ -597,5 +694,35 @@
     ],
     "status": "ok",
     "notes": "Filtered on practice-location state. Deactivated NPIs keep a deactivation date."
+  },
+  "posted_op_ratios_ks": {
+    "name": "Kansas hospital posted outpatient rates vs Medicare OPPS",
+    "publisher": "Hospitals' price transparency files (45 CFR 180), compiled by the lab",
+    "url": "https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency",
+    "vintage": "Hospital standard-charge files as compiled in the lab, 2026",
+    "retrieved": "2026-12-12",
+    "citation": "Kansas hospitals' standard-charge files (hospital price transparency), compiled by the Health Policy Lab; Medicare yardstick CY 2026 OPPS Addendum B. Accessed 2026-12-12.",
+    "script": "scripts/build_posted_op_ratios.py",
+    "outputs": [
+      "data/clean/ks/posted_op_ratios_by_payer.csv",
+      "data/clean/ks/posted_op_ratios_statewide.csv"
+    ],
+    "status": "ok",
+    "notes": "Separately paid OPPS codes only (SI S,T,V,Q1,Q3,J2). Hospitals with at least 5 priced codes in the statewide table."
+  },
+  "tenncare_actuarial_review": {
+    "name": "Actuarial Review of the TennCare and TennCare Partners Programs",
+    "publisher": "Guidehouse for the Tennessee Division of TennCare",
+    "url": "https://www.tn.gov/tenncare/information-statistics/actuarial-report.html",
+    "download_url": "https://www.tn.gov/content/dam/tn/tenncare/documents/actuarial26.pdf",
+    "vintage": "FY21-FY26 reports",
+    "retrieved": "2026-12-12",
+    "citation": "Guidehouse. Actuarial Review of the TennCare and TennCare Partners Programs, FY 2021-FY 2026. Tennessee Division of TennCare. https://www.tn.gov/tenncare/information-statistics/actuarial-report.html. Accessed 2026-12-12.",
+    "script": "scripts/fetch_tenncare_actuarial.py",
+    "outputs": [
+      "data/clean/tn/tenncare_actuarial_pmpm.csv"
+    ],
+    "status": "ok",
+    "notes": "At-risk MCO costs = capitation rates in effect by rate cell x enrollment. Excludes CHIP in the expenditure tables, and excludes add-on and separate-payment-term directed payments unless the table says so."
   }
 }
