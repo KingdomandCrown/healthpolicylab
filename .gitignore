@@ -1,0 +1,9 @@
+# Raw downloads are large and reproducible: never commit them
+data/raw/
+# Secrets
+.env
+*.key
+# Python
+__pycache__/
+*.pyc
+.venv/
