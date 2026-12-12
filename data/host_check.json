@@ -1,0 +1,72 @@
+{
+  "data.cms.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "download.cms.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "downloads.cms.gov": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-12"
+  },
+  "www.cms.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "npiregistry.cms.hhs.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "data.hrsa.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "www.ers.usda.gov": {
+    "status": "site_refused",
+    "http": 403,
+    "tested": "2026-12-12"
+  },
+  "data.cdc.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "api.census.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "www2.census.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "api.bls.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "api.stlouisfed.org": {
+    "status": "ok",
+    "http": 400,
+    "tested": "2026-12-12"
+  },
+  "apps.bea.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  },
+  "api.congress.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-12"
+  }
+}
