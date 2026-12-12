@@ -3,8 +3,11 @@
 Kansas:    Blue Cross and Blue Shield of Kansas (BCBSKS), home-plan code 150 networks
            (20D0 Traditional, 20B0 Blue Choice, 20K0 Solutions Cap, 20L0 Solutions Choice).
            Files on bcbsks.mrf.bcbs.com; table of contents on mrf.secure.bcbsks.com.
-Tennessee: BlueCross BlueShield of Tennessee (BCBST). Landing page www.bcbst.com/tcr; the file host
-           must be allowed before this runs (see data/host_check.json).
+Tennessee: BlueCross BlueShield of Tennessee (BCBST), home-plan code 890 networks (58A0, 58B0, 58M0, 58Q0).
+           Landing page www.bcbst.com/tcr links a non-ASO directory on d7k0rj9u1dp84.cloudfront.net, which
+           names the table of contents; the 890 files are split into many single-line JSON parts on the same
+           CloudFront host. (The other files in that TOC, on bcbstn.mrf.bcbs.com, are other Blue plans'
+           BlueCard networks and are not used, so no Kansas BCBSKS file can enter a Tennessee run.)
 
 The in-network links are signed and expire monthly, so they are not stored in the repo. Pass them with
 --urls (a JSON object {file_name: url}) or --toc (the insurer's table-of-contents URL; the script picks
@@ -28,7 +31,7 @@ Raw: data/raw/tic/<state>/ (downloaded files and a full institutional extract, n
 
 Usage:
   python scripts/fetch_bcbs_tic.py --state ks --urls data/raw/tic/ks/urls.json
-  python scripts/fetch_bcbs_tic.py --state tn --toc <BCBST table-of-contents URL> --plans <plan ids>
+  python scripts/fetch_bcbs_tic.py --state tn --toc <TOC URL from d7k0rj9u1dp84.cloudfront.net/non_aso_directory.json>
 """
 from __future__ import annotations
 
@@ -49,10 +52,13 @@ from _common import (DATA, STATES, TODAY, BlockedHost, clean_path, log, raw_dir,
 INSURER = {
     "ks": {"name": "Blue Cross and Blue Shield of Kansas", "short": "BCBSKS", "plans": ["150_20D0", "150_20B0", "150_20K0", "150_20L0"],
            "landing": "https://www.bcbsks.com/machine-readable-files"},
-    "tn": {"name": "BlueCross BlueShield of Tennessee", "short": "BCBST", "plans": [],
+    "tn": {"name": "BlueCross BlueShield of Tennessee", "short": "BCBST",
+           "plans": ["890_58A0", "890_58B0", "890_58M0", "890_58Q0"],
            "landing": "https://www.bcbst.com/tcr"},
 }
-NETWORK_NAMES = {"20D0": "Traditional", "20B0": "Blue Choice", "20K0": "Solutions Cap", "20L0": "Solutions Choice"}
+NETWORK_NAMES = {"20D0": "Traditional", "20B0": "Blue Choice", "20K0": "Solutions Cap", "20L0": "Solutions Choice",
+                 # BCBST home-plan (890) networks; codes from the network_name field in each file
+                 "58A0": "Network S (BS01)", "58B0": "Network P (BP01)", "58M0": "Network E (BE01)", "58Q0": "58Q0"}
 TOP_DRGS = 60
 TOP_APCS = 40
 SERVICES = ["99281", "99282", "99283", "99284", "99285", "70450", "70553", "71046", "71250", "72148",
@@ -62,6 +68,11 @@ SERVICES = ["99281", "99282", "99283", "99284", "99285", "70450", "70553", "7104
 REF = DATA / "reference"
 SEPARATE_SI = {"S", "T", "V", "Q1", "Q3", "J2"}
 ED_CODES = {"99281", "99282", "99283", "99284", "99285"}
+# Fixed outpatient surgery basket priced by both BCBSKS and BCBST: the headline outpatient ratio
+# (sum negotiated / sum wage-adjusted OPPS). Equal-weighting every separately paid code overstates
+# BCBST, which pays hundreds of low-value minor procedures at a flat surgical group floor rate.
+SURG_BASKET = ["19083", "27447", "29827", "29881", "43239", "45378", "45380", "45385", "47562", "49505",
+               "52000", "62323", "64483", "66984", "G0105", "G0121"]
 
 
 # --- inputs ---------------------------------------------------------------------------
@@ -200,6 +211,84 @@ def extract(path: Path, hosp: dict, keep_codes: set[str], raw_out) -> dict:
     return acc
 
 
+def is_line_delimited(path: Path) -> bool:
+    with gzip.open(path, "rt") as f:
+        return f.read(4_000_000).count("\n") > 10
+
+
+ITEM_START = '{"negotiation_arrangement"'
+CODE_RX = re.compile(r'"billing_code_type":"([^"]+)".*?"billing_code":"([^"]+)"')
+
+
+def _part_items(path: Path):
+    """Yield (header_text, None) once, then raw item strings, from a single-line in-network JSON part.
+    Splits on the start of each in_network object instead of building a full parse tree (parts are ~2 GB)."""
+    buf = ""
+    header_done = False
+    with gzip.open(path, "rt") as f:
+        while True:
+            chunk = f.read(1 << 26)
+            if not chunk:
+                break
+            buf += chunk
+            if not header_done:
+                k = buf.find('"in_network":[')
+                if k < 0:
+                    continue
+                yield buf[:k], None
+                buf = buf[k + len('"in_network":['):]
+                header_done = True
+            parts = buf.split(ITEM_START)
+            buf = parts.pop()  # last piece may be incomplete
+            for piece in parts:
+                if piece:
+                    yield None, ITEM_START + piece.rstrip().rstrip(",")
+    if buf.strip():
+        tail = buf.rstrip().rstrip("}").rstrip().rstrip("]").rstrip().rstrip(",")
+        yield None, ITEM_START + tail if not tail.startswith(ITEM_START) else tail
+
+
+def extract_parts(paths: list[Path], hosp: dict, keep_codes: set[str], raw_out) -> dict:
+    """Same output as extract(), for insurers (BCBST) that publish each network as many single-line JSON
+    parts. Each part carries its own provider_references header, read first."""
+    dec = json.JSONDecoder()
+    acc = defaultdict(list)
+    ngroups = 0
+    for path in paths:
+        groups: dict[int, list[str]] = {}
+        for header, item in _part_items(path):
+            if header is not None:
+                k = header.find('"provider_references":[')
+                refs = json.loads(header[k + len('"provider_references":'):].rstrip().rstrip(",")) if k >= 0 else []
+                for g in refs:
+                    ccns = sorted({hosp[str(n)]["ccn"] for pg in g.get("provider_groups", []) for n in pg.get("npi", [])
+                                   if str(n) in hosp})
+                    if ccns:
+                        groups[g["provider_group_id"]] = ccns
+                ngroups += len(groups)
+                continue
+            if '"institutional"' not in item:
+                continue
+            m = CODE_RX.search(item[:800])
+            if not m or (m.group(1) != "MS-DRG" and m.group(2) not in keep_codes):
+                continue
+            it = dec.raw_decode(item)[0]
+            code, ctype = it["billing_code"], it["billing_code_type"]
+            for nr in it.get("negotiated_rates", []):
+                ccns = sorted({c for ref in nr.get("provider_references", []) for c in groups.get(ref, [])})
+                if not ccns:
+                    continue
+                for p in nr["negotiated_prices"]:
+                    if p.get("billing_class") != "institutional":
+                        continue
+                    for c in ccns:
+                        raw_out.writerow([c, ctype, code, p["negotiated_type"], p.get("setting", ""),
+                                          p["negotiated_rate"], "|".join(p.get("billing_code_modifier") or [])])
+                        acc[(c, ctype, code, p["negotiated_type"])].append(float(p["negotiated_rate"]))
+        log(f"    {path.name}: {len(groups):,} hospital provider groups")
+    return acc
+
+
 # --- main ------------------------------------------------------------------------------------
 def main():
     ap = argparse.ArgumentParser()
@@ -207,6 +296,8 @@ def main():
     ap.add_argument("--urls")
     ap.add_argument("--toc")
     ap.add_argument("--plans", nargs="*")
+    ap.add_argument("--from-extract", action="store_true",
+                    help="rebuild ratios from data/raw/tic/<state>/<network>_institutional.csv.gz without downloading")
     a = ap.parse_args()
     st = a.state
     ins = INSURER[st]
@@ -223,18 +314,34 @@ def main():
     apc_codes = {h for h, v in addb.items() if v[0].zfill(4) in top_apc}
     keep = set(addb) | set(SERVICES)
     rd = raw_dir(f"tic/{st}")
-    files = file_list(st, a.urls, a.toc, plans)
+    if a.from_extract:
+        files = {f"{p}_institutional.csv.gz": None for p in plans if (rd / f"{p}_institutional.csv.gz").exists()}
+    else:
+        files = file_list(st, a.urls, a.toc, plans)
 
     drg_rows, apc_rows, svc_rows, hosp_rows = [], [], [], []
+    by_net = defaultdict(list)
     for fname, url in sorted(files.items()):
-        net_id = next(p for p in plans if p in fname)
+        by_net[next(p for p in plans if p in fname)].append((fname, url))
+    for net_id, parts in sorted(by_net.items()):
         net = NETWORK_NAMES.get(net_id.split("_")[-1], net_id)
-        p = download(url, rd / fname.split("?")[0])
-        with gzip.open(rd / f"{net_id}_institutional.csv.gz", "wt", newline="") as rf:
-            w = csv.writer(rf)
-            w.writerow(["ccn", "code_type", "code", "negotiated_type", "setting", "rate", "modifier"])
-            acc = extract(p, hosp, keep, w)
-        log(f"  parsed  {fname}: {len(acc):,} hospital-code prices")
+        out = rd / f"{net_id}_institutional.csv.gz"
+        if a.from_extract:
+            paths = [out]
+            acc = defaultdict(list)
+            with gzip.open(out, "rt", newline="") as rf:
+                for row in csv.DictReader(rf):
+                    acc[(row["ccn"], row["code_type"], row["code"], row["negotiated_type"])].append(float(row["rate"]))
+        else:
+            paths = [download(url, rd / fname.split("?")[0]) for fname, url in parts]
+            with gzip.open(out, "wt", newline="") as rf:
+                w = csv.writer(rf)
+                w.writerow(["ccn", "code_type", "code", "negotiated_type", "setting", "rate", "modifier"])
+                if len(paths) == 1 and is_line_delimited(paths[0]):
+                    acc = extract(paths[0], hosp, keep, w)
+                else:
+                    acc = extract_parts(paths, hosp, keep, w)
+        log(f"  parsed  {net_id} ({len(paths)} file parts): {len(acc):,} hospital-code prices")
         med = {k: stx.median(v) for k, v in acc.items()}
         ccns = sorted({k[0] for k in med})
         for c in ccns:
@@ -293,11 +400,21 @@ def main():
                     if h in ED_CODES:
                         ed.append(r / (rate_ * opf))
             sep_ratio = stx.median(sep) if sep else None
+            bnum = bden = 0.0
+            nb = 0
+            for h in SURG_BASKET:
+                r = med.get((c, "CPT", h, "negotiated")) or med.get((c, "HCPCS", h, "negotiated"))
+                if r and h in addb:
+                    bnum += r
+                    bden += addb[h][1] * opf
+                    nb += 1
+            basket = bnum / bden if bden and nb >= 8 else None
             pct = [v for k, v in med.items() if k[0] == c and k[3] == "percentage"]
             hosp_rows.append({"ccn": c, "hospital": names[c], "cah": f["cah"], "network": net,
                               "ip_ratio": round(ip_ratio, 3) if ip_ratio else None,
                               "ip_drgs": sum(1 for d in top_drg if (c, "MS-DRG", d, "negotiated") in med),
-                              "op_ratio": round(sep_ratio, 3) if sep_ratio else None, "op_codes": len(sep),
+                              "op_ratio": round(basket, 3) if basket else None, "op_basket_codes": nb,
+                              "op_ratio_all_codes": round(sep_ratio, 3) if sep_ratio else None, "op_codes": len(sep),
                               "ed_ratio": round(stx.median(ed), 3) if ed else None,
                               "op_ratio_capc": round(op_ratio, 3) if op_ratio else None, "op_capc_apcs": n_apc,
                               "pct_of_charge_codes": len(pct),
@@ -327,7 +444,7 @@ def main():
                   script=__file__, outputs=outs,
                   notes=(f"Institutional rates only, for hospitals in this state's CMS enrollment file. Inpatient ratio: top {TOP_DRGS} "
                          f"MS-DRGs weighted by {drg_year} state Medicare discharges, vs FY2026 IPPS simulated payment. Outpatient "
-                         f"ratio: median over all separately paid OPPS codes (SI S,T,V,Q1,Q3,J2) with a dollar rate; C-APC ratio: top {TOP_APCS} APCs weighted by {apc_year} state Medicare OPPS payment; APC price = median "
+                         f"ratio (op_ratio): fixed {len(SURG_BASKET)}-code outpatient surgery basket, sum negotiated / sum wage-adjusted CY2026 OPPS (needs 8+ codes); op_ratio_all_codes: median over all separately paid OPPS codes (SI S,T,V,Q1,Q3,J2) with a dollar rate; C-APC ratio: top {TOP_APCS} APCs weighted by {apc_year} state Medicare OPPS payment; APC price = median "
                          "negotiated $ across its HCPCS codes, vs CY2026 OPPS rate wage-adjusted. Percent-of-charge contracts "
                          "are counted but not priced. Signed file links expire monthly and are not stored."))
 
