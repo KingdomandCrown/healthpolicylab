@@ -48,17 +48,22 @@
     "notes": "Model-based small-area estimates (BRFSS); see the PLACES methodology."
   },
   "census_acs5": {
-    "name": "American Community Survey 5-Year Estimates",
+    "name": "American Community Survey 5-Year Estimates, 2020-2024",
     "publisher": "U.S. Census Bureau",
     "url": "https://www.census.gov/programs-surveys/acs",
     "download_url": "https://api.census.gov/data/2024/acs/acs5",
-    "vintage": "not fetched",
+    "vintage": "2020-2024 5-year",
     "retrieved": "2026-12-12",
-    "citation": "U.S. Census Bureau. American Community Survey 5-Year Estimates. api.census.gov.",
+    "citation": "U.S. Census Bureau. American Community Survey 5-Year Estimates, 2020-2024, tables B01003, B01001, B19013, B17001, S2701. api.census.gov. Accessed 2026-12-12.",
     "script": "scripts/fetch_census_acs.py",
-    "outputs": [],
-    "status": "failed: Census API rejected CENSUS_API_KEY",
-    "notes": "Census keys are 40 lowercase hex characters; request one at https://api.census.gov/data/key_signup.html and activate it from the email link."
+    "outputs": [
+      "data/clean/ks/census_acs5_county.csv",
+      "data/clean/ks/census_acs5_zcta.csv",
+      "data/clean/tn/census_acs5_county.csv",
+      "data/clean/tn/census_acs5_zcta.csv"
+    ],
+    "status": "ok",
+    "notes": "ZCTAs are assigned to a state by ZIP3 prefix; a few border ZCTAs may straddle states."
   },
   "cms_compare_complications_deaths": {
     "name": "Care Compare: Complications and Deaths - Hospital",
