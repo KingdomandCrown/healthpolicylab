@@ -29,6 +29,11 @@ ORDER = [
     ("medicaid_gov", ["fetch_medicaid_gov.py"]),
     ("cms64_fmr", ["fetch_cms64_fmr.py"]),
     # TiC files need signed links: run fetch_bcbs_tic.py by hand with --urls or --toc
+    ("bills", ["fetch_congress_bills.py"]),
+    ("bills_web", ["build_bill_tracker.py"]),
+    ("affordability", ["fetch_affordability.py"]),
+    ("afford_build", ["build_affordability.py"]),
+    ("afford_js", ["build_afford_js.py"]),
 ]
 
 

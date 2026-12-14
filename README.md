@@ -40,10 +40,31 @@ python scripts/fetch_all.py --only service_area inpatient
 | `fetch_usda_ers.py` | USDA ERS RUCC 2023, UIC 2024, RUCA 2020 (ZIP and tract) | `ers_*.csv` |
 | `fetch_cdc_places.py` | CDC PLACES 2025 release (county, ZCTA, tract) | `cdc_places_*.csv` |
 | `fetch_census_acs.py` | Census ACS 5-year: ZCTA and county population, 65+, income, poverty, uninsured | `census_acs5_*.csv` |
+| `fetch_congress_bills.py` | Congress.gov API: House and Senate bills matched to lab levers (ACA credits, Medicaid/H.R. 1, 340B, site-neutral, DSH, CHOICE/ICHRA, PBM, transparency, price caps, drug prices, AHEAD, kids to 26, extenders, rural), with stage, last action, sponsors, and the home delegation | `congress_bills.csv`, `congress_bills.json` |
+| `fetch_affordability.py` | BLS CPI-U (state's Census region and division, U.S. medical detail), QCEW pay; FRED median household income, CES earnings, unemployment; BEA per capita income, wages per job, health care PCE | `affordability_series.csv`, `affordability_meta.json` |
+| `fetch_meps_ic.py` | AHRQ MEPS-IC state Table II: single, employee-plus-one, family premiums (blocked until `meps.ahrq.gov` is allowed) | `meps_ic.csv` |
+| `build_affordability.py` | Joins the series above with the labs' premium series in `data/lab_inputs/` (CMS rate filings, MLR, MEPS-IC) | `affordability_lab.json` |
+| `build_afford_js.py` | Writes each lab's Affordability tracker tab from `lab/afford_template.js`; refuses output that names the other state | `lab/build/afford_<st>.js` |
 
 `scripts/_common.py` holds the shared helpers: the data.cms.gov catalog lookup (always picks the newest
 release by title), downloads with retry, state assignment (CCN prefix KS `17` / TN `44`; ZIP3 KS `660-679`,
 TN `370-385`), and `record_source()` for `data/sources.json`.
+
+## Federal bill tracker
+
+`fetch_congress_bills.py` lists every bill in the current Congress, keeps titles that match a lever's
+keywords in `LEVERS` (plus the `PINNED` watch list), drops matches outside health and related policy
+areas, and pulls each bill's record, actions, cosponsors, and latest CRS summary (about 4 API calls a
+bill, run 6 at a time; details are cached in `data/raw/congress/` and refetched only when a bill updates).
+Stage is the furthest step in the action history. Each state's file carries its own lever-to-tab map and
+counts only its own delegation; bills written for the other lab state are left out.
+
+`build_bill_tracker.py` turns those files into `web/out/<state>/bills_data.js`. Publish that file and
+`web/billtrack.js` into the lab artifact to refresh the **Federal bill tracker\*** tab.
+
+```bash
+python scripts/fetch_congress_bills.py && python scripts/build_bill_tracker.py
+```
 
 ## Coverage notes
 
@@ -62,3 +83,4 @@ See `data/host_check.json`. Blocked or refused hosts:
 |---|---|---|
 | `downloads.cms.gov` | Raw HCRIS zips (`HOSP10FY<year>.zip`) | Network policy blocks it. Note the **s**: `download.cms.gov` (NPPES) is already allowed. The curated cost report extract on data.cms.gov works meanwhile. |
 | `www.ers.usda.gov` | RUCC, UIC, RUCA code files | Host is allowed, but the site answers 403 to scripted downloads. Save the four CSVs from a browser into `data/raw/usda_ers/` and rerun `fetch_usda_ers.py`. `ers.usda.gov` (no www) is also blocked by policy. |
+| `meps.ahrq.gov` | MEPS-IC employer premium history for both states | Network policy blocks it. The Kansas tab carries MEPS-IC family premiums 2016-2025 as published by KFF; Tennessee has none until this host is allowed. |
