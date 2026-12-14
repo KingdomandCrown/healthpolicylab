@@ -1,0 +1,162 @@
+{
+ "state": "KS",
+ "retrieved": "2026-12-12",
+ "cpi_areas": {
+  "region": {
+   "code": "0200",
+   "name": "Midwest region"
+  },
+  "division": {
+   "code": "0240",
+   "name": "West North Central division"
+  }
+ },
+ "series": [
+  [
+   "BEA",
+   "SAINC1-2",
+   "Population, persons"
+  ],
+  [
+   "BEA",
+   "SAINC1-3",
+   "Per capita personal income, dollars"
+  ],
+  [
+   "BEA",
+   "SAINC30-300",
+   "Average wages and salaries per job, dollars"
+  ],
+  [
+   "BEA",
+   "SAPCE2-1",
+   "Per capita PCE: total, dollars"
+  ],
+  [
+   "BEA",
+   "SAPCE2-16",
+   "Per capita PCE: health care, dollars"
+  ],
+  [
+   "BEA",
+   "SAPCE4-112",
+   "PCE: net health insurance, millions of dollars"
+  ],
+  [
+   "BEA",
+   "SAPCE4-37",
+   "PCE: health (by function), millions of dollars"
+  ],
+  [
+   "BEA",
+   "SAPCE4-40",
+   "PCE: pharmaceutical products, millions of dollars"
+  ],
+  [
+   "BEA",
+   "SAPCE4-44",
+   "PCE: physician services, millions of dollars"
+  ],
+  [
+   "BEA",
+   "SAPCE4-51",
+   "PCE: hospitals, millions of dollars"
+  ],
+  [
+   "BLS",
+   "CUUR0000SA0",
+   "CPI-U All items, U.S. city average (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0000SAM",
+   "CPI-U Medical care, U.S. city average (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0000SEMC",
+   "CPI-U Professional services, U.S. city average (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0000SEMD",
+   "CPI-U Hospital services, U.S. city average (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0000SEME",
+   "CPI-U Health insurance, U.S. city average (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0000SEMF01",
+   "CPI-U Prescription drugs, U.S. city average (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0200SA0",
+   "CPI-U All items, Midwest region (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0200SAM",
+   "CPI-U Medical care, Midwest region (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0200SAM1",
+   "CPI-U Medical care commodities, Midwest region (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0200SAM2",
+   "CPI-U Medical care services, Midwest region (1982-84=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0240SA0",
+   "CPI-U All items, West North Central division (Dec 2017=100)"
+  ],
+  [
+   "BLS",
+   "CUUR0240SAM",
+   "CPI-U Medical care, West North Central division (Dec 2017=100)"
+  ],
+  [
+   "BLS",
+   "ENU2000050010",
+   "QCEW average annual pay, all covered workers, Kansas, dollars"
+  ],
+  [
+   "BLS",
+   "ENU2000050510",
+   "QCEW average annual pay, private sector, Kansas, dollars"
+  ],
+  [
+   "FRED",
+   "KSPCPI",
+   "Per capita personal income (BEA), dollars"
+  ],
+  [
+   "FRED",
+   "KSUR",
+   "Unemployment rate, seasonally adjusted (BLS LAUS), percent"
+  ],
+  [
+   "FRED",
+   "MEHOINUSKSA646N",
+   "Median household income (Census CPS ASEC), nominal dollars"
+  ],
+  [
+   "FRED",
+   "SMU20000000500000003",
+   "Average hourly earnings, all private employees (BLS CES), dollars"
+  ],
+  [
+   "FRED",
+   "SMU20000000500000011",
+   "Average weekly earnings, all private employees (BLS CES), dollars"
+  ]
+ ],
+ "note": "No state CPI exists; regional and division CPI-U stand in for state medical prices."
+}
