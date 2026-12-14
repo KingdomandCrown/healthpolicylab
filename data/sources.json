@@ -1,4 +1,21 @@
 {
+  "affordability_bls_fred_bea": {
+    "name": "Affordability tracker inputs: CPI-U, QCEW, CES, income, and PCE",
+    "publisher": "BLS; Federal Reserve Bank of St. Louis (FRED); BEA",
+    "url": "https://www.bls.gov/cpi/",
+    "vintage": "through latest release as of 2026-12-12",
+    "retrieved": "2026-12-12",
+    "citation": "U.S. Bureau of Labor Statistics, Consumer Price Index and Quarterly Census of Employment and Wages, api.bls.gov; Federal Reserve Bank of St. Louis, FRED (Census median household income, BLS CES earnings, LAUS unemployment), api.stlouisfed.org; U.S. Bureau of Economic Analysis, Regional Economic Accounts SAINC1, SAINC30, SAPCE2, SAPCE4, apps.bea.gov. Accessed 2026-12-12.",
+    "script": "scripts/fetch_affordability.py",
+    "outputs": [
+      "data/clean/ks/affordability_meta.json",
+      "data/clean/ks/affordability_series.csv",
+      "data/clean/tn/affordability_meta.json",
+      "data/clean/tn/affordability_series.csv"
+    ],
+    "status": "ok",
+    "notes": "Kansas uses Midwest region / West North Central division CPI; Tennessee uses South region / East South Central division CPI."
+  },
   "cdc_places_county": {
     "name": "PLACES: Local Data for Better Health, County Data, 2025 release",
     "publisher": "Centers for Disease Control and Prevention",

@@ -25,6 +25,10 @@ ORDER = [
     ("nppes", ["fetch_nppes.py"]),
     ("bills", ["fetch_congress_bills.py"]),
     ("bills_web", ["build_bill_tracker.py"]),
+    ("meps_ic", ["fetch_meps_ic.py"]),
+    ("affordability", ["fetch_affordability.py"]),
+    ("afford_build", ["build_affordability.py"]),
+    ("afford_js", ["build_afford_js.py"]),
 ]
 
 
