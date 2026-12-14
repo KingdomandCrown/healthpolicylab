@@ -7,7 +7,8 @@ Two paths:
      stacked by fiscal year.
   2. --hcris-raw: the full HCRIS public-use files (HOSP10FY<year>.zip: RPT, NMRC, ALPHA tables) from
      downloads.cms.gov, trimmed to each state's reports. Needed for worksheet lines the curated
-     extract lacks (e.g. S-10 detail, G-2 by line). Writes cms_hcris_<table>_<year>.csv.
+     extract lacks (e.g. S-10 detail, G-2 by line). Writes cms_hcris_rpt_<year>.csv plus gzipped
+     cms_hcris_nmrc_<year>.csv.gz and cms_hcris_alpha_<year>.csv.gz (read with pandas.read_csv).
 
 Usage: python scripts/fetch_cms_cost_report.py [--years 5] [--hcris-raw 2024 2023]
 """
@@ -70,7 +71,7 @@ def hcris_raw(years):
                         if r[0] in keep[s]:
                             by[s].append(dict(zip(cols, r)))
             for s in STATES:
-                outs.append(clean_path(s, f"cms_hcris_{tab.lower()}_{y}.csv"))
+                outs.append(clean_path(s, f"cms_hcris_{tab.lower()}_{y}.csv.gz"))
                 write_csv(by[s], outs[-1], cols)
         record_source(f"cms_hcris_raw_{y}", name=f"HCRIS Hospital Cost Report public use file FY{y} (2552-10)",
                       publisher="Centers for Medicare & Medicaid Services", url=HCRIS_PAGE, download_url=url,

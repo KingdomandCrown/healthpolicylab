@@ -16,7 +16,7 @@ ORDER = [
     ("service_area", ["fetch_cms_service_area.py", "--years", "3"]),
     ("enrollment", ["fetch_cms_enrollment.py"]),
     ("compare", ["fetch_cms_hospital_compare.py"]),
-    ("cost_report", ["fetch_cms_cost_report.py", "--hcris-raw"]),
+    ("cost_report", ["fetch_cms_cost_report.py", "--hcris-raw", "2021", "2022", "2023", "2024", "2025"]),
     ("physician", ["fetch_cms_physician.py"]),
     ("hrsa", ["fetch_hrsa.py"]),
     ("ers", ["fetch_usda_ers.py"]),
