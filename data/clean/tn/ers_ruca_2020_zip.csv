@@ -1,0 +1,787 @@
+ZIPCode,State,ZIPCodeType,POName,PrimaryRUCA,SecondaryRUCA
+37010,TN,ZIP Code Area,Adams,2,2
+37011,TN,Post Office or large volume customer,Antioch,1,1
+37012,TN,ZIP Code Area,Alexandria,3,3
+37013,TN,ZIP Code Area,Antioch,1,1
+37014,TN,ZIP Code Area,Arrington,2,2
+37015,TN,ZIP Code Area,Ashland City,2,2
+37016,TN,ZIP Code Area,Auburntown,3,3
+37018,TN,ZIP Code Area,Beechgrove,10,10
+37019,TN,ZIP Code Area,Belfast,5,5
+37020,TN,ZIP Code Area,Bell Buckle,6,6
+37022,TN,ZIP Code Area,Bethpage,2,2
+37023,TN,ZIP Code Area,Big Rock,2,2
+37024,TN,Post Office or large volume customer,Brentwood,1,1
+37025,TN,ZIP Code Area,Bon Aqua,2,2
+37026,TN,ZIP Code Area,Bradyville,2,2
+37027,TN,ZIP Code Area,Brentwood,1,1
+37028,TN,ZIP Code Area,Bumpus Mills,2,2
+37029,TN,ZIP Code Area,Burns,2,2
+37030,TN,ZIP Code Area,Carthage,3,3
+37031,TN,ZIP Code Area,Castalian Springs,2,2
+37032,TN,ZIP Code Area,Cedar Hill,2,2
+37033,TN,ZIP Code Area,Centerville,10,10
+37034,TN,ZIP Code Area,Chapel Hill,2,2
+37035,TN,ZIP Code Area,Chapmansboro,2,2
+37036,TN,ZIP Code Area,Charlotte,2,2
+37037,TN,ZIP Code Area,Christiana,2,2
+37040,TN,ZIP Code Area,Clarksville,1,1
+37041,TN,Post Office or large volume customer,Clarksville,1,1
+37042,TN,ZIP Code Area,Clarksville,1,1
+37043,TN,ZIP Code Area,Clarksville,1,1
+37044,TN,Post Office or large volume customer,Clarksville,1,1
+37046,TN,ZIP Code Area,College Grove,2,2
+37047,TN,ZIP Code Area,Cornersville,5,5
+37048,TN,ZIP Code Area,Cottontown,2,2
+37049,TN,ZIP Code Area,Cross Plains,2,2
+37050,TN,ZIP Code Area,Cumberland City,3,3
+37051,TN,ZIP Code Area,Cumberland Furnace,5,5
+37052,TN,ZIP Code Area,Cunningham,2,2
+37055,TN,ZIP Code Area,Dickson,4,4
+37056,TN,Post Office or large volume customer,Dickson,4,4
+37057,TN,ZIP Code Area,Dixon Springs,10,10
+37058,TN,ZIP Code Area,Dover,2,2
+37059,TN,ZIP Code Area,Dowelltown,3,3
+37060,TN,ZIP Code Area,Eagleville,2,2
+37061,TN,ZIP Code Area,Erin,10,10
+37062,TN,ZIP Code Area,Fairview,2,2
+37063,TN,Post Office or large volume customer,Fosterville,2,2.1
+37064,TN,ZIP Code Area,Franklin,1,1
+37065,TN,Post Office or large volume customer,Franklin,1,1
+37066,TN,ZIP Code Area,Gallatin,1,1
+37067,TN,ZIP Code Area,Franklin,1,1
+37068,TN,Post Office or large volume customer,Franklin,1,1
+37069,TN,ZIP Code Area,Franklin,1,1
+37070,TN,Post Office or large volume customer,Goodlettsville,1,1
+37071,TN,Post Office or large volume customer,Gladeville,2,2
+37072,TN,ZIP Code Area,Goodlettsville,1,1
+37073,TN,ZIP Code Area,Greenbrier,1,1
+37074,TN,ZIP Code Area,Hartsville,2,2
+37075,TN,ZIP Code Area,Hendersonville,1,1
+37076,TN,ZIP Code Area,Hermitage,1,1
+37077,TN,Post Office or large volume customer,Hendersonville,1,1
+37078,TN,ZIP Code Area,Hurricane Mills,10,10
+37079,TN,ZIP Code Area,Indian Mound,2,2
+37080,TN,ZIP Code Area,Joelton,2,2
+37082,TN,ZIP Code Area,Kingston Springs,2,2
+37083,TN,ZIP Code Area,Lafayette,10,10
+37085,TN,ZIP Code Area,Lascassas,2,2.1
+37086,TN,ZIP Code Area,La Vergne,1,1
+37087,TN,ZIP Code Area,Lebanon,4,4.1
+37088,TN,Post Office or large volume customer,Lebanon,4,4.1
+37089,TN,Post Office or large volume customer,La Vergne,1,1
+37090,TN,ZIP Code Area,Lebanon,2,2
+37091,TN,ZIP Code Area,Lewisburg,4,4
+37095,TN,ZIP Code Area,Liberty,3,3
+37096,TN,ZIP Code Area,Linden,10,10
+37097,TN,ZIP Code Area,Lobelville,10,10
+37098,TN,ZIP Code Area,Lyles,3,3
+37101,TN,ZIP Code Area,Mc Ewen,5,5
+37110,TN,ZIP Code Area,McMinnville,4,4
+37111,TN,Post Office or large volume customer,McMinnville,4,4
+37115,TN,ZIP Code Area,Madison,1,1
+37116,TN,Post Office or large volume customer,Madison,1,1
+37118,TN,ZIP Code Area,Milton,2,2.1
+37119,TN,Post Office or large volume customer,Mitchellville,4,4.1
+37121,TN,Post Office or large volume customer,Mount Juliet,1,1
+37122,TN,ZIP Code Area,Mount Juliet,1,1
+37127,TN,ZIP Code Area,Murfreesboro,1,1.1
+37128,TN,ZIP Code Area,Murfreesboro,1,1.1
+37129,TN,ZIP Code Area,Murfreesboro,1,1.1
+37130,TN,ZIP Code Area,Murfreesboro,1,1.1
+37131,TN,Post Office or large volume customer,Murfreesboro,1,1.1
+37132,TN,ZIP Code Area,Murfreesboro,1,1.1
+37133,TN,Post Office or large volume customer,Murfreesboro,1,1.1
+37134,TN,ZIP Code Area,New Johnsonville,10,10
+37135,TN,ZIP Code Area,Nolensville,1,1
+37136,TN,Post Office or large volume customer,Norene,6,6
+37137,TN,ZIP Code Area,Nunnelly,2,2
+37138,TN,ZIP Code Area,Old Hickory,1,1
+37140,TN,ZIP Code Area,Only,3,3
+37141,TN,ZIP Code Area,Orlinda,2,2
+37142,TN,ZIP Code Area,Palmyra,2,2
+37143,TN,ZIP Code Area,Pegram,2,2
+37144,TN,ZIP Code Area,Petersburg,5,5
+37145,TN,ZIP Code Area,Pleasant Shade,3,3
+37146,TN,ZIP Code Area,Pleasant View,2,2
+37148,TN,ZIP Code Area,Portland,2,2
+37149,TN,ZIP Code Area,Readyville,2,2
+37150,TN,ZIP Code Area,Red Boiling Springs,3,3
+37151,TN,ZIP Code Area,Riddleton,3,3
+37152,TN,Post Office or large volume customer,Ridgetop,2,2
+37153,TN,ZIP Code Area,Rockvale,2,2
+37160,TN,ZIP Code Area,Shelbyville,4,4
+37161,TN,Post Office or large volume customer,Shelbyville,4,4
+37162,TN,Post Office or large volume customer,Shelbyville,4,4
+37165,TN,Post Office or large volume customer,Slayden,5,5
+37166,TN,ZIP Code Area,Smithville,9,9
+37167,TN,ZIP Code Area,Smyrna,1,1
+37171,TN,ZIP Code Area,Southside,2,2
+37172,TN,ZIP Code Area,Springfield,4,4.1
+37174,TN,ZIP Code Area,Spring Hill,2,2
+37175,TN,ZIP Code Area,Stewart,10,10
+37178,TN,ZIP Code Area,Tennessee Ridge,10,10
+37179,TN,ZIP Code Area,Thompsons Station,2,2
+37180,TN,ZIP Code Area,Unionville,2,2
+37181,TN,ZIP Code Area,Vanleer,5,5
+37183,TN,ZIP Code Area,Wartrace,6,6
+37184,TN,ZIP Code Area,Watertown,6,6
+37185,TN,ZIP Code Area,Waverly,10,10
+37186,TN,ZIP Code Area,Westmoreland,2,2
+37187,TN,ZIP Code Area,White Bluff,2,2
+37188,TN,ZIP Code Area,White House,2,2
+37189,TN,ZIP Code Area,Whites Creek,1,1
+37190,TN,ZIP Code Area,Woodbury,2,2
+37191,TN,ZIP Code Area,Woodlawn,2,2
+37201,TN,ZIP Code Area,Nashville,1,1
+37202,TN,Post Office or large volume customer,Nashville,1,1
+37203,TN,ZIP Code Area,Nashville,1,1
+37204,TN,ZIP Code Area,Nashville,1,1
+37205,TN,ZIP Code Area,Nashville,1,1
+37206,TN,ZIP Code Area,Nashville,1,1
+37207,TN,ZIP Code Area,Nashville,1,1
+37208,TN,ZIP Code Area,Nashville,1,1
+37209,TN,ZIP Code Area,Nashville,1,1
+37210,TN,ZIP Code Area,Nashville,1,1
+37211,TN,ZIP Code Area,Nashville,1,1
+37212,TN,ZIP Code Area,Nashville,1,1
+37213,TN,ZIP Code Area,Nashville,1,1
+37214,TN,ZIP Code Area,Nashville,1,1
+37215,TN,ZIP Code Area,Nashville,1,1
+37216,TN,ZIP Code Area,Nashville,1,1
+37217,TN,ZIP Code Area,Nashville,1,1
+37218,TN,ZIP Code Area,Nashville,1,1
+37219,TN,ZIP Code Area,Nashville,1,1
+37220,TN,ZIP Code Area,Nashville,1,1
+37221,TN,ZIP Code Area,Nashville,1,1
+37222,TN,Post Office or large volume customer,Nashville,1,1
+37224,TN,Post Office or large volume customer,Nashville,1,1
+37227,TN,Post Office or large volume customer,Nashville,1,1
+37228,TN,ZIP Code Area,Nashville,1,1
+37229,TN,Post Office or large volume customer,Nashville,1,1
+37230,TN,Post Office or large volume customer,Nashville,1,1
+37232,TN,ZIP Code Area,Nashville,1,1
+37234,TN,Post Office or large volume customer,Nashville,1,1
+37235,TN,Post Office or large volume customer,Nashville,1,1
+37236,TN,Post Office or large volume customer,Nashville,1,1
+37238,TN,Post Office or large volume customer,Nashville,1,1
+37240,TN,ZIP Code Area,Nashville,1,1
+37241,TN,Post Office or large volume customer,Nashville,1,1
+37242,TN,Post Office or large volume customer,Nashville,1,1
+37243,TN,ZIP Code Area,Nashville,1,1
+37244,TN,Post Office or large volume customer,Nashville,1,1
+37246,TN,Post Office or large volume customer,Nashville,1,1
+37250,TN,Post Office or large volume customer,Nashville,1,1
+37301,TN,ZIP Code Area,Altamont,10,10
+37302,TN,ZIP Code Area,Apison,2,2
+37303,TN,ZIP Code Area,Athens,4,4
+37304,TN,Post Office or large volume customer,Bakewell,2,2
+37305,TN,ZIP Code Area,Beersheba Springs,10,10
+37306,TN,ZIP Code Area,Belvidere,5,5
+37307,TN,ZIP Code Area,Benton,2,2
+37308,TN,ZIP Code Area,Birchwood,2,2
+37309,TN,ZIP Code Area,Calhoun,10,10
+37310,TN,ZIP Code Area,Charleston,2,2
+37311,TN,ZIP Code Area,Cleveland,1,1
+37312,TN,ZIP Code Area,Cleveland,1,1
+37313,TN,ZIP Code Area,Coalmont,3,3
+37314,TN,Post Office or large volume customer,Coker Creek,10,10
+37315,TN,Post Office or large volume customer,Collegedale,1,1
+37316,TN,Post Office or large volume customer,Conasauga,2,2
+37317,TN,ZIP Code Area,Copperhill,10,10
+37318,TN,ZIP Code Area,Cowan,5,5
+37320,TN,Post Office or large volume customer,Cleveland,1,1
+37321,TN,ZIP Code Area,Dayton,8,8
+37322,TN,ZIP Code Area,Decatur,10,10
+37323,TN,ZIP Code Area,Cleveland,2,2
+37324,TN,ZIP Code Area,Decherd,6,6
+37325,TN,ZIP Code Area,Delano,10,10
+37326,TN,Post Office or large volume customer,Ducktown,10,10
+37327,TN,ZIP Code Area,Dunlap,10,10
+37328,TN,ZIP Code Area,Elora,6,6
+37329,TN,ZIP Code Area,Englewood,10,10
+37330,TN,ZIP Code Area,Estill Springs,6,6
+37331,TN,ZIP Code Area,Etowah,9,9
+37332,TN,ZIP Code Area,Evensville,8,8
+37333,TN,ZIP Code Area,Farner,10,10
+37334,TN,ZIP Code Area,Fayetteville,5,5
+37335,TN,ZIP Code Area,Flintville,6,6
+37336,TN,ZIP Code Area,Georgetown,2,2
+37337,TN,ZIP Code Area,Grandview,10,10
+37338,TN,ZIP Code Area,Graysville,8,8
+37339,TN,ZIP Code Area,Gruetli Laager,3,3
+37340,TN,ZIP Code Area,Guild,2,2
+37341,TN,ZIP Code Area,Harrison,2,2
+37342,TN,ZIP Code Area,Hillsboro,10,10
+37343,TN,ZIP Code Area,Hixson,1,1
+37345,TN,ZIP Code Area,Huntland,6,6
+37347,TN,ZIP Code Area,Jasper,2,2
+37348,TN,ZIP Code Area,Kelso,6,6
+37349,TN,Post Office or large volume customer,Manchester,4,4
+37350,TN,ZIP Code Area,Lookout Mountain,1,1
+37351,TN,ZIP Code Area,Lupton City,1,1
+37352,TN,ZIP Code Area,Lynchburg,6,6
+37353,TN,ZIP Code Area,Mc Donald,2,2.1
+37354,TN,ZIP Code Area,Madisonville,10,10
+37355,TN,ZIP Code Area,Manchester,4,4
+37356,TN,ZIP Code Area,Monteagle,10,10
+37357,TN,ZIP Code Area,Morrison,5,5
+37359,TN,ZIP Code Area,Mulberry,5,5
+37360,TN,ZIP Code Area,Normandy,6,6
+37361,TN,ZIP Code Area,Ocoee,2,2
+37362,TN,ZIP Code Area,Old Fort,2,2
+37363,TN,ZIP Code Area,Ooltewah,1,1
+37364,TN,Post Office or large volume customer,Cleveland,1,1
+37365,TN,ZIP Code Area,Palmer,3,3
+37366,TN,ZIP Code Area,Pelham,10,10
+37367,TN,ZIP Code Area,Pikeville,10,10
+37369,TN,ZIP Code Area,Reliance,10,10
+37370,TN,ZIP Code Area,Riceville,10,10
+37371,TN,Post Office or large volume customer,Athens,5,5
+37373,TN,ZIP Code Area,Sale Creek,2,2
+37374,TN,ZIP Code Area,Sequatchie,2,2
+37375,TN,ZIP Code Area,Sewanee,10,10
+37376,TN,ZIP Code Area,Sherwood,10,10
+37377,TN,ZIP Code Area,Signal Mountain,1,1
+37378,TN,Post Office or large volume customer,Smartt,5,5
+37379,TN,ZIP Code Area,Soddy Daisy,1,1
+37380,TN,ZIP Code Area,South Pittsburg,10,10
+37381,TN,ZIP Code Area,Spring City,10,10
+37382,TN,Post Office or large volume customer,Summitville,10,10
+37383,TN,Post Office or large volume customer,Sewanee,10,10
+37384,TN,Post Office or large volume customer,Soddy Daisy,1,1
+37385,TN,ZIP Code Area,Tellico Plains,10,10
+37387,TN,ZIP Code Area,Tracy City,10,10
+37388,TN,ZIP Code Area,Tullahoma,4,4
+37389,TN,Post Office or large volume customer,Arnold AFB,5,5
+37391,TN,ZIP Code Area,Turtletown,10,10
+37394,TN,Post Office or large volume customer,Viola,5,5
+37396,TN,ZIP Code Area,Whiteside,2,2
+37397,TN,ZIP Code Area,Whitwell,2,2
+37398,TN,ZIP Code Area,Winchester,4,4
+37401,TN,Post Office or large volume customer,Chattanooga,1,1
+37402,TN,ZIP Code Area,Chattanooga,1,1
+37403,TN,ZIP Code Area,Chattanooga,1,1
+37404,TN,ZIP Code Area,Chattanooga,1,1
+37405,TN,ZIP Code Area,Chattanooga,1,1
+37406,TN,ZIP Code Area,Chattanooga,1,1
+37407,TN,ZIP Code Area,Chattanooga,1,1
+37408,TN,ZIP Code Area,Chattanooga,1,1
+37409,TN,ZIP Code Area,Chattanooga,1,1
+37410,TN,ZIP Code Area,Chattanooga,1,1
+37411,TN,ZIP Code Area,Chattanooga,1,1
+37412,TN,ZIP Code Area,Chattanooga,1,1
+37414,TN,Post Office or large volume customer,Chattanooga,1,1
+37415,TN,ZIP Code Area,Chattanooga,1,1
+37416,TN,ZIP Code Area,Chattanooga,1,1
+37419,TN,ZIP Code Area,Chattanooga,1,1
+37421,TN,ZIP Code Area,Chattanooga,1,1
+37422,TN,Post Office or large volume customer,Chattanooga,1,1
+37424,TN,Post Office or large volume customer,Chattanooga,1,1
+37450,TN,ZIP Code Area,Chattanooga,1,1
+37501,TN,Post Office or large volume customer,Memphis,1,1
+37544,TN,Post Office or large volume customer,Memphis,1,1
+37601,TN,ZIP Code Area,Johnson City,1,1
+37602,TN,Post Office or large volume customer,Johnson City,1,1
+37604,TN,ZIP Code Area,Johnson City,1,1
+37605,TN,Post Office or large volume customer,Johnson City,1,1
+37614,TN,ZIP Code Area,Johnson City,1,1
+37615,TN,ZIP Code Area,Johnson City,1,1
+37616,TN,ZIP Code Area,Afton,5,5
+37617,TN,ZIP Code Area,Blountville,2,2
+37618,TN,ZIP Code Area,Bluff City,2,2
+37620,TN,ZIP Code Area,Bristol,1,1
+37621,TN,Post Office or large volume customer,Bristol,1,1
+37625,TN,Post Office or large volume customer,Bristol,1,1
+37640,TN,ZIP Code Area,Butler,10,10
+37641,TN,ZIP Code Area,Chuckey,5,5
+37642,TN,ZIP Code Area,Church Hill,2,2
+37643,TN,ZIP Code Area,Elizabethton,1,1
+37644,TN,Post Office or large volume customer,Elizabethton,1,1
+37645,TN,ZIP Code Area,Mount Carmel,1,1
+37650,TN,ZIP Code Area,Erwin,2,2
+37656,TN,ZIP Code Area,Fall Branch,2,2
+37657,TN,ZIP Code Area,Flag Pond,2,2
+37658,TN,ZIP Code Area,Hampton,2,2
+37659,TN,ZIP Code Area,Jonesborough,2,2
+37660,TN,ZIP Code Area,Kingsport,1,1
+37662,TN,Post Office or large volume customer,Kingsport,1,1
+37663,TN,ZIP Code Area,Kingsport,1,1
+37664,TN,ZIP Code Area,Kingsport,1,1
+37665,TN,ZIP Code Area,Kingsport,1,1
+37669,TN,Post Office or large volume customer,Kingsport,1,1
+37680,TN,ZIP Code Area,Laurel Bloomery,10,10
+37681,TN,ZIP Code Area,Limestone,2,2
+37682,TN,Post Office or large volume customer,Milligan College,1,1
+37683,TN,ZIP Code Area,Mountain City,10,10
+37684,TN,Post Office or large volume customer,Mountain Home,1,1
+37686,TN,ZIP Code Area,Piney Flats,2,2
+37687,TN,ZIP Code Area,Roan Mountain,2,2
+37688,TN,ZIP Code Area,Shady Valley,10,10
+37690,TN,ZIP Code Area,Telford,2,2
+37691,TN,ZIP Code Area,Trade,10,10
+37692,TN,ZIP Code Area,Unicoi,2,2
+37694,TN,ZIP Code Area,Watauga,2,2
+37699,TN,Post Office or large volume customer,Piney Flats,2,2
+37701,TN,ZIP Code Area,Alcoa,1,1
+37705,TN,ZIP Code Area,Andersonville,2,2
+37707,TN,Post Office or large volume customer,Arthur,10,10
+37708,TN,ZIP Code Area,Bean Station,2,2
+37709,TN,ZIP Code Area,Blaine,2,2
+37710,TN,ZIP Code Area,Briceville,2,2
+37711,TN,ZIP Code Area,Bulls Gap,3,3
+37713,TN,ZIP Code Area,Bybee,2,2
+37714,TN,ZIP Code Area,Caryville,2,2
+37715,TN,ZIP Code Area,Clairfield,10,10
+37716,TN,ZIP Code Area,Clinton,1,1
+37717,TN,Post Office or large volume customer,Clinton,1,1
+37719,TN,Post Office or large volume customer,Coalfield,2,2
+37721,TN,ZIP Code Area,Corryton,1,1
+37722,TN,ZIP Code Area,Cosby,6,6
+37723,TN,ZIP Code Area,Crab Orchard,5,5
+37724,TN,ZIP Code Area,Cumberland Gap,10,10
+37725,TN,ZIP Code Area,Dandridge,10,10
+37726,TN,ZIP Code Area,Deer Lodge,10,10
+37727,TN,ZIP Code Area,Del Rio,5,5
+37729,TN,ZIP Code Area,Duff,5,5
+37730,TN,Post Office or large volume customer,Eagan,10,10
+37731,TN,ZIP Code Area,Eidson,8,8
+37732,TN,Post Office or large volume customer,Elgin,10,10
+37733,TN,ZIP Code Area,Rugby,10,10
+37737,TN,ZIP Code Area,Friendsville,2,2
+37738,TN,ZIP Code Area,Gatlinburg,10,10
+37742,TN,ZIP Code Area,Greenback,2,2
+37743,TN,ZIP Code Area,Greeneville,5,5
+37744,TN,Post Office or large volume customer,Greeneville,4,4
+37745,TN,ZIP Code Area,Greeneville,4,4
+37748,TN,ZIP Code Area,Harriman,4,4.1
+37752,TN,ZIP Code Area,Harrogate,5,5
+37753,TN,ZIP Code Area,Hartford,6,6
+37754,TN,ZIP Code Area,Heiskell,2,2
+37755,TN,ZIP Code Area,Helenwood,10,10
+37756,TN,ZIP Code Area,Huntsville,2,2
+37757,TN,ZIP Code Area,Jacksboro,4,4
+37760,TN,ZIP Code Area,Jefferson City,1,1
+37762,TN,ZIP Code Area,Jellico,10,10
+37763,TN,ZIP Code Area,Kingston,2,2
+37764,TN,ZIP Code Area,Kodak,5,5
+37765,TN,ZIP Code Area,Kyles Ford,10,10
+37766,TN,ZIP Code Area,La Follette,4,4
+37769,TN,ZIP Code Area,Rocky Top,2,2
+37770,TN,ZIP Code Area,Lancing,10,10
+37771,TN,ZIP Code Area,Lenoir City,1,1
+37772,TN,ZIP Code Area,Lenoir City,1,1
+37773,TN,Post Office or large volume customer,Lone Mountain,10,10
+37774,TN,ZIP Code Area,Loudon,2,2
+37777,TN,ZIP Code Area,Louisville,1,1
+37778,TN,ZIP Code Area,Lowland,2,2
+37779,TN,ZIP Code Area,Luttrell,2,2
+37801,TN,ZIP Code Area,Maryville,1,1
+37802,TN,Post Office or large volume customer,Maryville,1,1
+37803,TN,ZIP Code Area,Maryville,1,1
+37804,TN,ZIP Code Area,Maryville,1,1
+37806,TN,ZIP Code Area,Mascot,2,2
+37807,TN,ZIP Code Area,Maynardville,2,2
+37809,TN,ZIP Code Area,Midway,5,5
+37810,TN,ZIP Code Area,Mohawk,5,5
+37811,TN,ZIP Code Area,Mooresburg,2,2
+37813,TN,ZIP Code Area,Morristown,1,1
+37814,TN,ZIP Code Area,Morristown,1,1
+37815,TN,Post Office or large volume customer,Morristown,1,1
+37816,TN,Post Office or large volume customer,Morristown,1,1
+37818,TN,ZIP Code Area,Mosheim,5,5
+37819,TN,ZIP Code Area,Newcomb,2,2
+37820,TN,ZIP Code Area,New Market,3,3
+37821,TN,ZIP Code Area,Newport,4,4
+37822,TN,Post Office or large volume customer,Newport,4,4
+37824,TN,Post Office or large volume customer,New Tazewell,10,10
+37825,TN,ZIP Code Area,New Tazewell,10,10
+37826,TN,ZIP Code Area,Niota,5,5
+37828,TN,ZIP Code Area,Norris,2,2
+37829,TN,ZIP Code Area,Oakdale,3,3
+37830,TN,ZIP Code Area,Oak Ridge,1,1
+37831,TN,Post Office or large volume customer,Oak Ridge,1,1
+37840,TN,ZIP Code Area,Oliver Springs,2,2
+37841,TN,ZIP Code Area,Oneida,10,10
+37843,TN,ZIP Code Area,Parrottsville,5,5
+37845,TN,Post Office or large volume customer,Petros,2,2
+37846,TN,ZIP Code Area,Philadelphia,2,2
+37847,TN,ZIP Code Area,Pioneer,2,2
+37848,TN,ZIP Code Area,Powder Springs,2,2
+37849,TN,ZIP Code Area,Powell,1,1
+37851,TN,Post Office or large volume customer,Pruden,10,10
+37852,TN,ZIP Code Area,Robbins,10,10
+37853,TN,ZIP Code Area,Rockford,1,1
+37854,TN,ZIP Code Area,Rockwood,4,4.1
+37857,TN,ZIP Code Area,Rogersville,8,8
+37860,TN,ZIP Code Area,Russellville,2,2
+37861,TN,ZIP Code Area,Rutledge,10,10
+37862,TN,ZIP Code Area,Sevierville,4,4
+37863,TN,ZIP Code Area,Pigeon Forge,4,4
+37864,TN,Post Office or large volume customer,Sevierville,4,4
+37865,TN,ZIP Code Area,Seymour,2,2
+37866,TN,ZIP Code Area,Sharps Chapel,10,10
+37867,TN,Post Office or large volume customer,Shawanee,4,4
+37868,TN,Post Office or large volume customer,Pigeon Forge,4,4
+37869,TN,ZIP Code Area,Sneedville,10,10
+37870,TN,ZIP Code Area,Speedwell,10,10
+37871,TN,ZIP Code Area,Strawberry Plains,3,3
+37872,TN,ZIP Code Area,Sunbright,10,10
+37873,TN,ZIP Code Area,Surgoinsville,10,10
+37874,TN,ZIP Code Area,Sweetwater,7,7
+37876,TN,ZIP Code Area,Sevierville,5,5
+37877,TN,ZIP Code Area,Talbott,1,1
+37878,TN,ZIP Code Area,Tallassee,2,2
+37879,TN,ZIP Code Area,Tazewell,10,10
+37880,TN,ZIP Code Area,Ten Mile,10,10
+37881,TN,ZIP Code Area,Thorn Hill,2,2
+37882,TN,ZIP Code Area,Townsend,2,2
+37885,TN,ZIP Code Area,Vonore,3,3
+37886,TN,ZIP Code Area,Walland,2,2
+37887,TN,ZIP Code Area,Wartburg,2,2
+37888,TN,ZIP Code Area,Washburn,2,2
+37890,TN,ZIP Code Area,White Pine,1,1
+37891,TN,ZIP Code Area,Whitesburg,2,2
+37892,TN,ZIP Code Area,Winfield,10,10
+37901,TN,Post Office or large volume customer,Knoxville,1,1
+37902,TN,ZIP Code Area,Knoxville,1,1
+37909,TN,ZIP Code Area,Knoxville,1,1
+37912,TN,ZIP Code Area,Knoxville,1,1
+37914,TN,ZIP Code Area,Knoxville,1,1
+37915,TN,ZIP Code Area,Knoxville,1,1
+37916,TN,ZIP Code Area,Knoxville,1,1
+37917,TN,ZIP Code Area,Knoxville,1,1
+37918,TN,ZIP Code Area,Knoxville,1,1
+37919,TN,ZIP Code Area,Knoxville,1,1
+37920,TN,ZIP Code Area,Knoxville,1,1
+37921,TN,ZIP Code Area,Knoxville,1,1
+37922,TN,ZIP Code Area,Knoxville,1,1
+37923,TN,ZIP Code Area,Knoxville,1,1
+37924,TN,ZIP Code Area,Knoxville,1,1
+37927,TN,Post Office or large volume customer,Knoxville,1,1
+37928,TN,Post Office or large volume customer,Knoxville,1,1
+37929,TN,Post Office or large volume customer,Knoxville,1,1
+37930,TN,Post Office or large volume customer,Knoxville,1,1
+37931,TN,ZIP Code Area,Knoxville,1,1
+37932,TN,ZIP Code Area,Knoxville,1,1
+37933,TN,Post Office or large volume customer,Knoxville,1,1
+37934,TN,ZIP Code Area,Farragut,1,1
+37938,TN,ZIP Code Area,Knoxville,1,1
+37939,TN,Post Office or large volume customer,Knoxville,1,1
+37940,TN,Post Office or large volume customer,Knoxville,1,1
+37950,TN,Post Office or large volume customer,Knoxville,1,1
+37995,TN,Post Office or large volume customer,Knoxville,1,1
+37996,TN,ZIP Code Area,Knoxville,1,1
+37997,TN,Post Office or large volume customer,Knoxville,1,1
+37998,TN,ZIP Code Area,Knoxville,2,2
+38001,TN,ZIP Code Area,Alamo,2,2
+38002,TN,ZIP Code Area,Arlington,1,1
+38004,TN,ZIP Code Area,Atoka,2,2
+38006,TN,ZIP Code Area,Bells,2,2
+38007,TN,Post Office or large volume customer,Bogota,5,5
+38008,TN,ZIP Code Area,Bolivar,9,9
+38010,TN,Post Office or large volume customer,Braden,2,2
+38011,TN,ZIP Code Area,Brighton,2,2
+38012,TN,ZIP Code Area,Brownsville,7,7
+38014,TN,Post Office or large volume customer,Brunswick,1,1
+38015,TN,ZIP Code Area,Burlison,2,2
+38016,TN,ZIP Code Area,Cordova,1,1
+38017,TN,ZIP Code Area,Collierville,1,1
+38018,TN,ZIP Code Area,Cordova,1,1
+38019,TN,ZIP Code Area,Covington,2,2
+38021,TN,Post Office or large volume customer,Crockett Mills,6,6
+38023,TN,ZIP Code Area,Drummonds,2,2
+38024,TN,ZIP Code Area,Dyersburg,4,4
+38025,TN,Post Office or large volume customer,Dyersburg,4,4
+38027,TN,Post Office or large volume customer,Collierville,1,1
+38028,TN,ZIP Code Area,Eads,2,2
+38029,TN,Post Office or large volume customer,Ellendale,1,1
+38030,TN,ZIP Code Area,Finley,5,5
+38034,TN,ZIP Code Area,Friendship,6,6
+38036,TN,Post Office or large volume customer,Gallaway,2,2
+38037,TN,ZIP Code Area,Gates,9,9
+38039,TN,ZIP Code Area,Grand Junction,2,2
+38040,TN,ZIP Code Area,Halls,9,9
+38041,TN,ZIP Code Area,Henning,8,8
+38042,TN,ZIP Code Area,Hickory Valley,9,9
+38044,TN,ZIP Code Area,Hornsby,3,3
+38045,TN,Post Office or large volume customer,Laconia,2,2
+38046,TN,ZIP Code Area,La Grange,2,2
+38047,TN,ZIP Code Area,Lenox,5,5
+38048,TN,Post Office or large volume customer,Macon,2,2
+38049,TN,ZIP Code Area,Mason,2,2
+38050,TN,Post Office or large volume customer,Maury City,3,3
+38052,TN,ZIP Code Area,Middleton,10,10
+38053,TN,ZIP Code Area,Millington,2,2
+38054,TN,Post Office or large volume customer,Millington,2,2
+38055,TN,Post Office or large volume customer,Millington,2,2
+38057,TN,ZIP Code Area,Moscow,2,2
+38058,TN,ZIP Code Area,Munford,2,2
+38059,TN,ZIP Code Area,Newbern,5,5
+38060,TN,ZIP Code Area,Oakland,2,2
+38061,TN,ZIP Code Area,Pocahontas,10,10
+38063,TN,ZIP Code Area,Ripley,8,8
+38066,TN,ZIP Code Area,Rossville,2,2
+38067,TN,ZIP Code Area,Saulsbury,2,2
+38068,TN,ZIP Code Area,Somerville,2,2
+38069,TN,ZIP Code Area,Stanton,3,3
+38070,TN,Post Office or large volume customer,Tigrett,5,5
+38071,TN,Post Office or large volume customer,Tipton,2,2
+38075,TN,ZIP Code Area,Whiteville,9,9
+38076,TN,ZIP Code Area,Williston,2,2
+38077,TN,Post Office or large volume customer,Wynnburg,5,5
+38079,TN,ZIP Code Area,Tiptonville,10,10
+38080,TN,ZIP Code Area,Ridgely,5,5
+38083,TN,Post Office or large volume customer,Millington,2,2
+38088,TN,Post Office or large volume customer,Cordova,1,1
+38101,TN,Post Office or large volume customer,Memphis,1,1
+38103,TN,ZIP Code Area,Memphis,1,1
+38104,TN,ZIP Code Area,Memphis,1,1
+38105,TN,ZIP Code Area,Memphis,1,1
+38106,TN,ZIP Code Area,Memphis,1,1
+38107,TN,ZIP Code Area,Memphis,1,1
+38108,TN,ZIP Code Area,Memphis,1,1
+38109,TN,ZIP Code Area,Memphis,1,1
+38111,TN,ZIP Code Area,Memphis,1,1
+38112,TN,ZIP Code Area,Memphis,1,1
+38113,TN,ZIP Code Area,Memphis,1,1
+38114,TN,ZIP Code Area,Memphis,1,1
+38115,TN,ZIP Code Area,Memphis,1,1
+38116,TN,ZIP Code Area,Memphis,1,1
+38117,TN,ZIP Code Area,Memphis,1,1
+38118,TN,ZIP Code Area,Memphis,1,1
+38119,TN,ZIP Code Area,Memphis,1,1
+38120,TN,ZIP Code Area,Memphis,1,1
+38122,TN,ZIP Code Area,Memphis,1,1
+38124,TN,Post Office or large volume customer,Memphis,1,1
+38125,TN,ZIP Code Area,Memphis,1,1
+38126,TN,ZIP Code Area,Memphis,1,1
+38127,TN,ZIP Code Area,Memphis,1,1
+38128,TN,ZIP Code Area,Memphis,1,1
+38130,TN,Post Office or large volume customer,Memphis,1,1
+38131,TN,ZIP Code Area,Memphis,1,1
+38132,TN,ZIP Code Area,Memphis,1,1
+38133,TN,ZIP Code Area,Memphis,1,1
+38134,TN,ZIP Code Area,Memphis,1,1
+38135,TN,ZIP Code Area,Memphis,1,1
+38136,TN,Post Office or large volume customer,Memphis,1,1
+38137,TN,Post Office or large volume customer,Memphis,1,1
+38138,TN,ZIP Code Area,Germantown,1,1
+38139,TN,ZIP Code Area,Germantown,1,1
+38141,TN,ZIP Code Area,Memphis,1,1
+38145,TN,Post Office or large volume customer,Memphis,1,1
+38148,TN,Post Office or large volume customer,Memphis,1,1
+38150,TN,Post Office or large volume customer,Memphis,1,1
+38151,TN,Post Office or large volume customer,Memphis,1,1
+38152,TN,ZIP Code Area,Memphis,1,1
+38157,TN,Post Office or large volume customer,Memphis,1,1
+38159,TN,Post Office or large volume customer,Memphis,1,1
+38161,TN,Post Office or large volume customer,Memphis,1,1
+38163,TN,Post Office or large volume customer,Memphis,1,1
+38166,TN,Post Office or large volume customer,Memphis,1,1
+38167,TN,Post Office or large volume customer,Memphis,1,1
+38168,TN,Post Office or large volume customer,Memphis,1,1
+38173,TN,Post Office or large volume customer,Memphis,1,1
+38174,TN,Post Office or large volume customer,Memphis,1,1
+38175,TN,Post Office or large volume customer,Memphis,1,1
+38177,TN,Post Office or large volume customer,Memphis,1,1
+38181,TN,Post Office or large volume customer,Memphis,1,1
+38182,TN,Post Office or large volume customer,Memphis,1,1
+38183,TN,Post Office or large volume customer,Germantown,1,1
+38184,TN,Post Office or large volume customer,Memphis,1,1
+38186,TN,Post Office or large volume customer,Memphis,1,1
+38187,TN,Post Office or large volume customer,Memphis,1,1
+38188,TN,Post Office or large volume customer,Memphis,1,1
+38190,TN,Post Office or large volume customer,Memphis,1,1
+38193,TN,Post Office or large volume customer,Memphis,1,1
+38194,TN,Post Office or large volume customer,Memphis,1,1
+38197,TN,Post Office or large volume customer,Memphis,1,1
+38201,TN,ZIP Code Area,Mc Kenzie,7,7
+38220,TN,ZIP Code Area,Atwood,9,9
+38221,TN,ZIP Code Area,Big Sandy,5,5
+38222,TN,ZIP Code Area,Buchanan,10,10.2
+38223,TN,Post Office or large volume customer,Como,5,5
+38224,TN,ZIP Code Area,Cottage Grove,5,5
+38225,TN,ZIP Code Area,Dresden,10,10
+38226,TN,ZIP Code Area,Dukedom,10,10
+38229,TN,ZIP Code Area,Gleason,9,9
+38230,TN,ZIP Code Area,Greenfield,10,10
+38231,TN,ZIP Code Area,Henry,5,5
+38232,TN,ZIP Code Area,Hornbeak,6,6
+38233,TN,ZIP Code Area,Kenton,10,10
+38235,TN,Post Office or large volume customer,Mc Lemoresville,9,9
+38236,TN,ZIP Code Area,Mansfield,6,6
+38237,TN,ZIP Code Area,Martin,4,4
+38238,TN,ZIP Code Area,Martin,4,4
+38240,TN,ZIP Code Area,Obion,5,5
+38241,TN,ZIP Code Area,Palmersville,10,10
+38242,TN,ZIP Code Area,Paris,4,4
+38251,TN,ZIP Code Area,Puryear,6,6
+38253,TN,ZIP Code Area,Rives,5,5
+38254,TN,Post Office or large volume customer,Samburg,6,6
+38255,TN,ZIP Code Area,Sharon,5,5
+38256,TN,ZIP Code Area,Springville,6,6
+38257,TN,ZIP Code Area,South Fulton,5,5
+38258,TN,ZIP Code Area,Trezevant,9,9
+38259,TN,ZIP Code Area,Trimble,5,5
+38260,TN,ZIP Code Area,Troy,5,5
+38261,TN,ZIP Code Area,Union City,4,4
+38271,TN,Post Office or large volume customer,Woodland Mills,5,5
+38281,TN,Post Office or large volume customer,Union City,4,4
+38301,TN,ZIP Code Area,Jackson,1,1
+38302,TN,Post Office or large volume customer,Jackson,1,1
+38303,TN,Post Office or large volume customer,Jackson,1,1
+38305,TN,ZIP Code Area,Jackson,1,1
+38308,TN,Post Office or large volume customer,Jackson,1,1
+38310,TN,ZIP Code Area,Adamsville,10,10
+38311,TN,ZIP Code Area,Bath Springs,9,9
+38313,TN,ZIP Code Area,Beech Bluff,2,2
+38314,TN,Post Office or large volume customer,Jackson,1,1
+38315,TN,ZIP Code Area,Bethel Springs,10,10
+38316,TN,ZIP Code Area,Bradford,10,10
+38317,TN,ZIP Code Area,Bruceton,10,10
+38318,TN,ZIP Code Area,Buena Vista,10,10
+38320,TN,ZIP Code Area,Camden,10,10
+38321,TN,ZIP Code Area,Cedar Grove,2,2
+38324,TN,Post Office or large volume customer,Clarksburg,10,10
+38326,TN,ZIP Code Area,Counce,10,10
+38327,TN,ZIP Code Area,Crump,8,8
+38328,TN,ZIP Code Area,Darden,10,10
+38329,TN,ZIP Code Area,Decaturville,10,10
+38330,TN,ZIP Code Area,Dyer,10,10
+38331,TN,Post Office or large volume customer,Eaton,10,10
+38332,TN,ZIP Code Area,Enville,8,8
+38333,TN,ZIP Code Area,Eva,10,10
+38334,TN,ZIP Code Area,Finger,10,10
+38336,TN,Post Office or large volume customer,Fruitvale,2,2
+38337,TN,ZIP Code Area,Gadsden,2,2
+38338,TN,Post Office or large volume customer,Gibson,3,3
+38339,TN,ZIP Code Area,Guys,10,10
+38340,TN,ZIP Code Area,Henderson,7,7.1
+38341,TN,ZIP Code Area,Holladay,10,10
+38342,TN,ZIP Code Area,Hollow Rock,10,10
+38343,TN,ZIP Code Area,Humboldt,7,7
+38344,TN,ZIP Code Area,Huntingdon,10,10
+38345,TN,ZIP Code Area,Huron,3,3
+38346,TN,Post Office or large volume customer,Idlewild,10,10
+38347,TN,ZIP Code Area,Jacks Creek,8,8
+38348,TN,ZIP Code Area,Lavinia,2,2
+38351,TN,ZIP Code Area,Lexington,10,10
+38352,TN,ZIP Code Area,Luray,2,2
+38355,TN,ZIP Code Area,Medina,2,2
+38356,TN,ZIP Code Area,Medon,2,2
+38357,TN,ZIP Code Area,Michie,10,10
+38358,TN,ZIP Code Area,Milan,7,7
+38359,TN,ZIP Code Area,Milledgeville,10,10
+38361,TN,ZIP Code Area,Morris Chapel,8,8
+38362,TN,ZIP Code Area,Oakfield,2,2
+38363,TN,ZIP Code Area,Parsons,10,10
+38365,TN,Post Office or large volume customer,Pickwick Dam,10,10
+38366,TN,ZIP Code Area,Pinson,2,2
+38367,TN,ZIP Code Area,Ramer,10,10
+38368,TN,ZIP Code Area,Reagan,10,10
+38369,TN,ZIP Code Area,Rutherford,10,10
+38370,TN,ZIP Code Area,Saltillo,8,8
+38371,TN,ZIP Code Area,Sardis,10,10
+38372,TN,ZIP Code Area,Savannah,7,7
+38374,TN,ZIP Code Area,Scotts Hill,10,10
+38375,TN,ZIP Code Area,Selmer,10,10
+38376,TN,ZIP Code Area,Shiloh,10,10
+38377,TN,Post Office or large volume customer,Silerton,2,2
+38378,TN,Post Office or large volume customer,Spring Creek,2,2
+38379,TN,ZIP Code Area,Stantonville,10,10
+38380,TN,ZIP Code Area,Sugar Tree,10,10
+38381,TN,ZIP Code Area,Toone,3,3
+38382,TN,ZIP Code Area,Trenton,2,2
+38387,TN,ZIP Code Area,Westport,10,10
+38388,TN,ZIP Code Area,Wildersville,10,10
+38389,TN,Post Office or large volume customer,Yorkville,5,5
+38390,TN,ZIP Code Area,Yuma,10,10
+38391,TN,ZIP Code Area,Denmark,2,2
+38392,TN,ZIP Code Area,Mercer,2,2
+38393,TN,Post Office or large volume customer,Chewalla,10,10
+38401,TN,ZIP Code Area,Columbia,4,4
+38402,TN,Post Office or large volume customer,Columbia,4,4
+38425,TN,ZIP Code Area,Clifton,10,10
+38449,TN,ZIP Code Area,Ardmore,2,2
+38450,TN,ZIP Code Area,Collinwood,10,10
+38451,TN,ZIP Code Area,Culleoka,5,5
+38452,TN,ZIP Code Area,Cypress Inn,3,3
+38453,TN,ZIP Code Area,Dellrose,5,5
+38454,TN,ZIP Code Area,Duck River,10,10
+38455,TN,Post Office or large volume customer,Elkton,2,2
+38456,TN,ZIP Code Area,Ethridge,5,5
+38457,TN,ZIP Code Area,Five Points,5,5
+38459,TN,ZIP Code Area,Frankewing,5,5
+38460,TN,ZIP Code Area,Goodspring,10,10
+38461,TN,ZIP Code Area,Hampshire,5,5
+38462,TN,ZIP Code Area,Hohenwald,10,10
+38463,TN,ZIP Code Area,Iron City,10,10
+38464,TN,ZIP Code Area,Lawrenceburg,5,5
+38468,TN,ZIP Code Area,Leoma,5,5
+38469,TN,ZIP Code Area,Loretto,5,5
+38471,TN,ZIP Code Area,Lutts,3,3
+38472,TN,ZIP Code Area,Lynnville,5,5
+38473,TN,ZIP Code Area,Minor Hill,10,10
+38474,TN,ZIP Code Area,Mount Pleasant,5,5
+38475,TN,ZIP Code Area,Olivehill,8,8
+38476,TN,ZIP Code Area,Primm Springs,2,2
+38477,TN,ZIP Code Area,Prospect,10,10
+38478,TN,ZIP Code Area,Pulaski,10,10
+38481,TN,ZIP Code Area,Saint Joseph,10,10
+38482,TN,ZIP Code Area,Santa Fe,2,2
+38483,TN,ZIP Code Area,Summertown,5,5
+38485,TN,ZIP Code Area,Waynesboro,10,10
+38486,TN,ZIP Code Area,Westpoint,10,10
+38487,TN,ZIP Code Area,Williamsport,2,2
+38488,TN,ZIP Code Area,Taft,2,2
+38501,TN,ZIP Code Area,Cookeville,4,4
+38502,TN,Post Office or large volume customer,Cookeville,4,4
+38503,TN,Post Office or large volume customer,Cookeville,4,4
+38504,TN,ZIP Code Area,Allardt,10,10
+38505,TN,ZIP Code Area,Cookeville,4,4
+38506,TN,ZIP Code Area,Cookeville,4,4
+38541,TN,ZIP Code Area,Allons,5,5
+38542,TN,ZIP Code Area,Allred,10,10
+38543,TN,ZIP Code Area,Alpine,10,10
+38544,TN,ZIP Code Area,Baxter,5,5
+38545,TN,ZIP Code Area,Bloomington Springs,5,5
+38547,TN,ZIP Code Area,Brush Creek,3,3
+38548,TN,ZIP Code Area,Buffalo Valley,5,5
+38549,TN,ZIP Code Area,Byrdstown,10,10
+38550,TN,Post Office or large volume customer,Campaign,5,5
+38551,TN,ZIP Code Area,Celina,10,10
+38552,TN,ZIP Code Area,Chestnut Mound,10,10
+38553,TN,ZIP Code Area,Clarkrange,10,10
+38554,TN,ZIP Code Area,Crawford,10,10
+38555,TN,ZIP Code Area,Crossville,4,4
+38556,TN,ZIP Code Area,Jamestown,10,10
+38557,TN,Post Office or large volume customer,Crossville,4,4
+38558,TN,ZIP Code Area,Crossville,7,7.2
+38559,TN,ZIP Code Area,Doyle,10,10
+38560,TN,ZIP Code Area,Elmwood,10,10
+38562,TN,ZIP Code Area,Gainesboro,5,5
+38563,TN,ZIP Code Area,Gordonsville,3,3
+38564,TN,ZIP Code Area,Granville,5,5
+38565,TN,ZIP Code Area,Grimsley,10,10
+38567,TN,ZIP Code Area,Hickman,3,3
+38568,TN,ZIP Code Area,Hilham,5,5
+38569,TN,ZIP Code Area,Lancaster,3,3
+38570,TN,ZIP Code Area,Livingston,5,5
+38571,TN,ZIP Code Area,Crossville,5,5
+38572,TN,ZIP Code Area,Crossville,4,4
+38573,TN,ZIP Code Area,Monroe,10,10
+38574,TN,ZIP Code Area,Monterey,10,10.2
+38575,TN,ZIP Code Area,Moss,10,10
+38577,TN,ZIP Code Area,Pall Mall,10,10
+38578,TN,ZIP Code Area,Pleasant Hill,5,5
+38579,TN,ZIP Code Area,Quebeck,10,10
+38580,TN,ZIP Code Area,Rickman,5,5
+38581,TN,ZIP Code Area,Rock Island,5,5
+38582,TN,ZIP Code Area,Silver Point,5,5
+38583,TN,ZIP Code Area,Sparta,5,5
+38585,TN,ZIP Code Area,Spencer,10,10
+38587,TN,ZIP Code Area,Walling,10,10
+38588,TN,ZIP Code Area,Whitleyville,10,10
+38589,TN,ZIP Code Area,Wilder,10,10
+42223,TN,ZIP Code Area,Fort Campbell,1,1

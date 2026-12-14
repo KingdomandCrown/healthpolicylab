@@ -1,0 +1,316 @@
+FIPS,State,County_Name,Attribute,Value
+20001,KS,Allen County,Population_2020,12526
+20001,KS,Allen County,RUCC_2023,7
+20001,KS,Allen County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20003,KS,Anderson County,Population_2020,7836
+20003,KS,Anderson County,RUCC_2023,8
+20003,KS,Anderson County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20005,KS,Atchison County,Population_2020,16348
+20005,KS,Atchison County,RUCC_2023,6
+20005,KS,Atchison County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+20007,KS,Barber County,Population_2020,4228
+20007,KS,Barber County,RUCC_2023,9
+20007,KS,Barber County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20009,KS,Barton County,Population_2020,25493
+20009,KS,Barton County,RUCC_2023,7
+20009,KS,Barton County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20011,KS,Bourbon County,Population_2020,14360
+20011,KS,Bourbon County,RUCC_2023,6
+20011,KS,Bourbon County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+20013,KS,Brown County,Population_2020,9508
+20013,KS,Brown County,RUCC_2023,8
+20013,KS,Brown County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20015,KS,Butler County,Population_2020,67380
+20015,KS,Butler County,RUCC_2023,2
+20015,KS,Butler County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+20017,KS,Chase County,Population_2020,2572
+20017,KS,Chase County,RUCC_2023,8
+20017,KS,Chase County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20019,KS,Chautauqua County,Population_2020,3379
+20019,KS,Chautauqua County,RUCC_2023,9
+20019,KS,Chautauqua County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20021,KS,Cherokee County,Population_2020,19362
+20021,KS,Cherokee County,RUCC_2023,3
+20021,KS,Cherokee County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20023,KS,Cheyenne County,Population_2020,2616
+20023,KS,Cheyenne County,RUCC_2023,9
+20023,KS,Cheyenne County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20025,KS,Clark County,Population_2020,1991
+20025,KS,Clark County,RUCC_2023,9
+20025,KS,Clark County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20027,KS,Clay County,Population_2020,8117
+20027,KS,Clay County,RUCC_2023,8
+20027,KS,Clay County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20029,KS,Cloud County,Population_2020,9032
+20029,KS,Cloud County,RUCC_2023,7
+20029,KS,Cloud County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20031,KS,Coffey County,Population_2020,8360
+20031,KS,Coffey County,RUCC_2023,8
+20031,KS,Coffey County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20033,KS,Comanche County,Population_2020,1689
+20033,KS,Comanche County,RUCC_2023,9
+20033,KS,Comanche County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20035,KS,Cowley County,Population_2020,34549
+20035,KS,Cowley County,RUCC_2023,4
+20035,KS,Cowley County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+20037,KS,Crawford County,Population_2020,38972
+20037,KS,Crawford County,RUCC_2023,4
+20037,KS,Crawford County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+20039,KS,Decatur County,Population_2020,2764
+20039,KS,Decatur County,RUCC_2023,9
+20039,KS,Decatur County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20041,KS,Dickinson County,Population_2020,18402
+20041,KS,Dickinson County,RUCC_2023,6
+20041,KS,Dickinson County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+20043,KS,Doniphan County,Population_2020,7510
+20043,KS,Doniphan County,RUCC_2023,3
+20043,KS,Doniphan County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20045,KS,Douglas County,Population_2020,118785
+20045,KS,Douglas County,RUCC_2023,3
+20045,KS,Douglas County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20047,KS,Edwards County,Population_2020,2907
+20047,KS,Edwards County,RUCC_2023,9
+20047,KS,Edwards County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20049,KS,Elk County,Population_2020,2483
+20049,KS,Elk County,RUCC_2023,8
+20049,KS,Elk County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20051,KS,Ellis County,Population_2020,28934
+20051,KS,Ellis County,RUCC_2023,5
+20051,KS,Ellis County,Description,"Nonmetro - Urban population of 20,000 or more, not adjacent to a metro area"
+20053,KS,Ellsworth County,Population_2020,6376
+20053,KS,Ellsworth County,RUCC_2023,9
+20053,KS,Ellsworth County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20055,KS,Finney County,Population_2020,38470
+20055,KS,Finney County,RUCC_2023,5
+20055,KS,Finney County,Description,"Nonmetro - Urban population of 20,000 or more, not adjacent to a metro area"
+20057,KS,Ford County,Population_2020,34287
+20057,KS,Ford County,RUCC_2023,5
+20057,KS,Ford County,Description,"Nonmetro - Urban population of 20,000 or more, not adjacent to a metro area"
+20059,KS,Franklin County,Population_2020,25996
+20059,KS,Franklin County,RUCC_2023,6
+20059,KS,Franklin County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+20061,KS,Geary County,Population_2020,36739
+20061,KS,Geary County,RUCC_2023,3
+20061,KS,Geary County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20063,KS,Gove County,Population_2020,2718
+20063,KS,Gove County,RUCC_2023,9
+20063,KS,Gove County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20065,KS,Graham County,Population_2020,2415
+20065,KS,Graham County,RUCC_2023,9
+20065,KS,Graham County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20067,KS,Grant County,Population_2020,7352
+20067,KS,Grant County,RUCC_2023,7
+20067,KS,Grant County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20069,KS,Gray County,Population_2020,5653
+20069,KS,Gray County,RUCC_2023,9
+20069,KS,Gray County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20071,KS,Greeley County,Population_2020,1284
+20071,KS,Greeley County,RUCC_2023,9
+20071,KS,Greeley County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20073,KS,Greenwood County,Population_2020,6016
+20073,KS,Greenwood County,RUCC_2023,8
+20073,KS,Greenwood County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20075,KS,Hamilton County,Population_2020,2518
+20075,KS,Hamilton County,RUCC_2023,9
+20075,KS,Hamilton County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20077,KS,Harper County,Population_2020,5485
+20077,KS,Harper County,RUCC_2023,8
+20077,KS,Harper County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20079,KS,Harvey County,Population_2020,34024
+20079,KS,Harvey County,RUCC_2023,2
+20079,KS,Harvey County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+20081,KS,Haskell County,Population_2020,3780
+20081,KS,Haskell County,RUCC_2023,9
+20081,KS,Haskell County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20083,KS,Hodgeman County,Population_2020,1723
+20083,KS,Hodgeman County,RUCC_2023,9
+20083,KS,Hodgeman County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20085,KS,Jackson County,Population_2020,13232
+20085,KS,Jackson County,RUCC_2023,3
+20085,KS,Jackson County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20087,KS,Jefferson County,Population_2020,18368
+20087,KS,Jefferson County,RUCC_2023,3
+20087,KS,Jefferson County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20089,KS,Jewell County,Population_2020,2932
+20089,KS,Jewell County,RUCC_2023,9
+20089,KS,Jewell County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20091,KS,Johnson County,Population_2020,609863
+20091,KS,Johnson County,RUCC_2023,1
+20091,KS,Johnson County,Description,Metro - Counties in metro areas of 1 million population or more
+20093,KS,Kearny County,Population_2020,3983
+20093,KS,Kearny County,RUCC_2023,9
+20093,KS,Kearny County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20095,KS,Kingman County,Population_2020,7470
+20095,KS,Kingman County,RUCC_2023,8
+20095,KS,Kingman County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20097,KS,Kiowa County,Population_2020,2460
+20097,KS,Kiowa County,RUCC_2023,9
+20097,KS,Kiowa County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20099,KS,Labette County,Population_2020,20184
+20099,KS,Labette County,RUCC_2023,7
+20099,KS,Labette County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20101,KS,Lane County,Population_2020,1574
+20101,KS,Lane County,RUCC_2023,9
+20101,KS,Lane County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20103,KS,Leavenworth County,Population_2020,81881
+20103,KS,Leavenworth County,RUCC_2023,1
+20103,KS,Leavenworth County,Description,Metro - Counties in metro areas of 1 million population or more
+20105,KS,Lincoln County,Population_2020,2939
+20105,KS,Lincoln County,RUCC_2023,9
+20105,KS,Lincoln County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20107,KS,Linn County,Population_2020,9591
+20107,KS,Linn County,RUCC_2023,1
+20107,KS,Linn County,Description,Metro - Counties in metro areas of 1 million population or more
+20109,KS,Logan County,Population_2020,2762
+20109,KS,Logan County,RUCC_2023,9
+20109,KS,Logan County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20111,KS,Lyon County,Population_2020,32179
+20111,KS,Lyon County,RUCC_2023,4
+20111,KS,Lyon County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+20113,KS,McPherson County,Population_2020,30223
+20113,KS,McPherson County,RUCC_2023,7
+20113,KS,McPherson County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20115,KS,Marion County,Population_2020,11823
+20115,KS,Marion County,RUCC_2023,8
+20115,KS,Marion County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20117,KS,Marshall County,Population_2020,10038
+20117,KS,Marshall County,RUCC_2023,8
+20117,KS,Marshall County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20119,KS,Meade County,Population_2020,4055
+20119,KS,Meade County,RUCC_2023,9
+20119,KS,Meade County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20121,KS,Miami County,Population_2020,34191
+20121,KS,Miami County,RUCC_2023,1
+20121,KS,Miami County,Description,Metro - Counties in metro areas of 1 million population or more
+20123,KS,Mitchell County,Population_2020,5796
+20123,KS,Mitchell County,RUCC_2023,9
+20123,KS,Mitchell County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20125,KS,Montgomery County,Population_2020,31486
+20125,KS,Montgomery County,RUCC_2023,7
+20125,KS,Montgomery County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20127,KS,Morris County,Population_2020,5386
+20127,KS,Morris County,RUCC_2023,8
+20127,KS,Morris County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+20129,KS,Morton County,Population_2020,2701
+20129,KS,Morton County,RUCC_2023,9
+20129,KS,Morton County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20131,KS,Nemaha County,Population_2020,10273
+20131,KS,Nemaha County,RUCC_2023,9
+20131,KS,Nemaha County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20133,KS,Neosho County,Population_2020,15904
+20133,KS,Neosho County,RUCC_2023,7
+20133,KS,Neosho County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20135,KS,Ness County,Population_2020,2687
+20135,KS,Ness County,RUCC_2023,9
+20135,KS,Ness County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20137,KS,Norton County,Population_2020,5459
+20137,KS,Norton County,RUCC_2023,9
+20137,KS,Norton County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20139,KS,Osage County,Population_2020,15766
+20139,KS,Osage County,RUCC_2023,3
+20139,KS,Osage County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20141,KS,Osborne County,Population_2020,3500
+20141,KS,Osborne County,RUCC_2023,9
+20141,KS,Osborne County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20143,KS,Ottawa County,Population_2020,5735
+20143,KS,Ottawa County,RUCC_2023,9
+20143,KS,Ottawa County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20145,KS,Pawnee County,Population_2020,6253
+20145,KS,Pawnee County,RUCC_2023,9
+20145,KS,Pawnee County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20147,KS,Phillips County,Population_2020,4981
+20147,KS,Phillips County,RUCC_2023,9
+20147,KS,Phillips County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20149,KS,Pottawatomie County,Population_2020,25348
+20149,KS,Pottawatomie County,RUCC_2023,3
+20149,KS,Pottawatomie County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20151,KS,Pratt County,Population_2020,9157
+20151,KS,Pratt County,RUCC_2023,7
+20151,KS,Pratt County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20153,KS,Rawlins County,Population_2020,2561
+20153,KS,Rawlins County,RUCC_2023,9
+20153,KS,Rawlins County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20155,KS,Reno County,Population_2020,61898
+20155,KS,Reno County,RUCC_2023,4
+20155,KS,Reno County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+20157,KS,Republic County,Population_2020,4674
+20157,KS,Republic County,RUCC_2023,9
+20157,KS,Republic County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20159,KS,Rice County,Population_2020,9427
+20159,KS,Rice County,RUCC_2023,9
+20159,KS,Rice County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20161,KS,Riley County,Population_2020,71959
+20161,KS,Riley County,RUCC_2023,3
+20161,KS,Riley County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20163,KS,Rooks County,Population_2020,4919
+20163,KS,Rooks County,RUCC_2023,9
+20163,KS,Rooks County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20165,KS,Rush County,Population_2020,2956
+20165,KS,Rush County,RUCC_2023,9
+20165,KS,Rush County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20167,KS,Russell County,Population_2020,6691
+20167,KS,Russell County,RUCC_2023,9
+20167,KS,Russell County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20169,KS,Saline County,Population_2020,54303
+20169,KS,Saline County,RUCC_2023,5
+20169,KS,Saline County,Description,"Nonmetro - Urban population of 20,000 or more, not adjacent to a metro area"
+20171,KS,Scott County,Population_2020,5151
+20171,KS,Scott County,RUCC_2023,9
+20171,KS,Scott County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20173,KS,Sedgwick County,Population_2020,523824
+20173,KS,Sedgwick County,RUCC_2023,2
+20173,KS,Sedgwick County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+20175,KS,Seward County,Population_2020,21964
+20175,KS,Seward County,RUCC_2023,7
+20175,KS,Seward County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20177,KS,Shawnee County,Population_2020,178909
+20177,KS,Shawnee County,RUCC_2023,3
+20177,KS,Shawnee County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20179,KS,Sheridan County,Population_2020,2447
+20179,KS,Sheridan County,RUCC_2023,9
+20179,KS,Sheridan County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20181,KS,Sherman County,Population_2020,5927
+20181,KS,Sherman County,RUCC_2023,9
+20181,KS,Sherman County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20183,KS,Smith County,Population_2020,3570
+20183,KS,Smith County,RUCC_2023,9
+20183,KS,Smith County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20185,KS,Stafford County,Population_2020,4072
+20185,KS,Stafford County,RUCC_2023,9
+20185,KS,Stafford County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20187,KS,Stanton County,Population_2020,2084
+20187,KS,Stanton County,RUCC_2023,9
+20187,KS,Stanton County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20189,KS,Stevens County,Population_2020,5250
+20189,KS,Stevens County,RUCC_2023,9
+20189,KS,Stevens County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20191,KS,Sumner County,Population_2020,22382
+20191,KS,Sumner County,RUCC_2023,2
+20191,KS,Sumner County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+20193,KS,Thomas County,Population_2020,7930
+20193,KS,Thomas County,RUCC_2023,7
+20193,KS,Thomas County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+20195,KS,Trego County,Population_2020,2808
+20195,KS,Trego County,RUCC_2023,9
+20195,KS,Trego County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20197,KS,Wabaunsee County,Population_2020,6877
+20197,KS,Wabaunsee County,RUCC_2023,3
+20197,KS,Wabaunsee County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+20199,KS,Wallace County,Population_2020,1512
+20199,KS,Wallace County,RUCC_2023,9
+20199,KS,Wallace County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20201,KS,Washington County,Population_2020,5530
+20201,KS,Washington County,RUCC_2023,9
+20201,KS,Washington County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20203,KS,Wichita County,Population_2020,2152
+20203,KS,Wichita County,RUCC_2023,9
+20203,KS,Wichita County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20205,KS,Wilson County,Population_2020,8624
+20205,KS,Wilson County,RUCC_2023,9
+20205,KS,Wilson County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20207,KS,Woodson County,Population_2020,3115
+20207,KS,Woodson County,RUCC_2023,9
+20207,KS,Woodson County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+20209,KS,Wyandotte County,Population_2020,169245
+20209,KS,Wyandotte County,RUCC_2023,1
+20209,KS,Wyandotte County,Description,Metro - Counties in metro areas of 1 million population or more
