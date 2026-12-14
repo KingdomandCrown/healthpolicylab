@@ -1,4 +1,21 @@
 {
+  "affordability_bls_fred_bea": {
+    "name": "Affordability tracker inputs: CPI-U, QCEW, CES, income, and PCE",
+    "publisher": "BLS; Federal Reserve Bank of St. Louis (FRED); BEA",
+    "url": "https://www.bls.gov/cpi/",
+    "vintage": "through latest release as of 2026-12-12",
+    "retrieved": "2026-12-12",
+    "citation": "U.S. Bureau of Labor Statistics, Consumer Price Index and Quarterly Census of Employment and Wages, api.bls.gov; Federal Reserve Bank of St. Louis, FRED (Census median household income, BLS CES earnings, LAUS unemployment), api.stlouisfed.org; U.S. Bureau of Economic Analysis, Regional Economic Accounts SAINC1, SAINC30, SAPCE2, SAPCE4, apps.bea.gov. Accessed 2026-12-12.",
+    "script": "scripts/fetch_affordability.py",
+    "outputs": [
+      "data/clean/ks/affordability_meta.json",
+      "data/clean/ks/affordability_series.csv",
+      "data/clean/tn/affordability_meta.json",
+      "data/clean/tn/affordability_series.csv"
+    ],
+    "status": "ok",
+    "notes": "Kansas uses Midwest region / West North Central division CPI; Tennessee uses South region / East South Central division CPI."
+  },
   "ahrq_meps_ic_state": {
     "name": "MEPS Insurance Component State Tables, Table II (private sector by firm size)",
     "publisher": "Agency for Healthcare Research and Quality",
@@ -51,23 +68,6 @@
     "status": "ok",
     "notes": "Institutional rates only, for hospitals in this state's CMS enrollment file. Inpatient ratio: top 60 MS-DRGs weighted by 2024 state Medicare discharges, vs FY2026 IPPS simulated payment. Outpatient ratio (op_ratio): fixed 16-code outpatient surgery basket, sum negotiated / sum wage-adjusted CY2026 OPPS (needs 8+ codes); op_ratio_all_codes: median over all separately paid OPPS codes (SI S,T,V,Q1,Q3,J2) with a dollar rate; C-APC ratio: top 40 APCs weighted by 2024 state Medicare OPPS payment; APC price = median negotiated $ across its HCPCS codes, vs CY2026 OPPS rate wage-adjusted. Percent-of-charge contracts are counted but not priced. Signed file links expire monthly and are not stored. BCBST pays most outpatient procedures at flat surgical group rates, so the all-code median (3-4x) overstates; use the basket ratio. ED visit codes carry no institutional dollar rate in BCBST's files. BlueCard files for other Blues (bcbstn.mrf.bcbs.com) are excluded."
   },
-  "affordability_bls_fred_bea": {
-    "name": "Affordability tracker inputs: CPI-U, QCEW, CES, income, and PCE",
-    "publisher": "BLS; Federal Reserve Bank of St. Louis (FRED); BEA",
-    "url": "https://www.bls.gov/cpi/",
-    "vintage": "through latest release as of 2026-12-12",
-    "retrieved": "2026-12-12",
-    "citation": "U.S. Bureau of Labor Statistics, Consumer Price Index and Quarterly Census of Employment and Wages, api.bls.gov; Federal Reserve Bank of St. Louis, FRED (Census median household income, BLS CES earnings, LAUS unemployment), api.stlouisfed.org; U.S. Bureau of Economic Analysis, Regional Economic Accounts SAINC1, SAINC30, SAPCE2, SAPCE4, apps.bea.gov. Accessed 2026-12-12.",
-    "script": "scripts/fetch_affordability.py",
-    "outputs": [
-      "data/clean/ks/affordability_meta.json",
-      "data/clean/ks/affordability_series.csv",
-      "data/clean/tn/affordability_meta.json",
-      "data/clean/tn/affordability_series.csv"
-    ],
-    "status": "ok",
-    "notes": "Kansas uses Midwest region / West North Central division CPI; Tennessee uses South region / East South Central division CPI."
-  },
   "cdc_places_county": {
     "name": "PLACES: Local Data for Better Health, County Data, 2025 release",
     "publisher": "Centers for Disease Control and Prevention",
@@ -99,6 +99,38 @@
     ],
     "status": "ok",
     "notes": "Model-based small-area estimates (BRFSS); see the PLACES methodology."
+  },
+  "cdc_places_trend_ks": {
+    "name": "PLACES: Local Data for Better Health, County Data, all releases",
+    "publisher": "Centers for Disease Control and Prevention",
+    "url": "https://chronicdata.cdc.gov/",
+    "download_url": "https://chronicdata.cdc.gov/resource/<release id>.json",
+    "vintage": "2020, 2021, 2022, 2023, 2024, 2025 releases",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Disease Control and Prevention. PLACES: Local Data for Better Health, County Data, 2020-2025 releases. chronicdata.cdc.gov. Accessed 2026-12-14.",
+    "script": "scripts/fetch_cdc_places_trend.py",
+    "outputs": [
+      "data/clean/ks/cdc_places_county_trend.csv",
+      "data/clean/ks/cdc_places_state_trend.json"
+    ],
+    "status": "ok",
+    "notes": "Model-based small-area estimates (BRFSS). Release-to-release changes mix real change and method revisions."
+  },
+  "cdc_places_trend_tn": {
+    "name": "PLACES: Local Data for Better Health, County Data, all releases",
+    "publisher": "Centers for Disease Control and Prevention",
+    "url": "https://chronicdata.cdc.gov/",
+    "download_url": "https://chronicdata.cdc.gov/resource/<release id>.json",
+    "vintage": "2020, 2021, 2022, 2023, 2024, 2025 releases",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Disease Control and Prevention. PLACES: Local Data for Better Health, County Data, 2020-2025 releases. chronicdata.cdc.gov. Accessed 2026-12-14.",
+    "script": "scripts/fetch_cdc_places_trend.py",
+    "outputs": [
+      "data/clean/tn/cdc_places_county_trend.csv",
+      "data/clean/tn/cdc_places_state_trend.json"
+    ],
+    "status": "ok",
+    "notes": "Model-based small-area estimates (BRFSS). Release-to-release changes mix real change and method revisions."
   },
   "cdc_places_zcta": {
     "name": "PLACES: Local Data for Better Health, ZCTA Data, 2025 release",
@@ -634,6 +666,24 @@
     "status": "blocked: www.ers.usda.gov returns 403 to scripted downloads",
     "notes": "Workaround: download the CSV in a browser and save it to data/raw/usda_ers/ under the same file name; this script then trims it."
   },
+  "federal_rules": {
+    "name": "Federal Register: CMS, HHS, Treasury, and Labor rules on lab levers",
+    "publisher": "Office of the Federal Register (NARA) and U.S. Government Publishing Office",
+    "url": "https://www.federalregister.gov/",
+    "download_url": "https://www.federalregister.gov/api/v1/documents.json",
+    "vintage": "Published 2024-01-01 to 2026-12-14",
+    "retrieved": "2026-12-14",
+    "citation": "Federal Register API, final and proposed rules from 2024-01-01; official PDFs from GovInfo. Retrieved 2026-12-14.",
+    "script": "scripts/fetch_federal_rules.py",
+    "outputs": [
+      "data/clean/ks/federal_rules.csv",
+      "data/clean/ks/federal_rules.json",
+      "data/clean/tn/federal_rules.csv",
+      "data/clean/tn/federal_rules.json"
+    ],
+    "status": "ok",
+    "notes": "Full-text topic searches, filtered by title/abstract keywords. Same federal list in both states' files."
+  },
   "hrsa_health_center_sites": {
     "name": "Health Center Service Delivery and Look-Alike Sites",
     "publisher": "Health Resources and Services Administration",
@@ -725,6 +775,44 @@
     "outputs": [],
     "status": "blocked",
     "notes": "Not pulled. www.kancare.ks.gov and www.kdhe.ks.gov are allowed by the network but the sites answer 403 to scripted downloads. KanCare MCO capitation by year is covered from CMS-64 (cms64_fmr) and MCO enrollment from data.medicaid.gov. Kansas does not post MCO rate certifications; a KORA request is the route for rate-cell detail."
+  },
+  "ks_legislature_bills": {
+    "name": "Kansas Legislature bill status (health bills)",
+    "publisher": "Kansas Legislature, Kansas Legislative Information Systems and Services",
+    "url": "https://www.kslegislature.gov/li/",
+    "download_url": "https://www.kslegislature.gov/li/api/v13/rev-1/bill_status/",
+    "vintage": "2025-2026 biennium, pulled 2026-12-14",
+    "retrieved": "2026-12-14",
+    "citation": "Kansas Legislature. Bill status API, 2025-2026 biennium. kslegislature.gov. Retrieved 2026-12-14.",
+    "script": "scripts/fetch_ks_legislature.py",
+    "outputs": [
+      "data/clean/ks/ks_legislature_bills.csv",
+      "data/clean/ks/ks_legislature_bills.json"
+    ],
+    "status": "ok",
+    "notes": "Health bills = HB/SB referred to a health or insurance committee, or with a health keyword in the short title. Kansas only; the Tennessee legislature host is not reachable from this environment."
+  },
+  "medicaid_download": {
+    "name": "Medicaid enrollment and expenditure bulk files (PI enrollment, T-MSIS eligibility groups, CMS-64 quarterly)",
+    "publisher": "Centers for Medicare & Medicaid Services, Medicaid.gov",
+    "url": "https://data.medicaid.gov/",
+    "download_url": "https://download.medicaid.gov/data/",
+    "vintage": "PI 2026-11-30; eligibility groups 2025-10-20; CMS-64 quarterly 2026-02-17",
+    "retrieved": "2026-12-14",
+    "citation": "CMS, Medicaid.gov: State Medicaid and CHIP Applications, Eligibility Determinations, and Enrollment Data; Major Eligibility Group Information for Medicaid and CHIP Beneficiaries by Year; Medicaid CMS-64 New Adult Group Expenditures. Retrieved 2026-12-14.",
+    "script": "scripts/fetch_medicaid_download.py",
+    "outputs": [
+      "data/clean/ks/medicaid_dl_eligibility_groups.csv",
+      "data/clean/ks/medicaid_dl_enrollment_monthly.csv",
+      "data/clean/ks/medicaid_dl_spending_quarterly.csv",
+      "data/clean/ks/medicaid_dl_summary.json",
+      "data/clean/tn/medicaid_dl_eligibility_groups.csv",
+      "data/clean/tn/medicaid_dl_enrollment_monthly.csv",
+      "data/clean/tn/medicaid_dl_spending_quarterly.csv",
+      "data/clean/tn/medicaid_dl_summary.json"
+    ],
+    "status": "ok",
+    "notes": "Spending = total computable medical assistance (MAP) from the CMS-64 new adult group dataset, which carries every state's total; neither Kansas nor Tennessee has an expansion group."
   },
   "medicaid_gov_applications_enrollment": {
     "name": "State Medicaid and CHIP Applications, Eligibility Determinations, and Enrollment Data",

@@ -1,0 +1,113 @@
+{
+ "state": "TN",
+ "generated": "2026-12-14",
+ "years": [
+  {
+   "ffy": 2015,
+   "spending": 9018018631,
+   "federal_share": 5886661371,
+   "federal_pct": 65.3,
+   "avg_enrollment": null,
+   "per_enrollee": null
+  },
+  {
+   "ffy": 2016,
+   "spending": 9756591467,
+   "federal_share": 6363496402,
+   "federal_pct": 65.2,
+   "avg_enrollment": null,
+   "per_enrollee": null
+  },
+  {
+   "ffy": 2017,
+   "spending": 9041531552,
+   "federal_share": 5887453259,
+   "federal_pct": 65.1,
+   "avg_enrollment": null,
+   "per_enrollee": null
+  },
+  {
+   "ffy": 2018,
+   "spending": 9789400552,
+   "federal_share": 6498602088,
+   "federal_pct": 66.4,
+   "avg_enrollment": 1495995,
+   "per_enrollee": 6544
+  },
+  {
+   "ffy": 2019,
+   "spending": 10215653381,
+   "federal_share": 6749839713,
+   "federal_pct": 66.1,
+   "avg_enrollment": 1439819,
+   "per_enrollee": 7095
+  },
+  {
+   "ffy": 2020,
+   "spending": 11432563600,
+   "federal_share": 7980425385,
+   "federal_pct": 69.8,
+   "avg_enrollment": 1476977,
+   "per_enrollee": 7741
+  },
+  {
+   "ffy": 2021,
+   "spending": 10736080123,
+   "federal_share": 7778732441,
+   "federal_pct": 72.5,
+   "avg_enrollment": 1573779,
+   "per_enrollee": 6822
+  },
+  {
+   "ffy": 2022,
+   "spending": 12213811487,
+   "federal_share": 8881647063,
+   "federal_pct": 72.7,
+   "avg_enrollment": 1688375,
+   "per_enrollee": 7234
+  },
+  {
+   "ffy": 2023,
+   "spending": 12445001753,
+   "federal_share": 8856213409,
+   "federal_pct": 71.2,
+   "avg_enrollment": 1779483,
+   "per_enrollee": 6994
+  },
+  {
+   "ffy": 2024,
+   "spending": 13129747508,
+   "federal_share": 8625943990,
+   "federal_pct": 65.7,
+   "avg_enrollment": 1539986,
+   "per_enrollee": 8526
+  }
+ ],
+ "peak": {
+  "month": "2023-05",
+  "enrollment": 1814686.0
+ },
+ "latest": {
+  "month": "2026-08",
+  "enrollment": 1382363.0,
+  "child": 821048.0,
+  "adult": 561315.0
+ },
+ "sources": {
+  "pi": {
+   "title": "State Medicaid and CHIP Applications, Eligibility Determinations, and Enrollment Data",
+   "url": "https://download.medicaid.gov/data/pi-dataset-november-2026-release.csv",
+   "modified": "2026-11-30"
+  },
+  "elig": {
+   "title": "Major Eligibility Group Information for Medicaid and CHIP Beneficiaries by Year",
+   "url": "https://download.medicaid.gov/data/MajorEligibilityGroup-anul-102025.csv",
+   "modified": "2025-10-20"
+  },
+  "cms64q": {
+   "title": "Medicaid CMS-64 New Adult Group Expenditures",
+   "url": "https://download.medicaid.gov/data/medicaid-cms-64-new-adult-group-expenditures-dataset-02172026.csv",
+   "modified": "2026-02-17"
+  }
+ }
+}
