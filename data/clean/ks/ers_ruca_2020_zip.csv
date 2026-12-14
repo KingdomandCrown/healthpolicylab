@@ -1,0 +1,748 @@
+ZIPCode,State,ZIPCodeType,POName,PrimaryRUCA,SecondaryRUCA
+66002,KS,ZIP Code Area,Atchison,4,4
+66006,KS,ZIP Code Area,Baldwin City,10,10
+66007,KS,ZIP Code Area,Basehor,2,2
+66008,KS,ZIP Code Area,Bendena,2,2
+66010,KS,ZIP Code Area,Blue Mound,10,10
+66012,KS,ZIP Code Area,Bonner Springs,1,1
+66013,KS,ZIP Code Area,Bucyrus,2,2
+66014,KS,ZIP Code Area,Centerville,10,10
+66015,KS,ZIP Code Area,Colony,10,10
+66016,KS,ZIP Code Area,Cummings,5,5
+66017,KS,ZIP Code Area,Denton,10,10
+66018,KS,ZIP Code Area,De Soto,2,2
+66020,KS,ZIP Code Area,Easton,5,5
+66021,KS,ZIP Code Area,Edgerton,2,2
+66023,KS,ZIP Code Area,Effingham,5,5
+66024,KS,ZIP Code Area,Elwood,1,1
+66025,KS,ZIP Code Area,Eudora,2,2
+66026,KS,ZIP Code Area,Fontana,2,2
+66027,KS,ZIP Code Area,Fort Leavenworth,4,4
+66030,KS,ZIP Code Area,Gardner,1,1
+66031,KS,ZIP Code Area,New Century,1,1
+66032,KS,ZIP Code Area,Garnett,10,10
+66033,KS,ZIP Code Area,Greeley,10,10
+66035,KS,ZIP Code Area,Highland,10,10
+66036,KS,Post Office or large volume customer,Hillsdale,2,2
+66039,KS,ZIP Code Area,Kincaid,10,10
+66040,KS,ZIP Code Area,La Cygne,2,2
+66041,KS,ZIP Code Area,Lancaster,5,5
+66042,KS,ZIP Code Area,Lane,3,3
+66043,KS,ZIP Code Area,Lansing,4,4
+66044,KS,ZIP Code Area,Lawrence,1,1
+66045,KS,ZIP Code Area,Lawrence,1,1
+66046,KS,ZIP Code Area,Lawrence,1,1
+66047,KS,ZIP Code Area,Lawrence,1,1
+66048,KS,ZIP Code Area,Leavenworth,4,4
+66049,KS,ZIP Code Area,Lawrence,1,1
+66050,KS,ZIP Code Area,Lecompton,2,2
+66051,KS,Post Office or large volume customer,Olathe,1,1
+66052,KS,ZIP Code Area,Linwood,2,2
+66053,KS,ZIP Code Area,Louisburg,2,2
+66054,KS,ZIP Code Area,Mc Louth,10,10
+66056,KS,ZIP Code Area,Mound City,10,10
+66058,KS,ZIP Code Area,Muscotah,5,5
+66060,KS,ZIP Code Area,Nortonville,10,10
+66061,KS,ZIP Code Area,Olathe,1,1
+66062,KS,ZIP Code Area,Olathe,1,1
+66063,KS,Post Office or large volume customer,Olathe,1,1
+66064,KS,ZIP Code Area,Osawatomie,10,10
+66066,KS,ZIP Code Area,Oskaloosa,10,10
+66067,KS,ZIP Code Area,Ottawa,4,4
+66070,KS,ZIP Code Area,Ozawkie,2,2
+66071,KS,ZIP Code Area,Paola,2,2
+66072,KS,ZIP Code Area,Parker,10,10
+66073,KS,ZIP Code Area,Perry,2,2
+66075,KS,ZIP Code Area,Pleasanton,10,10
+66076,KS,ZIP Code Area,Pomona,5,5
+66078,KS,ZIP Code Area,Princeton,3,3
+66079,KS,ZIP Code Area,Rantoul,3,3
+66080,KS,ZIP Code Area,Richmond,3,3
+66083,KS,ZIP Code Area,Spring Hill,2,2
+66085,KS,ZIP Code Area,Stilwell,1,1
+66086,KS,ZIP Code Area,Tonganoxie,2,2
+66087,KS,ZIP Code Area,Troy,2,2
+66088,KS,ZIP Code Area,Valley Falls,10,10
+66090,KS,ZIP Code Area,Wathena,1,1
+66091,KS,ZIP Code Area,Welda,10,10
+66092,KS,ZIP Code Area,Wellsville,2,2
+66093,KS,ZIP Code Area,Westphalia,10,10
+66094,KS,ZIP Code Area,White Cloud,10,10
+66095,KS,ZIP Code Area,Williamsburg,3,3
+66097,KS,ZIP Code Area,Winchester,10,10
+66101,KS,ZIP Code Area,Kansas City,1,1
+66102,KS,ZIP Code Area,Kansas City,1,1
+66103,KS,ZIP Code Area,Kansas City,1,1
+66104,KS,ZIP Code Area,Kansas City,1,1
+66105,KS,ZIP Code Area,Kansas City,1,1
+66106,KS,ZIP Code Area,Kansas City,1,1
+66109,KS,ZIP Code Area,Kansas City,1,1
+66110,KS,Post Office or large volume customer,Kansas City,1,1
+66111,KS,ZIP Code Area,Kansas City,1,1
+66112,KS,ZIP Code Area,Kansas City,1,1
+66113,KS,ZIP Code Area,Edwardsville,1,1
+66115,KS,ZIP Code Area,Kansas City,1,1
+66117,KS,Post Office or large volume customer,Kansas City,1,1
+66118,KS,ZIP Code Area,Kansas City,1,1
+66119,KS,Post Office or large volume customer,Kansas City,1,1
+66160,KS,ZIP Code Area,Kansas City,1,1
+66201,KS,Post Office or large volume customer,Mission,1,1
+66202,KS,ZIP Code Area,Mission,1,1
+66203,KS,ZIP Code Area,Shawnee,1,1
+66204,KS,ZIP Code Area,Overland Park,1,1
+66205,KS,ZIP Code Area,Mission,1,1
+66206,KS,ZIP Code Area,Leawood,1,1
+66207,KS,ZIP Code Area,Overland Park,1,1
+66208,KS,ZIP Code Area,Prairie Village,1,1
+66209,KS,ZIP Code Area,Leawood,1,1
+66210,KS,ZIP Code Area,Overland Park,1,1
+66211,KS,ZIP Code Area,Leawood,1,1
+66212,KS,ZIP Code Area,Overland Park,1,1
+66213,KS,ZIP Code Area,Overland Park,1,1
+66214,KS,ZIP Code Area,Overland Park,1,1
+66215,KS,ZIP Code Area,Lenexa,1,1
+66216,KS,ZIP Code Area,Shawnee,1,1
+66217,KS,ZIP Code Area,Shawnee,1,1
+66218,KS,ZIP Code Area,Shawnee,1,1
+66219,KS,ZIP Code Area,Lenexa,1,1
+66220,KS,ZIP Code Area,Lenexa,1,1
+66221,KS,ZIP Code Area,Overland Park,1,1
+66222,KS,Post Office or large volume customer,Mission,1,1
+66223,KS,ZIP Code Area,Overland Park,1,1
+66224,KS,ZIP Code Area,Overland Park,1,1
+66225,KS,Post Office or large volume customer,Overland Park,1,1
+66226,KS,ZIP Code Area,Shawnee,1,1
+66227,KS,ZIP Code Area,Lenexa,1,1
+66250,KS,Post Office or large volume customer,Lenexa,1,1
+66251,KS,Post Office or large volume customer,Overland Park,1,1
+66276,KS,Post Office or large volume customer,Lenexa,1,1
+66282,KS,Post Office or large volume customer,Overland Park,1,1
+66283,KS,Post Office or large volume customer,Overland Park,1,1
+66285,KS,Post Office or large volume customer,Lenexa,1,1
+66286,KS,Post Office or large volume customer,Shawnee,1,1
+66401,KS,ZIP Code Area,Alma,10,10
+66402,KS,ZIP Code Area,Auburn,2,2
+66403,KS,ZIP Code Area,Axtell,10,10
+66404,KS,ZIP Code Area,Baileyville,10,10
+66406,KS,ZIP Code Area,Beattie,10,10
+66407,KS,ZIP Code Area,Belvue,10,10
+66408,KS,ZIP Code Area,Bern,10,10
+66409,KS,ZIP Code Area,Berryton,2,2
+66411,KS,ZIP Code Area,Blue Rapids,10,10
+66412,KS,ZIP Code Area,Bremen,10,10
+66413,KS,ZIP Code Area,Burlingame,2,2
+66414,KS,ZIP Code Area,Carbondale,2,2
+66415,KS,ZIP Code Area,Centralia,10,10
+66416,KS,ZIP Code Area,Circleville,2,2
+66417,KS,ZIP Code Area,Corning,10,10
+66418,KS,ZIP Code Area,Delia,2,2
+66419,KS,ZIP Code Area,Denison,2,2
+66420,KS,Post Office or large volume customer,Dover,2,2
+66422,KS,ZIP Code Area,Emmett,10,10
+66423,KS,ZIP Code Area,Eskridge,2,2
+66424,KS,ZIP Code Area,Everest,10,10
+66425,KS,ZIP Code Area,Fairview,10,10
+66426,KS,Post Office or large volume customer,Fostoria,10,10
+66427,KS,ZIP Code Area,Frankfort,10,10
+66428,KS,ZIP Code Area,Goff,10,10
+66429,KS,ZIP Code Area,Grantville,2,2
+66431,KS,ZIP Code Area,Harveyville,2,2
+66432,KS,ZIP Code Area,Havensville,10,10
+66434,KS,ZIP Code Area,Hiawatha,10,10
+66436,KS,ZIP Code Area,Holton,10,10.1
+66438,KS,ZIP Code Area,Home,10,10
+66439,KS,ZIP Code Area,Horton,10,10
+66440,KS,ZIP Code Area,Hoyt,2,2
+66441,KS,ZIP Code Area,Junction City,4,4
+66442,KS,ZIP Code Area,Fort Riley,4,4
+66449,KS,ZIP Code Area,Leonardville,2,2
+66451,KS,ZIP Code Area,Lyndon,2,2
+66501,KS,ZIP Code Area,Mc Farland,10,10
+66502,KS,ZIP Code Area,Manhattan,1,1
+66503,KS,ZIP Code Area,Manhattan,1,1
+66505,KS,Post Office or large volume customer,Manhattan,1,1
+66506,KS,ZIP Code Area,Manhattan,1,1
+66507,KS,ZIP Code Area,Maple Hill,10,10
+66508,KS,ZIP Code Area,Marysville,10,10
+66509,KS,ZIP Code Area,Mayetta,2,2
+66510,KS,ZIP Code Area,Melvern,3,3
+66512,KS,ZIP Code Area,Meriden,2,2
+66514,KS,ZIP Code Area,Milford,4,4
+66515,KS,ZIP Code Area,Morrill,10,10
+66516,KS,ZIP Code Area,Netawaka,2,2
+66517,KS,ZIP Code Area,Ogden,1,1
+66518,KS,ZIP Code Area,Oketo,10,10
+66520,KS,ZIP Code Area,Olsburg,10,10
+66521,KS,ZIP Code Area,Onaga,10,10
+66522,KS,ZIP Code Area,Oneida,10,10
+66523,KS,ZIP Code Area,Osage City,10,10
+66524,KS,ZIP Code Area,Overbrook,2,2
+66526,KS,ZIP Code Area,Paxico,10,10
+66527,KS,ZIP Code Area,Powhattan,10,10
+66528,KS,ZIP Code Area,Quenemo,2,2
+66531,KS,ZIP Code Area,Riley,2,2
+66532,KS,ZIP Code Area,Robinson,10,10
+66533,KS,ZIP Code Area,Rossville,2,2
+66534,KS,ZIP Code Area,Sabetha,10,10
+66535,KS,ZIP Code Area,Saint George,2,2
+66536,KS,ZIP Code Area,Saint Marys,10,10
+66537,KS,ZIP Code Area,Scranton,2,2
+66538,KS,ZIP Code Area,Seneca,10,10
+66539,KS,ZIP Code Area,Silver Lake,2,2
+66540,KS,ZIP Code Area,Soldier,2,2
+66541,KS,ZIP Code Area,Summerfield,10,10
+66542,KS,ZIP Code Area,Tecumseh,1,1
+66543,KS,ZIP Code Area,Vassar,2,2
+66544,KS,ZIP Code Area,Vermillion,10,10
+66546,KS,ZIP Code Area,Wakarusa,2,2
+66547,KS,ZIP Code Area,Wamego,7,7.1
+66548,KS,ZIP Code Area,Waterville,10,10
+66549,KS,ZIP Code Area,Westmoreland,10,10
+66550,KS,ZIP Code Area,Wetmore,10,10
+66552,KS,ZIP Code Area,Whiting,2,2
+66554,KS,ZIP Code Area,Randolph,2,2
+66601,KS,Post Office or large volume customer,Topeka,1,1
+66603,KS,ZIP Code Area,Topeka,1,1
+66604,KS,ZIP Code Area,Topeka,1,1
+66605,KS,ZIP Code Area,Topeka,1,1
+66606,KS,ZIP Code Area,Topeka,1,1
+66607,KS,ZIP Code Area,Topeka,1,1
+66608,KS,ZIP Code Area,Topeka,1,1
+66609,KS,ZIP Code Area,Topeka,1,1
+66610,KS,ZIP Code Area,Topeka,1,1
+66611,KS,ZIP Code Area,Topeka,1,1
+66612,KS,ZIP Code Area,Topeka,1,1
+66614,KS,ZIP Code Area,Topeka,1,1
+66615,KS,ZIP Code Area,Topeka,1,1
+66616,KS,ZIP Code Area,Topeka,1,1
+66617,KS,ZIP Code Area,Topeka,2,2
+66618,KS,ZIP Code Area,Topeka,1,1
+66619,KS,ZIP Code Area,Topeka,1,1
+66620,KS,Post Office or large volume customer,Topeka,1,1
+66621,KS,ZIP Code Area,Topeka,1,1
+66622,KS,Post Office or large volume customer,Topeka,1,1
+66624,KS,Post Office or large volume customer,Topeka,1,1
+66625,KS,Post Office or large volume customer,Topeka,1,1
+66626,KS,Post Office or large volume customer,Topeka,1,1
+66629,KS,Post Office or large volume customer,Topeka,1,1
+66630,KS,Post Office or large volume customer,Topeka,1,1
+66636,KS,Post Office or large volume customer,Topeka,1,1
+66647,KS,Post Office or large volume customer,Topeka,1,1
+66667,KS,Post Office or large volume customer,Topeka,1,1
+66675,KS,Post Office or large volume customer,Topeka,1,1
+66683,KS,Post Office or large volume customer,Topeka,1,1
+66699,KS,Post Office or large volume customer,Topeka,1,1
+66701,KS,ZIP Code Area,Fort Scott,7,7
+66710,KS,ZIP Code Area,Altoona,10,10
+66711,KS,ZIP Code Area,Arcadia,5,5
+66712,KS,ZIP Code Area,Arma,5,5
+66713,KS,ZIP Code Area,Baxter Springs,2,2
+66714,KS,ZIP Code Area,Benedict,10,10
+66716,KS,ZIP Code Area,Bronson,8,8
+66717,KS,ZIP Code Area,Buffalo,10,10
+66720,KS,ZIP Code Area,Chanute,7,7
+66724,KS,ZIP Code Area,Cherokee,5,5
+66725,KS,ZIP Code Area,Columbus,10,10
+66728,KS,ZIP Code Area,Crestline,2,2
+66732,KS,ZIP Code Area,Elsmore,9,9
+66733,KS,ZIP Code Area,Erie,10,10
+66734,KS,ZIP Code Area,Farlington,5,5
+66735,KS,ZIP Code Area,Franklin,5,5
+66736,KS,ZIP Code Area,Fredonia,10,10
+66738,KS,ZIP Code Area,Fulton,8,8
+66739,KS,ZIP Code Area,Galena,2,2
+66740,KS,ZIP Code Area,Galesburg,10,10.3
+66741,KS,ZIP Code Area,Garland,8,8
+66742,KS,Post Office or large volume customer,Gas,8,8
+66743,KS,ZIP Code Area,Girard,10,10.2
+66746,KS,ZIP Code Area,Hepler,5,5
+66748,KS,ZIP Code Area,Humboldt,10,10
+66749,KS,ZIP Code Area,Iola,7,7
+66751,KS,ZIP Code Area,La Harpe,8,8
+66753,KS,ZIP Code Area,Mc Cune,5,5
+66754,KS,ZIP Code Area,Mapleton,8,8
+66755,KS,ZIP Code Area,Moran,9,9
+66756,KS,ZIP Code Area,Mulberry,5,5
+66757,KS,ZIP Code Area,Neodesha,10,10
+66758,KS,ZIP Code Area,Neosho Falls,10,10
+66760,KS,ZIP Code Area,Opolis,4,4
+66761,KS,ZIP Code Area,Piqua,10,10
+66762,KS,ZIP Code Area,Pittsburg,4,4
+66763,KS,ZIP Code Area,Frontenac,4,4
+66767,KS,ZIP Code Area,Prescott,10,10
+66769,KS,ZIP Code Area,Redfield,8,8
+66770,KS,ZIP Code Area,Riverton,2,2
+66771,KS,ZIP Code Area,Saint Paul,10,10
+66772,KS,ZIP Code Area,Savonburg,9,9
+66773,KS,ZIP Code Area,Scammon,5,5
+66775,KS,ZIP Code Area,Stark,10,10
+66776,KS,ZIP Code Area,Thayer,10,10.3
+66777,KS,ZIP Code Area,Toronto,10,10
+66778,KS,ZIP Code Area,Treece,2,2
+66779,KS,ZIP Code Area,Uniontown,8,8
+66780,KS,ZIP Code Area,Walnut,5,5
+66781,KS,ZIP Code Area,Weir,5,5
+66782,KS,ZIP Code Area,West Mineral,2,2
+66783,KS,ZIP Code Area,Yates Center,10,10
+66801,KS,ZIP Code Area,Emporia,4,4
+66830,KS,ZIP Code Area,Admire,5,5
+66833,KS,ZIP Code Area,Allen,5,5
+66834,KS,ZIP Code Area,Alta Vista,10,10
+66835,KS,ZIP Code Area,Americus,5,5
+66838,KS,ZIP Code Area,Burdick,10,10
+66839,KS,ZIP Code Area,Burlington,10,10
+66840,KS,ZIP Code Area,Burns,3,3
+66842,KS,ZIP Code Area,Cassoday,3,3
+66843,KS,ZIP Code Area,Cedar Point,10,10.2
+66845,KS,ZIP Code Area,Cottonwood Falls,10,10.2
+66846,KS,ZIP Code Area,Council Grove,10,10
+66849,KS,ZIP Code Area,Dwight,10,10
+66850,KS,ZIP Code Area,Elmdale,10,10.2
+66851,KS,ZIP Code Area,Florence,10,10
+66852,KS,ZIP Code Area,Gridley,10,10
+66853,KS,ZIP Code Area,Hamilton,10,10
+66854,KS,ZIP Code Area,Hartford,5,5
+66855,KS,Post Office or large volume customer,Lamont,10,10
+66856,KS,ZIP Code Area,Lebo,10,10
+66857,KS,ZIP Code Area,Le Roy,10,10
+66858,KS,ZIP Code Area,Lincolnville,10,10
+66859,KS,ZIP Code Area,Lost Springs,10,10
+66860,KS,ZIP Code Area,Madison,10,10
+66861,KS,ZIP Code Area,Marion,10,10
+66862,KS,ZIP Code Area,Matfield Green,10,10.2
+66863,KS,ZIP Code Area,Neal,10,10
+66864,KS,ZIP Code Area,Neosho Rapids,5,5
+66865,KS,ZIP Code Area,Olpe,5,5
+66866,KS,ZIP Code Area,Peabody,10,10
+66868,KS,ZIP Code Area,Reading,5,5
+66869,KS,ZIP Code Area,Strong City,10,10.2
+66870,KS,ZIP Code Area,Virgil,10,10
+66871,KS,ZIP Code Area,Waverly,10,10
+66872,KS,ZIP Code Area,White City,10,10
+66873,KS,ZIP Code Area,Wilsey,10,10
+66901,KS,ZIP Code Area,Concordia,7,7
+66930,KS,ZIP Code Area,Agenda,10,10
+66932,KS,ZIP Code Area,Athol,10,10
+66933,KS,ZIP Code Area,Barnes,10,10
+66935,KS,ZIP Code Area,Belleville,10,10
+66936,KS,ZIP Code Area,Burr Oak,10,10
+66937,KS,ZIP Code Area,Clifton,10,10
+66938,KS,ZIP Code Area,Clyde,10,10
+66939,KS,ZIP Code Area,Courtland,10,10
+66940,KS,ZIP Code Area,Cuba,10,10
+66941,KS,ZIP Code Area,Esbon,10,10
+66942,KS,ZIP Code Area,Formoso,10,10
+66943,KS,ZIP Code Area,Greenleaf,10,10
+66944,KS,ZIP Code Area,Haddam,10,10
+66945,KS,ZIP Code Area,Hanover,10,10
+66946,KS,ZIP Code Area,Hollenberg,10,10
+66948,KS,ZIP Code Area,Jamestown,10,10.3
+66949,KS,ZIP Code Area,Jewell,10,10
+66951,KS,ZIP Code Area,Kensington,10,10
+66952,KS,ZIP Code Area,Lebanon,10,10
+66953,KS,ZIP Code Area,Linn,10,10
+66955,KS,ZIP Code Area,Mahaska,10,10
+66956,KS,ZIP Code Area,Mankato,10,10
+66958,KS,ZIP Code Area,Morrowville,10,10
+66959,KS,ZIP Code Area,Munden,10,10
+66960,KS,ZIP Code Area,Narka,10,10
+66961,KS,ZIP Code Area,Norway,10,10
+66962,KS,ZIP Code Area,Palmer,10,10
+66963,KS,ZIP Code Area,Randall,10,10
+66964,KS,ZIP Code Area,Republic,10,10
+66966,KS,ZIP Code Area,Scandia,10,10
+66967,KS,ZIP Code Area,Smith Center,10,10
+66968,KS,ZIP Code Area,Washington,10,10
+66970,KS,ZIP Code Area,Webber,10,10
+67001,KS,ZIP Code Area,Andale,2,2
+67002,KS,ZIP Code Area,Andover,1,1
+67003,KS,ZIP Code Area,Anthony,10,10
+67004,KS,ZIP Code Area,Argonia,2,2
+67005,KS,ZIP Code Area,Arkansas City,4,4
+67008,KS,ZIP Code Area,Atlanta,2,2
+67009,KS,ZIP Code Area,Attica,10,10
+67010,KS,ZIP Code Area,Augusta,2,2
+67012,KS,ZIP Code Area,Beaumont,2,2
+67013,KS,ZIP Code Area,Belle Plaine,2,2
+67016,KS,ZIP Code Area,Bentley,2,2
+67017,KS,ZIP Code Area,Benton,2,2
+67018,KS,ZIP Code Area,Bluff City,10,10
+67019,KS,ZIP Code Area,Burden,5,5
+67020,KS,ZIP Code Area,Burrton,10,10
+67021,KS,ZIP Code Area,Byers,8,8
+67022,KS,ZIP Code Area,Caldwell,10,10
+67023,KS,ZIP Code Area,Cambridge,5,5
+67024,KS,ZIP Code Area,Cedar Vale,10,10
+67025,KS,ZIP Code Area,Cheney,2,2
+67026,KS,ZIP Code Area,Clearwater,2,2
+67028,KS,ZIP Code Area,Coats,8,8
+67029,KS,ZIP Code Area,Coldwater,10,10
+67030,KS,ZIP Code Area,Colwich,2,2
+67031,KS,ZIP Code Area,Conway Springs,2,2
+67035,KS,ZIP Code Area,Cunningham,10,10
+67036,KS,ZIP Code Area,Danville,10,10
+67037,KS,ZIP Code Area,Derby,1,1
+67038,KS,ZIP Code Area,Dexter,5,5
+67039,KS,ZIP Code Area,Douglass,2,2
+67041,KS,ZIP Code Area,Elbing,3,3
+67042,KS,ZIP Code Area,El Dorado,4,4
+67045,KS,ZIP Code Area,Eureka,10,10
+67047,KS,ZIP Code Area,Fall River,10,10
+67049,KS,ZIP Code Area,Freeport,10,10
+67050,KS,ZIP Code Area,Garden Plain,2,2
+67051,KS,ZIP Code Area,Geuda Springs,2,2
+67052,KS,ZIP Code Area,Goddard,1,1
+67053,KS,ZIP Code Area,Goessel,10,10
+67054,KS,ZIP Code Area,Greensburg,10,10
+67055,KS,ZIP Code Area,Greenwich,1,1
+67056,KS,ZIP Code Area,Halstead,10,10
+67057,KS,ZIP Code Area,Hardtner,10,10
+67058,KS,ZIP Code Area,Harper,10,10
+67059,KS,ZIP Code Area,Haviland,10,10
+67060,KS,ZIP Code Area,Haysville,1,1
+67061,KS,ZIP Code Area,Hazelton,10,10
+67062,KS,ZIP Code Area,Hesston,10,10
+67063,KS,ZIP Code Area,Hillsboro,10,10
+67065,KS,ZIP Code Area,Isabel,10,10
+67066,KS,ZIP Code Area,Iuka,8,8
+67067,KS,ZIP Code Area,Kechi,1,1
+67068,KS,ZIP Code Area,Kingman,10,10
+67070,KS,ZIP Code Area,Kiowa,10,10
+67071,KS,ZIP Code Area,Lake City,10,10
+67072,KS,ZIP Code Area,Latham,2,2
+67073,KS,ZIP Code Area,Lehigh,10,10
+67074,KS,ZIP Code Area,Leon,2,2
+67101,KS,ZIP Code Area,Maize,1,1
+67102,KS,ZIP Code Area,Maple City,5,5
+67103,KS,ZIP Code Area,Mayfield,2,2
+67104,KS,ZIP Code Area,Medicine Lodge,10,10
+67105,KS,ZIP Code Area,Milan,2,2
+67106,KS,ZIP Code Area,Milton,2,2
+67107,KS,ZIP Code Area,Moundridge,10,10
+67108,KS,ZIP Code Area,Mount Hope,2,2
+67109,KS,ZIP Code Area,Mullinville,10,10
+67110,KS,ZIP Code Area,Mulvane,1,1
+67111,KS,ZIP Code Area,Murdock,2,2
+67112,KS,ZIP Code Area,Nashville,10,10
+67114,KS,ZIP Code Area,Newton,4,4
+67117,KS,ZIP Code Area,North Newton,4,4
+67118,KS,ZIP Code Area,Norwich,2,2
+67119,KS,ZIP Code Area,Oxford,2,2
+67120,KS,ZIP Code Area,Peck,2,2
+67122,KS,ZIP Code Area,Piedmont,10,10
+67123,KS,ZIP Code Area,Potwin,2,2
+67124,KS,ZIP Code Area,Pratt,7,7
+67127,KS,ZIP Code Area,Protection,10,10
+67131,KS,ZIP Code Area,Rock,2,2
+67132,KS,ZIP Code Area,Rosalia,2,2
+67133,KS,ZIP Code Area,Rose Hill,2,2
+67134,KS,ZIP Code Area,Sawyer,8,8
+67135,KS,ZIP Code Area,Sedgwick,2,2
+67137,KS,ZIP Code Area,Severy,10,10
+67138,KS,ZIP Code Area,Sharon,10,10
+67140,KS,ZIP Code Area,South Haven,10,10
+67142,KS,ZIP Code Area,Spivey,10,10
+67143,KS,ZIP Code Area,Sun City,10,10
+67144,KS,ZIP Code Area,Towanda,2,2
+67146,KS,ZIP Code Area,Udall,2,2
+67147,KS,ZIP Code Area,Valley Center,2,2
+67149,KS,ZIP Code Area,Viola,2,2
+67150,KS,ZIP Code Area,Waldron,10,10
+67151,KS,ZIP Code Area,Walton,10,10
+67152,KS,ZIP Code Area,Wellington,7,7.1
+67154,KS,ZIP Code Area,Whitewater,2,2
+67155,KS,ZIP Code Area,Wilmore,10,10
+67156,KS,ZIP Code Area,Winfield,4,4
+67159,KS,ZIP Code Area,Zenda,10,10
+67201,KS,Post Office or large volume customer,Wichita,1,1
+67202,KS,ZIP Code Area,Wichita,1,1
+67203,KS,ZIP Code Area,Wichita,1,1
+67204,KS,ZIP Code Area,Wichita,1,1
+67205,KS,ZIP Code Area,Wichita,1,1
+67206,KS,ZIP Code Area,Wichita,1,1
+67207,KS,ZIP Code Area,Wichita,1,1
+67208,KS,ZIP Code Area,Wichita,1,1
+67209,KS,ZIP Code Area,Wichita,1,1
+67210,KS,ZIP Code Area,Wichita,1,1
+67211,KS,ZIP Code Area,Wichita,1,1
+67212,KS,ZIP Code Area,Wichita,1,1
+67213,KS,ZIP Code Area,Wichita,1,1
+67214,KS,ZIP Code Area,Wichita,1,1
+67215,KS,ZIP Code Area,Wichita,1,1
+67216,KS,ZIP Code Area,Wichita,1,1
+67217,KS,ZIP Code Area,Wichita,1,1
+67218,KS,ZIP Code Area,Wichita,1,1
+67219,KS,ZIP Code Area,Wichita,1,1
+67220,KS,ZIP Code Area,Wichita,1,1
+67221,KS,ZIP Code Area,McConnell AFB,1,1
+67223,KS,ZIP Code Area,Wichita,1,1
+67226,KS,ZIP Code Area,Wichita,1,1
+67227,KS,ZIP Code Area,Wichita,2,2
+67228,KS,ZIP Code Area,Wichita,1,1
+67230,KS,ZIP Code Area,Wichita,1,1
+67232,KS,ZIP Code Area,Wichita,2,2
+67235,KS,ZIP Code Area,Wichita,1,1
+67260,KS,ZIP Code Area,Wichita,1,1
+67275,KS,Post Office or large volume customer,Wichita,1,1
+67276,KS,Post Office or large volume customer,Wichita,1,1
+67277,KS,Post Office or large volume customer,Wichita,1,1
+67278,KS,Post Office or large volume customer,Wichita,1,1
+67301,KS,ZIP Code Area,Independence,7,7
+67330,KS,ZIP Code Area,Altamont,8,8
+67332,KS,ZIP Code Area,Bartlett,10,10
+67333,KS,ZIP Code Area,Caney,10,10
+67334,KS,ZIP Code Area,Chautauqua,10,10
+67335,KS,ZIP Code Area,Cherryvale,8,8
+67336,KS,ZIP Code Area,Chetopa,8,8
+67337,KS,ZIP Code Area,Coffeyville,7,7
+67340,KS,ZIP Code Area,Dearing,9,9
+67341,KS,ZIP Code Area,Dennis,8,8
+67342,KS,ZIP Code Area,Edna,10,10
+67344,KS,ZIP Code Area,Elk City,8,8
+67345,KS,ZIP Code Area,Elk Falls,10,10
+67346,KS,ZIP Code Area,Grenola,10,10
+67347,KS,ZIP Code Area,Havana,9,9
+67349,KS,ZIP Code Area,Howard,10,10
+67351,KS,ZIP Code Area,Liberty,9,9
+67352,KS,ZIP Code Area,Longton,10,10
+67353,KS,ZIP Code Area,Moline,10,10
+67354,KS,ZIP Code Area,Mound Valley,8,8
+67355,KS,ZIP Code Area,Niotaze,10,10
+67356,KS,ZIP Code Area,Oswego,10,10
+67357,KS,ZIP Code Area,Parsons,7,7
+67360,KS,ZIP Code Area,Peru,10,10
+67361,KS,ZIP Code Area,Sedan,10,10
+67363,KS,Post Office or large volume customer,Sycamore,8,8
+67364,KS,ZIP Code Area,Tyro,9,9
+67401,KS,ZIP Code Area,Salina,4,4
+67402,KS,Post Office or large volume customer,Salina,4,4
+67410,KS,ZIP Code Area,Abilene,7,7
+67416,KS,ZIP Code Area,Assaria,5,5
+67417,KS,ZIP Code Area,Aurora,10,10
+67418,KS,ZIP Code Area,Barnard,10,10
+67420,KS,ZIP Code Area,Beloit,10,10
+67422,KS,ZIP Code Area,Bennington,5,5
+67423,KS,ZIP Code Area,Beverly,10,10
+67425,KS,ZIP Code Area,Brookville,5,5
+67427,KS,ZIP Code Area,Bushton,10,10
+67428,KS,ZIP Code Area,Canton,5,5
+67430,KS,ZIP Code Area,Cawker City,10,10
+67431,KS,ZIP Code Area,Chapman,5,5
+67432,KS,ZIP Code Area,Clay Center,7,7
+67436,KS,ZIP Code Area,Delphos,10,10
+67437,KS,ZIP Code Area,Downs,10,10
+67438,KS,ZIP Code Area,Durham,10,10
+67439,KS,ZIP Code Area,Ellsworth,10,10
+67441,KS,ZIP Code Area,Enterprise,6,6
+67442,KS,ZIP Code Area,Falun,5,5
+67443,KS,ZIP Code Area,Galva,5,5
+67444,KS,ZIP Code Area,Geneseo,10,10
+67445,KS,ZIP Code Area,Glasco,10,10.3
+67446,KS,ZIP Code Area,Glen Elder,10,10
+67447,KS,ZIP Code Area,Green,10,10
+67448,KS,ZIP Code Area,Gypsum,5,5
+67449,KS,ZIP Code Area,Herington,10,10
+67450,KS,ZIP Code Area,Holyrood,10,10
+67451,KS,ZIP Code Area,Hope,6,6
+67452,KS,ZIP Code Area,Hunter,10,10
+67454,KS,ZIP Code Area,Kanopolis,10,10
+67455,KS,ZIP Code Area,Lincoln,10,10
+67456,KS,ZIP Code Area,Lindsborg,10,10
+67457,KS,ZIP Code Area,Little River,10,10
+67458,KS,ZIP Code Area,Longford,10,10
+67459,KS,ZIP Code Area,Lorraine,10,10
+67460,KS,ZIP Code Area,McPherson,4,4
+67464,KS,ZIP Code Area,Marquette,5,5
+67466,KS,ZIP Code Area,Miltonvale,10,10
+67467,KS,ZIP Code Area,Minneapolis,10,10
+67468,KS,ZIP Code Area,Morganville,10,10
+67470,KS,ZIP Code Area,New Cambria,5,5
+67473,KS,ZIP Code Area,Osborne,10,10
+67474,KS,ZIP Code Area,Portis,10,10
+67475,KS,ZIP Code Area,Ramona,10,10
+67476,KS,ZIP Code Area,Roxbury,5,5
+67478,KS,ZIP Code Area,Simpson,10,10
+67480,KS,ZIP Code Area,Solomon,5,5
+67481,KS,ZIP Code Area,Sylvan Grove,10,10
+67482,KS,ZIP Code Area,Talmage,5,5
+67483,KS,ZIP Code Area,Tampa,10,10
+67484,KS,ZIP Code Area,Tescott,10,10
+67485,KS,ZIP Code Area,Tipton,10,10
+67487,KS,ZIP Code Area,Wakefield,10,10
+67490,KS,ZIP Code Area,Wilson,10,10
+67491,KS,ZIP Code Area,Windom,5,5
+67492,KS,ZIP Code Area,Woodbine,6,6
+67501,KS,ZIP Code Area,Hutchinson,4,4
+67502,KS,ZIP Code Area,Hutchinson,4,4
+67504,KS,Post Office or large volume customer,Hutchinson,4,4
+67505,KS,ZIP Code Area,South Hutchinson,4,4
+67510,KS,ZIP Code Area,Abbyville,10,10
+67511,KS,ZIP Code Area,Albert,5,5
+67512,KS,ZIP Code Area,Alden,10,10
+67513,KS,ZIP Code Area,Alexander,10,10
+67514,KS,ZIP Code Area,Arlington,10,10
+67515,KS,ZIP Code Area,Arnold,10,10
+67516,KS,ZIP Code Area,Bazine,10,10
+67518,KS,ZIP Code Area,Beeler,10,10
+67519,KS,ZIP Code Area,Belpre,10,10
+67520,KS,ZIP Code Area,Bison,10,10
+67521,KS,ZIP Code Area,Brownell,10,10
+67522,KS,ZIP Code Area,Buhler,5,5
+67523,KS,ZIP Code Area,Burdett,10,10
+67524,KS,ZIP Code Area,Chase,10,10
+67525,KS,ZIP Code Area,Claflin,10,10.2
+67526,KS,ZIP Code Area,Ellinwood,10,10.2
+67529,KS,ZIP Code Area,Garfield,10,10
+67530,KS,ZIP Code Area,Great Bend,4,4
+67543,KS,ZIP Code Area,Haven,10,10
+67544,KS,ZIP Code Area,Hoisington,10,10
+67545,KS,ZIP Code Area,Hudson,10,10
+67546,KS,ZIP Code Area,Inman,10,10
+67547,KS,ZIP Code Area,Kinsley,10,10
+67548,KS,ZIP Code Area,La Crosse,10,10
+67550,KS,ZIP Code Area,Larned,7,7
+67552,KS,ZIP Code Area,Lewis,10,10
+67553,KS,ZIP Code Area,Liebenthal,10,10
+67554,KS,ZIP Code Area,Lyons,10,10
+67556,KS,ZIP Code Area,Mc Cracken,10,10
+67557,KS,ZIP Code Area,Macksville,10,10
+67559,KS,ZIP Code Area,Nekoma,10,10
+67560,KS,ZIP Code Area,Ness City,10,10
+67561,KS,ZIP Code Area,Nickerson,5,5
+67563,KS,ZIP Code Area,Offerle,10,10
+67564,KS,ZIP Code Area,Olmitz,5,5
+67565,KS,ZIP Code Area,Otis,10,10
+67566,KS,ZIP Code Area,Partridge,10,10
+67567,KS,ZIP Code Area,Pawnee Rock,5,5
+67568,KS,ZIP Code Area,Plevna,10,10
+67570,KS,ZIP Code Area,Pretty Prairie,2,2
+67572,KS,ZIP Code Area,Ransom,10,10
+67573,KS,ZIP Code Area,Raymond,10,10
+67574,KS,ZIP Code Area,Rozel,10,10
+67575,KS,ZIP Code Area,Rush Center,10,10
+67576,KS,ZIP Code Area,St John,10,10
+67578,KS,ZIP Code Area,Stafford,10,10
+67579,KS,ZIP Code Area,Sterling,10,10
+67581,KS,ZIP Code Area,Sylvia,10,10
+67583,KS,ZIP Code Area,Turon,10,10
+67584,KS,ZIP Code Area,Utica,10,10
+67585,KS,Post Office or large volume customer,Yoder,10,10
+67601,KS,ZIP Code Area,Hays,4,4
+67621,KS,ZIP Code Area,Agra,10,10
+67622,KS,ZIP Code Area,Almena,10,10
+67623,KS,ZIP Code Area,Alton,10,10
+67625,KS,ZIP Code Area,Bogue,10,10
+67626,KS,ZIP Code Area,Bunker Hill,8,8
+67627,KS,ZIP Code Area,Catharine,5,5
+67628,KS,ZIP Code Area,Cedar,10,10
+67629,KS,ZIP Code Area,Clayton,10,10
+67631,KS,ZIP Code Area,Collyer,10,10
+67632,KS,ZIP Code Area,Damar,10,10
+67634,KS,ZIP Code Area,Dorrance,8,8
+67635,KS,ZIP Code Area,Dresden,10,10
+67637,KS,ZIP Code Area,Ellis,5,5
+67638,KS,ZIP Code Area,Gaylord,10,10
+67639,KS,ZIP Code Area,Glade,10,10
+67640,KS,ZIP Code Area,Gorham,8,8
+67642,KS,ZIP Code Area,Hill City,10,10
+67643,KS,ZIP Code Area,Jennings,10,10
+67644,KS,ZIP Code Area,Kirwin,10,10
+67645,KS,ZIP Code Area,Lenora,10,10
+67646,KS,ZIP Code Area,Logan,10,10
+67647,KS,ZIP Code Area,Long Island,10,10
+67648,KS,ZIP Code Area,Lucas,8,8
+67649,KS,ZIP Code Area,Luray,8,8
+67650,KS,ZIP Code Area,Morland,10,10
+67651,KS,ZIP Code Area,Natoma,10,10
+67653,KS,ZIP Code Area,Norcatur,10,10
+67654,KS,ZIP Code Area,Norton,10,10
+67656,KS,ZIP Code Area,Ogallah,10,10
+67657,KS,ZIP Code Area,Palco,10,10
+67658,KS,ZIP Code Area,Paradise,8,8
+67659,KS,ZIP Code Area,Penokee,10,10
+67660,KS,ZIP Code Area,Pfeifer,5,5
+67661,KS,ZIP Code Area,Phillipsburg,10,10
+67663,KS,ZIP Code Area,Plainville,10,10
+67664,KS,ZIP Code Area,Prairie View,10,10
+67665,KS,ZIP Code Area,Russell,7,7
+67667,KS,ZIP Code Area,Schoenchen,5,5
+67669,KS,ZIP Code Area,Stockton,10,10
+67671,KS,ZIP Code Area,Victoria,5,5
+67672,KS,ZIP Code Area,Wakeeney,10,10
+67673,KS,ZIP Code Area,Waldo,10,10
+67674,KS,ZIP Code Area,Walker,5,5
+67675,KS,ZIP Code Area,Woodston,10,10
+67701,KS,ZIP Code Area,Colby,7,7
+67730,KS,ZIP Code Area,Atwood,10,10
+67731,KS,ZIP Code Area,Bird City,10,10
+67732,KS,ZIP Code Area,Brewster,10,10
+67733,KS,ZIP Code Area,Edson,10,10
+67734,KS,ZIP Code Area,Gem,10,10
+67735,KS,ZIP Code Area,Goodland,7,7
+67736,KS,ZIP Code Area,Gove,10,10
+67737,KS,ZIP Code Area,Grainfield,10,10
+67738,KS,ZIP Code Area,Grinnell,10,10
+67739,KS,ZIP Code Area,Herndon,10,10
+67740,KS,ZIP Code Area,Hoxie,10,10
+67741,KS,ZIP Code Area,Kanorado,10,10
+67743,KS,ZIP Code Area,Levant,10,10
+67744,KS,ZIP Code Area,Ludell,10,10
+67745,KS,ZIP Code Area,Mc Donald,10,10
+67747,KS,ZIP Code Area,Monument,10,10
+67748,KS,ZIP Code Area,Oakley,10,10
+67749,KS,ZIP Code Area,Oberlin,10,10
+67751,KS,ZIP Code Area,Park,10,10
+67752,KS,ZIP Code Area,Quinter,10,10
+67753,KS,ZIP Code Area,Rexford,10,10
+67756,KS,ZIP Code Area,Saint Francis,10,10
+67757,KS,ZIP Code Area,Selden,10,10
+67758,KS,ZIP Code Area,Sharon Springs,10,10
+67761,KS,ZIP Code Area,Wallace,10,10
+67762,KS,ZIP Code Area,Weskan,10,10
+67764,KS,ZIP Code Area,Winona,10,10
+67801,KS,ZIP Code Area,Dodge City,4,4
+67831,KS,ZIP Code Area,Ashland,10,10.2
+67834,KS,ZIP Code Area,Bucklin,10,10.2
+67835,KS,ZIP Code Area,Cimarron,10,10
+67836,KS,ZIP Code Area,Coolidge,10,10
+67837,KS,ZIP Code Area,Copeland,10,10
+67838,KS,ZIP Code Area,Deerfield,10,10
+67839,KS,ZIP Code Area,Dighton,10,10
+67840,KS,ZIP Code Area,Englewood,10,10.2
+67841,KS,ZIP Code Area,Ensign,10,10
+67842,KS,ZIP Code Area,Ford,10,10.2
+67843,KS,Post Office or large volume customer,Fort Dodge,10,10
+67844,KS,ZIP Code Area,Fowler,10,10
+67846,KS,ZIP Code Area,Garden City,4,4
+67849,KS,ZIP Code Area,Hanston,10,10
+67850,KS,ZIP Code Area,Healy,10,10
+67851,KS,ZIP Code Area,Holcomb,5,5
+67853,KS,ZIP Code Area,Ingalls,10,10
+67854,KS,ZIP Code Area,Jetmore,10,10
+67855,KS,ZIP Code Area,Johnson,10,10
+67857,KS,ZIP Code Area,Kendall,10,10
+67859,KS,ZIP Code Area,Kismet,5,5
+67860,KS,ZIP Code Area,Lakin,10,10
+67861,KS,ZIP Code Area,Leoti,10,10
+67862,KS,ZIP Code Area,Manter,10,10
+67863,KS,ZIP Code Area,Marienthal,10,10
+67864,KS,ZIP Code Area,Meade,10,10
+67865,KS,ZIP Code Area,Minneola,10,10.2
+67867,KS,ZIP Code Area,Montezuma,10,10
+67868,KS,ZIP Code Area,Pierceville,5,5
+67869,KS,ZIP Code Area,Plains,10,10
+67870,KS,ZIP Code Area,Satanta,10,10
+67871,KS,ZIP Code Area,Scott City,10,10
+67876,KS,ZIP Code Area,Spearville,5,5
+67877,KS,ZIP Code Area,Sublette,10,10
+67878,KS,ZIP Code Area,Syracuse,10,10
+67879,KS,ZIP Code Area,Tribune,10,10
+67880,KS,ZIP Code Area,Ulysses,7,7
+67882,KS,ZIP Code Area,Wright,5,5
+67901,KS,ZIP Code Area,Liberal,4,4
+67905,KS,Post Office or large volume customer,Liberal,4,4
+67950,KS,ZIP Code Area,Elkhart,10,10
+67951,KS,ZIP Code Area,Hugoton,10,10
+67952,KS,ZIP Code Area,Moscow,10,10
+67953,KS,ZIP Code Area,Richfield,10,10
+67954,KS,ZIP Code Area,Rolla,10,10

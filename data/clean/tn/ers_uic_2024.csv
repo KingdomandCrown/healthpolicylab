@@ -1,0 +1,286 @@
+FIPS-UIC,State,County_Name,Attribute,Value
+47001,TN,Anderson County,Population_2020,77123
+47001,TN,Anderson County,UIC_2024,4
+47001,TN,Anderson County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47003,TN,Bedford County,Population_2020,50237
+47003,TN,Bedford County,UIC_2024,2
+47003,TN,Bedford County,Description,"Micropolitan, adjacent to a large metro area"
+47005,TN,Benton County,Population_2020,15864
+47005,TN,Benton County,UIC_2024,9
+47005,TN,Benton County,Description,"Noncore, not adjacent to a metro area and does not contain a town of at least 5,000 residents"
+47007,TN,Bledsoe County,Population_2020,14913
+47007,TN,Bledsoe County,UIC_2024,6
+47007,TN,Bledsoe County,Description,"Noncore, adjacent to a small metro area"
+47009,TN,Blount County,Population_2020,135280
+47009,TN,Blount County,UIC_2024,4
+47009,TN,Blount County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47011,TN,Bradley County,Population_2020,108620
+47011,TN,Bradley County,UIC_2024,4
+47011,TN,Bradley County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47013,TN,Campbell County,Population_2020,39272
+47013,TN,Campbell County,UIC_2024,4
+47013,TN,Campbell County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47015,TN,Cannon County,Population_2020,14506
+47015,TN,Cannon County,UIC_2024,1
+47015,TN,Cannon County,Description,Large metro (in a metro area with at least 1 million residents)
+47017,TN,Carroll County,Population_2020,28440
+47017,TN,Carroll County,UIC_2024,6
+47017,TN,Carroll County,Description,"Noncore, adjacent to a small metro area"
+47019,TN,Carter County,Population_2020,56356
+47019,TN,Carter County,UIC_2024,4
+47019,TN,Carter County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47021,TN,Cheatham County,Population_2020,41072
+47021,TN,Cheatham County,UIC_2024,1
+47021,TN,Cheatham County,Description,Large metro (in a metro area with at least 1 million residents)
+47023,TN,Chester County,Population_2020,17341
+47023,TN,Chester County,UIC_2024,4
+47023,TN,Chester County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47025,TN,Claiborne County,Population_2020,32043
+47025,TN,Claiborne County,UIC_2024,6
+47025,TN,Claiborne County,Description,"Noncore, adjacent to a small metro area"
+47027,TN,Clay County,Population_2020,7581
+47027,TN,Clay County,UIC_2024,3
+47027,TN,Clay County,Description,"Noncore, adjacent to a large metro area"
+47029,TN,Cocke County,Population_2020,35999
+47029,TN,Cocke County,UIC_2024,5
+47029,TN,Cocke County,Description,"Micropolitan, adjacent to a small metro area"
+47031,TN,Coffee County,Population_2020,57889
+47031,TN,Coffee County,UIC_2024,2
+47031,TN,Coffee County,Description,"Micropolitan, adjacent to a large metro area"
+47033,TN,Crockett County,Population_2020,13911
+47033,TN,Crockett County,UIC_2024,4
+47033,TN,Crockett County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47035,TN,Cumberland County,Population_2020,61145
+47035,TN,Cumberland County,UIC_2024,5
+47035,TN,Cumberland County,Description,"Micropolitan, adjacent to a small metro area"
+47037,TN,Davidson County,Population_2020,715884
+47037,TN,Davidson County,UIC_2024,1
+47037,TN,Davidson County,Description,Large metro (in a metro area with at least 1 million residents)
+47039,TN,Decatur County,Population_2020,11435
+47039,TN,Decatur County,UIC_2024,9
+47039,TN,Decatur County,Description,"Noncore, not adjacent to a metro area and does not contain a town of at least 5,000 residents"
+47041,TN,DeKalb County,Population_2020,20080
+47041,TN,DeKalb County,UIC_2024,3
+47041,TN,DeKalb County,Description,"Noncore, adjacent to a large metro area"
+47043,TN,Dickson County,Population_2020,54315
+47043,TN,Dickson County,UIC_2024,1
+47043,TN,Dickson County,Description,Large metro (in a metro area with at least 1 million residents)
+47045,TN,Dyer County,Population_2020,36801
+47045,TN,Dyer County,UIC_2024,5
+47045,TN,Dyer County,Description,"Micropolitan, adjacent to a small metro area"
+47047,TN,Fayette County,Population_2020,41990
+47047,TN,Fayette County,UIC_2024,1
+47047,TN,Fayette County,Description,Large metro (in a metro area with at least 1 million residents)
+47049,TN,Fentress County,Population_2020,18489
+47049,TN,Fentress County,UIC_2024,6
+47049,TN,Fentress County,Description,"Noncore, adjacent to a small metro area"
+47051,TN,Franklin County,Population_2020,42774
+47051,TN,Franklin County,UIC_2024,7
+47051,TN,Franklin County,Description,"Micropolitan, not adjacent to a metro area"
+47053,TN,Gibson County,Population_2020,50429
+47053,TN,Gibson County,UIC_2024,4
+47053,TN,Gibson County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47055,TN,Giles County,Population_2020,30346
+47055,TN,Giles County,UIC_2024,3
+47055,TN,Giles County,Description,"Noncore, adjacent to a large metro area"
+47057,TN,Grainger County,Population_2020,23527
+47057,TN,Grainger County,UIC_2024,4
+47057,TN,Grainger County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47059,TN,Greene County,Population_2020,70152
+47059,TN,Greene County,UIC_2024,5
+47059,TN,Greene County,Description,"Micropolitan, adjacent to a small metro area"
+47061,TN,Grundy County,Population_2020,13529
+47061,TN,Grundy County,UIC_2024,6
+47061,TN,Grundy County,Description,"Noncore, adjacent to a small metro area"
+47063,TN,Hamblen County,Population_2020,64499
+47063,TN,Hamblen County,UIC_2024,4
+47063,TN,Hamblen County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47065,TN,Hamilton County,Population_2020,366207
+47065,TN,Hamilton County,UIC_2024,4
+47065,TN,Hamilton County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47067,TN,Hancock County,Population_2020,6662
+47067,TN,Hancock County,UIC_2024,6
+47067,TN,Hancock County,Description,"Noncore, adjacent to a small metro area"
+47069,TN,Hardeman County,Population_2020,25462
+47069,TN,Hardeman County,UIC_2024,3
+47069,TN,Hardeman County,Description,"Noncore, adjacent to a large metro area"
+47071,TN,Hardin County,Population_2020,26831
+47071,TN,Hardin County,UIC_2024,6
+47071,TN,Hardin County,Description,"Noncore, adjacent to a small metro area"
+47073,TN,Hawkins County,Population_2020,56721
+47073,TN,Hawkins County,UIC_2024,4
+47073,TN,Hawkins County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47075,TN,Haywood County,Population_2020,17864
+47075,TN,Haywood County,UIC_2024,3
+47075,TN,Haywood County,Description,"Noncore, adjacent to a large metro area"
+47077,TN,Henderson County,Population_2020,27842
+47077,TN,Henderson County,UIC_2024,6
+47077,TN,Henderson County,Description,"Noncore, adjacent to a small metro area"
+47079,TN,Henry County,Population_2020,32199
+47079,TN,Henry County,UIC_2024,7
+47079,TN,Henry County,Description,"Micropolitan, not adjacent to a metro area"
+47081,TN,Hickman County,Population_2020,24925
+47081,TN,Hickman County,UIC_2024,1
+47081,TN,Hickman County,Description,Large metro (in a metro area with at least 1 million residents)
+47083,TN,Houston County,Population_2020,8283
+47083,TN,Houston County,UIC_2024,3
+47083,TN,Houston County,Description,"Noncore, adjacent to a large metro area"
+47085,TN,Humphreys County,Population_2020,18990
+47085,TN,Humphreys County,UIC_2024,3
+47085,TN,Humphreys County,Description,"Noncore, adjacent to a large metro area"
+47087,TN,Jackson County,Population_2020,11617
+47087,TN,Jackson County,UIC_2024,2
+47087,TN,Jackson County,Description,"Micropolitan, adjacent to a large metro area"
+47089,TN,Jefferson County,Population_2020,54683
+47089,TN,Jefferson County,UIC_2024,4
+47089,TN,Jefferson County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47091,TN,Johnson County,Population_2020,17948
+47091,TN,Johnson County,UIC_2024,6
+47091,TN,Johnson County,Description,"Noncore, adjacent to a small metro area"
+47093,TN,Knox County,Population_2020,478971
+47093,TN,Knox County,UIC_2024,4
+47093,TN,Knox County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47095,TN,Lake County,Population_2020,7005
+47095,TN,Lake County,UIC_2024,9
+47095,TN,Lake County,Description,"Noncore, not adjacent to a metro area and does not contain a town of at least 5,000 residents"
+47097,TN,Lauderdale County,Population_2020,25143
+47097,TN,Lauderdale County,UIC_2024,3
+47097,TN,Lauderdale County,Description,"Noncore, adjacent to a large metro area"
+47099,TN,Lawrence County,Population_2020,44159
+47099,TN,Lawrence County,UIC_2024,2
+47099,TN,Lawrence County,Description,"Micropolitan, adjacent to a large metro area"
+47101,TN,Lewis County,Population_2020,12582
+47101,TN,Lewis County,UIC_2024,3
+47101,TN,Lewis County,Description,"Noncore, adjacent to a large metro area"
+47103,TN,Lincoln County,Population_2020,35319
+47103,TN,Lincoln County,UIC_2024,5
+47103,TN,Lincoln County,Description,"Micropolitan, adjacent to a small metro area"
+47105,TN,Loudon County,Population_2020,54886
+47105,TN,Loudon County,UIC_2024,4
+47105,TN,Loudon County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47107,TN,McMinn County,Population_2020,53276
+47107,TN,McMinn County,UIC_2024,5
+47107,TN,McMinn County,Description,"Micropolitan, adjacent to a small metro area"
+47109,TN,McNairy County,Population_2020,25866
+47109,TN,McNairy County,UIC_2024,6
+47109,TN,McNairy County,Description,"Noncore, adjacent to a small metro area"
+47111,TN,Macon County,Population_2020,25216
+47111,TN,Macon County,UIC_2024,1
+47111,TN,Macon County,Description,Large metro (in a metro area with at least 1 million residents)
+47113,TN,Madison County,Population_2020,98823
+47113,TN,Madison County,UIC_2024,4
+47113,TN,Madison County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47115,TN,Marion County,Population_2020,28837
+47115,TN,Marion County,UIC_2024,4
+47115,TN,Marion County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47117,TN,Marshall County,Population_2020,34318
+47117,TN,Marshall County,UIC_2024,2
+47117,TN,Marshall County,Description,"Micropolitan, adjacent to a large metro area"
+47119,TN,Maury County,Population_2020,100974
+47119,TN,Maury County,UIC_2024,1
+47119,TN,Maury County,Description,Large metro (in a metro area with at least 1 million residents)
+47121,TN,Meigs County,Population_2020,12758
+47121,TN,Meigs County,UIC_2024,5
+47121,TN,Meigs County,Description,"Micropolitan, adjacent to a small metro area"
+47123,TN,Monroe County,Population_2020,46250
+47123,TN,Monroe County,UIC_2024,6
+47123,TN,Monroe County,Description,"Noncore, adjacent to a small metro area"
+47125,TN,Montgomery County,Population_2020,220069
+47125,TN,Montgomery County,UIC_2024,4
+47125,TN,Montgomery County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47127,TN,Moore County,Population_2020,6461
+47127,TN,Moore County,UIC_2024,7
+47127,TN,Moore County,Description,"Micropolitan, not adjacent to a metro area"
+47129,TN,Morgan County,Population_2020,21035
+47129,TN,Morgan County,UIC_2024,4
+47129,TN,Morgan County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47131,TN,Obion County,Population_2020,30787
+47131,TN,Obion County,UIC_2024,7
+47131,TN,Obion County,Description,"Micropolitan, not adjacent to a metro area"
+47133,TN,Overton County,Population_2020,22511
+47133,TN,Overton County,UIC_2024,7
+47133,TN,Overton County,Description,"Micropolitan, not adjacent to a metro area"
+47135,TN,Perry County,Population_2020,8366
+47135,TN,Perry County,UIC_2024,9
+47135,TN,Perry County,Description,"Noncore, not adjacent to a metro area and does not contain a town of at least 5,000 residents"
+47137,TN,Pickett County,Population_2020,5001
+47137,TN,Pickett County,UIC_2024,9
+47137,TN,Pickett County,Description,"Noncore, not adjacent to a metro area and does not contain a town of at least 5,000 residents"
+47139,TN,Polk County,Population_2020,17544
+47139,TN,Polk County,UIC_2024,4
+47139,TN,Polk County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47141,TN,Putnam County,Population_2020,79854
+47141,TN,Putnam County,UIC_2024,2
+47141,TN,Putnam County,Description,"Micropolitan, adjacent to a large metro area"
+47143,TN,Rhea County,Population_2020,32870
+47143,TN,Rhea County,UIC_2024,6
+47143,TN,Rhea County,Description,"Noncore, adjacent to a small metro area"
+47145,TN,Roane County,Population_2020,53404
+47145,TN,Roane County,UIC_2024,4
+47145,TN,Roane County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47147,TN,Robertson County,Population_2020,72803
+47147,TN,Robertson County,UIC_2024,1
+47147,TN,Robertson County,Description,Large metro (in a metro area with at least 1 million residents)
+47149,TN,Rutherford County,Population_2020,341486
+47149,TN,Rutherford County,UIC_2024,1
+47149,TN,Rutherford County,Description,Large metro (in a metro area with at least 1 million residents)
+47151,TN,Scott County,Population_2020,21850
+47151,TN,Scott County,UIC_2024,6
+47151,TN,Scott County,Description,"Noncore, adjacent to a small metro area"
+47153,TN,Sequatchie County,Population_2020,15826
+47153,TN,Sequatchie County,UIC_2024,4
+47153,TN,Sequatchie County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47155,TN,Sevier County,Population_2020,98380
+47155,TN,Sevier County,UIC_2024,5
+47155,TN,Sevier County,Description,"Micropolitan, adjacent to a small metro area"
+47157,TN,Shelby County,Population_2020,929744
+47157,TN,Shelby County,UIC_2024,1
+47157,TN,Shelby County,Description,Large metro (in a metro area with at least 1 million residents)
+47159,TN,Smith County,Population_2020,19904
+47159,TN,Smith County,UIC_2024,1
+47159,TN,Smith County,Description,Large metro (in a metro area with at least 1 million residents)
+47161,TN,Stewart County,Population_2020,13657
+47161,TN,Stewart County,UIC_2024,4
+47161,TN,Stewart County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47163,TN,Sullivan County,Population_2020,158163
+47163,TN,Sullivan County,UIC_2024,4
+47163,TN,Sullivan County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47165,TN,Sumner County,Population_2020,196281
+47165,TN,Sumner County,UIC_2024,1
+47165,TN,Sumner County,Description,Large metro (in a metro area with at least 1 million residents)
+47167,TN,Tipton County,Population_2020,60970
+47167,TN,Tipton County,UIC_2024,1
+47167,TN,Tipton County,Description,Large metro (in a metro area with at least 1 million residents)
+47169,TN,Trousdale County,Population_2020,11615
+47169,TN,Trousdale County,UIC_2024,1
+47169,TN,Trousdale County,Description,Large metro (in a metro area with at least 1 million residents)
+47171,TN,Unicoi County,Population_2020,17928
+47171,TN,Unicoi County,UIC_2024,4
+47171,TN,Unicoi County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47173,TN,Union County,Population_2020,19802
+47173,TN,Union County,UIC_2024,4
+47173,TN,Union County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47175,TN,Van Buren County,Population_2020,6168
+47175,TN,Van Buren County,UIC_2024,9
+47175,TN,Van Buren County,Description,"Noncore, not adjacent to a metro area and does not contain a town of at least 5,000 residents"
+47177,TN,Warren County,Population_2020,40953
+47177,TN,Warren County,UIC_2024,2
+47177,TN,Warren County,Description,"Micropolitan, adjacent to a large metro area"
+47179,TN,Washington County,Population_2020,133001
+47179,TN,Washington County,UIC_2024,4
+47179,TN,Washington County,Description,Small metro (in a metro area with fewer than 1 million residents)
+47181,TN,Wayne County,Population_2020,16232
+47181,TN,Wayne County,UIC_2024,6
+47181,TN,Wayne County,Description,"Noncore, adjacent to a small metro area"
+47183,TN,Weakley County,Population_2020,32902
+47183,TN,Weakley County,UIC_2024,5
+47183,TN,Weakley County,Description,"Micropolitan, adjacent to a small metro area"
+47185,TN,White County,Population_2020,27351
+47185,TN,White County,UIC_2024,7
+47185,TN,White County,Description,"Micropolitan, not adjacent to a metro area"
+47187,TN,Williamson County,Population_2020,247726
+47187,TN,Williamson County,UIC_2024,1
+47187,TN,Williamson County,Description,Large metro (in a metro area with at least 1 million residents)
+47189,TN,Wilson County,Population_2020,147737
+47189,TN,Wilson County,UIC_2024,1
+47189,TN,Wilson County,Description,Large metro (in a metro area with at least 1 million residents)

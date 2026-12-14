@@ -1,4 +1,56 @@
 {
+  "ahrq_meps_ic_state": {
+    "name": "MEPS Insurance Component State Tables, Table II (private sector by firm size)",
+    "publisher": "Agency for Healthcare Research and Quality",
+    "url": "https://meps.ahrq.gov/mepsweb/data_stats/state_tables.jsp",
+    "download_url": "https://meps.ahrq.gov/mepsweb/data_stats/summ_tables/insr/excel/",
+    "vintage": "1996-2025 (no 2007 survey)",
+    "retrieved": "2026-12-14",
+    "citation": "Agency for Healthcare Research and Quality. Medical Expenditure Panel Survey Insurance Component, State Tables (Table II), 1996-2025. meps.ahrq.gov. https://meps.ahrq.gov/mepsweb/data_stats/state_tables.jsp. Accessed 2026-12-14.",
+    "script": "scripts/fetch_meps_ic.py",
+    "outputs": [
+      "data/clean/ks/meps_ic_premiums.csv",
+      "data/clean/ks/meps_ic_state_tables.csv",
+      "data/clean/tn/meps_ic_premiums.csv",
+      "data/clean/tn/meps_ic_state_tables.csv"
+    ],
+    "status": "ok",
+    "notes": "Private-sector establishments. Nominal dollars. Percent values stored as fractions. '*' flag = AHRQ relative standard error warning. Pooled 3-year files are in the state_tables file only."
+  },
+  "bcbsks_tic_in_network": {
+    "name": "Blue Cross and Blue Shield of Kansas Transparency in Coverage in-network rate files",
+    "publisher": "Blue Cross and Blue Shield of Kansas",
+    "url": "https://www.bcbsks.com/machine-readable-files",
+    "vintage": "2026-12 release; networks 150_20D0, 150_20B0, 150_20K0, 150_20L0",
+    "retrieved": "2026-12-12",
+    "citation": "Blue Cross and Blue Shield of Kansas. Transparency in Coverage machine-readable in-network rate files (2026-12; 150_20D0, 150_20B0, 150_20K0, 150_20L0). https://www.bcbsks.com/machine-readable-files. Accessed 2026-12-12.",
+    "script": "scripts/fetch_bcbs_tic.py",
+    "outputs": [
+      "data/clean/ks/bcbs_tic_drg_rates.csv",
+      "data/clean/ks/bcbs_tic_hospital_ratios.csv",
+      "data/clean/ks/bcbs_tic_opps_rates.csv",
+      "data/clean/ks/bcbs_tic_service_rates.csv"
+    ],
+    "status": "ok",
+    "notes": "Institutional rates only, for hospitals in this state's CMS enrollment file. Inpatient ratio: top 60 MS-DRGs weighted by 2024 state Medicare discharges, vs FY2026 IPPS simulated payment. Outpatient ratio (op_ratio): fixed 16-code outpatient surgery basket, sum negotiated / sum wage-adjusted CY2026 OPPS (needs 8+ codes); op_ratio_all_codes: median over all separately paid OPPS codes (SI S,T,V,Q1,Q3,J2) with a dollar rate; C-APC ratio: top 40 APCs weighted by 2024 state Medicare OPPS payment; APC price = median negotiated $ across its HCPCS codes, vs CY2026 OPPS rate wage-adjusted. Percent-of-charge contracts are counted but not priced. Signed file links expire monthly and are not stored."
+  },
+  "bcbst_tic_in_network": {
+    "name": "BlueCross BlueShield of Tennessee Transparency in Coverage in-network rate files",
+    "publisher": "BlueCross BlueShield of Tennessee",
+    "url": "https://www.bcbst.com/tcr (files on d7k0rj9u1dp84.cloudfront.net)",
+    "vintage": "2026-11-27 non-ASO index; networks 890_58A0, 890_58B0, 890_58M0, 890_58Q0",
+    "retrieved": "2026-12-12",
+    "citation": "BlueCross BlueShield of Tennessee. Transparency in Coverage machine-readable in-network rate files (index dated 2026-11-27; 890_58A0, 890_58B0, 890_58M0, 890_58Q0). https://www.bcbst.com/tcr. Accessed 2026-12-12.",
+    "script": "scripts/fetch_bcbs_tic.py",
+    "outputs": [
+      "data/clean/tn/bcbs_tic_drg_rates.csv",
+      "data/clean/tn/bcbs_tic_hospital_ratios.csv",
+      "data/clean/tn/bcbs_tic_opps_rates.csv",
+      "data/clean/tn/bcbs_tic_service_rates.csv"
+    ],
+    "status": "ok",
+    "notes": "Institutional rates only, for hospitals in this state's CMS enrollment file. Inpatient ratio: top 60 MS-DRGs weighted by 2024 state Medicare discharges, vs FY2026 IPPS simulated payment. Outpatient ratio (op_ratio): fixed 16-code outpatient surgery basket, sum negotiated / sum wage-adjusted CY2026 OPPS (needs 8+ codes); op_ratio_all_codes: median over all separately paid OPPS codes (SI S,T,V,Q1,Q3,J2) with a dollar rate; C-APC ratio: top 40 APCs weighted by 2024 state Medicare OPPS payment; APC price = median negotiated $ across its HCPCS codes, vs CY2026 OPPS rate wage-adjusted. Percent-of-charge contracts are counted but not priced. Signed file links expire monthly and are not stored. BCBST pays most outpatient procedures at flat surgical group rates, so the all-code median (3-4x) overstates; use the basket ratio. ED visit codes carry no institutional dollar rate in BCBST's files. BlueCard files for other Blues (bcbstn.mrf.bcbs.com) are excluded."
+  },
   "affordability_bls_fred_bea": {
     "name": "Affordability tracker inputs: CPI-U, QCEW, CES, income, and PCE",
     "publisher": "BLS; Federal Reserve Bank of St. Louis (FRED); BEA",
@@ -81,6 +133,21 @@
     ],
     "status": "ok",
     "notes": "ZCTAs are assigned to a state by ZIP3 prefix; a few border ZCTAs may straddle states."
+  },
+  "cms64_fmr": {
+    "name": "Medicaid Financial Management Report (CMS-64 net expenditures)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes",
+    "vintage": "FY2014-FY2025",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Medicaid Financial Management Reports, FY 2014-2025 (Expenditure Reports From MBES/CBES). www.medicaid.gov. https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms64_fmr.py",
+    "outputs": [
+      "data/clean/ks/cms64_fmr.csv",
+      "data/clean/tn/cms64_fmr.csv"
+    ],
+    "status": "ok",
+    "notes": "Net of collections. Federal fiscal years. MCO capitation is the 'Medicaid - MCO' line."
   },
   "cms_compare_complications_deaths": {
     "name": "Care Compare: Complications and Deaths - Hospital",
@@ -500,6 +567,38 @@
     "status": "ok",
     "notes": "MS-DRG level; CMS suppresses DRGs with fewer than 11 discharges at a hospital."
   },
+  "cms_ipps_fy2026_final": {
+    "name": "FY 2026 IPPS Final Rule: Table 5, Tables 2-3, Impact File",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page",
+    "download_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-5.zip",
+    "vintage": "FY 2026 final rule (CMS-1833-F)",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. FY 2026 IPPS Final Rule (CMS-1833-F) Tables 2, 3, 5 and Impact File. www.cms.gov. https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page. Accessed 2026-12-14.",
+    "script": "scripts/fetch_cms_payment_rates.py",
+    "outputs": [
+      "data/clean/ks/medicare_hospital_factors.csv",
+      "data/clean/tn/medicare_hospital_factors.csv",
+      "data/reference/ipps_drg_weights.csv"
+    ],
+    "status": "ok",
+    "notes": "Simulated Medicare per DRG = weight x (operating std x (labor share x WI + non-labor) x (1 + IME + 0.25 x operating DSH) + capital std x WI^0.6848). No outliers, UCP, or quality adjustments. CAHs priced as if paid under IPPS/OPPS (RAND convention)."
+  },
+  "cms_opps_addendum_b": {
+    "name": "OPPS Addendum B (October 2026)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates/october-2026-addendum-b",
+    "download_url": "https://www.cms.gov/files/zip/October-2026-OPPS-Addendum-B.zip",
+    "vintage": "CY 2026, october-2026 quarterly update",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. Addendum B: OPPS Payment by HCPCS Code for CY 2026 (October 2026 update). www.cms.gov. https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates/october-2026-addendum-b. Accessed 2026-12-14.",
+    "script": "scripts/fetch_cms_payment_rates.py",
+    "outputs": [
+      "data/reference/opps_addendum_b.csv"
+    ],
+    "status": "ok",
+    "notes": "National unadjusted OPPS rates. Wage-adjust with 60% labor share. CPT codes copyright AMA."
+  },
   "cms_outpatient_by_provider_service": {
     "name": "Medicare Outpatient Hospitals - by Provider and Service",
     "publisher": "Centers for Medicare & Medicaid Services",
@@ -697,6 +796,93 @@
     "status": "ok",
     "notes": "State column used: Primary State Abbreviation."
   },
+  "kancare_capitation": {
+    "name": "KanCare capitation, MCO financial and encounter reports (KDHE Medical Assistance Report, KanCare quarterly reports)",
+    "publisher": "Kansas Department of Health and Environment",
+    "url": "https://www.kancare.ks.gov/",
+    "vintage": "planned",
+    "retrieved": "2026-12-12",
+    "citation": "Kansas Department of Health and Environment. KanCare reports. https://www.kancare.ks.gov/.",
+    "script": "scripts/fetch_cms64_fmr.py",
+    "outputs": [],
+    "status": "blocked",
+    "notes": "Not pulled. www.kancare.ks.gov and www.kdhe.ks.gov are allowed by the network but the sites answer 403 to scripted downloads. KanCare MCO capitation by year is covered from CMS-64 (cms64_fmr) and MCO enrollment from data.medicaid.gov. Kansas does not post MCO rate certifications; a KORA request is the route for rate-cell detail."
+  },
+  "medicaid_gov_applications_enrollment": {
+    "name": "State Medicaid and CHIP Applications, Eligibility Determinations, and Enrollment Data",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/6165f45b-ca93-5bb5-9d06-db29c692a360/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. State Medicaid and CHIP Applications, Eligibility Determinations, and Enrollment Data. data.medicaid.gov. https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_applications_enrollment.csv",
+      "data/clean/tn/medicaid_gov_applications_enrollment.csv"
+    ],
+    "status": "ok"
+  },
+  "medicaid_gov_mc_enrollment_by_plan": {
+    "name": "Managed Care Enrollment by Program and Plan",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/0bef7b8a-c663-5b14-9a46-0b5c2b86b0fe",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/0bef7b8a-c663-5b14-9a46-0b5c2b86b0fe/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Managed Care Enrollment by Program and Plan. data.medicaid.gov. https://data.medicaid.gov/dataset/0bef7b8a-c663-5b14-9a46-0b5c2b86b0fe. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_mc_enrollment_by_plan.csv",
+      "data/clean/tn/medicaid_gov_mc_enrollment_by_plan.csv"
+    ],
+    "status": "ok"
+  },
+  "medicaid_gov_mc_enrollment_summary": {
+    "name": "Managed Care Enrollment Summary",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/52ed908b-0cb8-5dd2-846d-99d4af12b369",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/52ed908b-0cb8-5dd2-846d-99d4af12b369/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Managed Care Enrollment Summary. data.medicaid.gov. https://data.medicaid.gov/dataset/52ed908b-0cb8-5dd2-846d-99d4af12b369. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_mc_enrollment_summary.csv",
+      "data/clean/tn/medicaid_gov_mc_enrollment_summary.csv"
+    ],
+    "status": "ok"
+  },
+  "medicaid_gov_mc_programs": {
+    "name": "Managed Care Programs by State",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/0e112ea8-8e8e-5dee-a7e2-7ed551c3baa4",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/0e112ea8-8e8e-5dee-a7e2-7ed551c3baa4/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Managed Care Programs by State. data.medicaid.gov. https://data.medicaid.gov/dataset/0e112ea8-8e8e-5dee-a7e2-7ed551c3baa4. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_mc_programs.csv",
+      "data/clean/tn/medicaid_gov_mc_programs.csv"
+    ],
+    "status": "ok"
+  },
+  "medicaid_gov_mc_share": {
+    "name": "Share of Medicaid Enrollees in Managed Care",
+    "publisher": "Centers for Medicare & Medicaid Services (data.medicaid.gov)",
+    "url": "https://data.medicaid.gov/dataset/79692ea5-21e1-56bf-8149-97d437120c4b",
+    "download_url": "https://data.medicaid.gov/api/1/datastore/query/79692ea5-21e1-56bf-8149-97d437120c4b/0",
+    "vintage": "latest release on data.medicaid.gov",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Share of Medicaid Enrollees in Managed Care. data.medicaid.gov. https://data.medicaid.gov/dataset/79692ea5-21e1-56bf-8149-97d437120c4b. Accessed 2026-12-12.",
+    "script": "scripts/fetch_medicaid_gov.py",
+    "outputs": [
+      "data/clean/ks/medicaid_gov_mc_share.csv",
+      "data/clean/tn/medicaid_gov_mc_share.csv"
+    ],
+    "status": "ok"
+  },
   "nppes": {
     "name": "NPPES NPI Registry Data Dissemination (monthly full file)",
     "publisher": "Centers for Medicare & Medicaid Services",
@@ -714,5 +900,35 @@
     ],
     "status": "ok",
     "notes": "Filtered on practice-location state. Deactivated NPIs keep a deactivation date."
+  },
+  "posted_op_ratios_ks": {
+    "name": "Kansas hospital posted outpatient rates vs Medicare OPPS",
+    "publisher": "Hospitals' price transparency files (45 CFR 180), compiled by the lab",
+    "url": "https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency",
+    "vintage": "Hospital standard-charge files as compiled in the lab, 2026",
+    "retrieved": "2026-12-12",
+    "citation": "Kansas hospitals' standard-charge files (hospital price transparency), compiled by the Health Policy Lab; Medicare yardstick CY 2026 OPPS Addendum B. Accessed 2026-12-12.",
+    "script": "scripts/build_posted_op_ratios.py",
+    "outputs": [
+      "data/clean/ks/posted_op_ratios_by_payer.csv",
+      "data/clean/ks/posted_op_ratios_statewide.csv"
+    ],
+    "status": "ok",
+    "notes": "Separately paid OPPS codes only (SI S,T,V,Q1,Q3,J2). Hospitals with at least 5 priced codes in the statewide table."
+  },
+  "tenncare_actuarial_review": {
+    "name": "Actuarial Review of the TennCare and TennCare Partners Programs",
+    "publisher": "Guidehouse for the Tennessee Division of TennCare",
+    "url": "https://www.tn.gov/tenncare/information-statistics/actuarial-report.html",
+    "download_url": "https://www.tn.gov/content/dam/tn/tenncare/documents/actuarial26.pdf",
+    "vintage": "FY21-FY26 reports",
+    "retrieved": "2026-12-12",
+    "citation": "Guidehouse. Actuarial Review of the TennCare and TennCare Partners Programs, FY 2021-FY 2026. Tennessee Division of TennCare. https://www.tn.gov/tenncare/information-statistics/actuarial-report.html. Accessed 2026-12-12.",
+    "script": "scripts/fetch_tenncare_actuarial.py",
+    "outputs": [
+      "data/clean/tn/tenncare_actuarial_pmpm.csv"
+    ],
+    "status": "ok",
+    "notes": "At-risk MCO costs = capitation rates in effect by rate cell x enrollment. Excludes CHIP in the expenditure tables, and excludes add-on and separate-payment-term directed payments unless the table says so."
   }
 }
