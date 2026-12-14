@@ -39,6 +39,17 @@ HOSTS = {
     "datatools.ahrq.gov": "https://datatools.ahrq.gov/meps-ic",
     "d7k0rj9u1dp84.cloudfront.net": "https://d7k0rj9u1dp84.cloudfront.net/non_aso_directory.json",  # BCBST TiC directory
     "download.medicaid.gov": "https://download.medicaid.gov/data/",
+    # Added Dec 14, 2026: legislature, federal rules, Medicaid, AHRQ quality, CBO, CDC chronic data
+    "kslegislature.gov": "https://kslegislature.gov/",
+    "www.kslegislature.gov": "https://www.kslegislature.gov/li/api/v13/rev-1/bill_status/",
+    "wapp.capitol.tn.gov": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx",
+    "www.capitol.tn.gov": "https://www.capitol.tn.gov/",
+    "www.federalregister.gov": "https://www.federalregister.gov/api/v1/documents.json?per_page=1",
+    "www.govinfo.gov": "https://www.govinfo.gov/rss/fr.xml",
+    "api.govinfo.gov": "https://api.govinfo.gov/collections?api_key=DEMO_KEY",
+    "dataviz.ahrq.gov": "https://dataviz.ahrq.gov/",
+    "www.cbo.gov": "https://www.cbo.gov/",
+    "chronicdata.cdc.gov": "https://chronicdata.cdc.gov/api/views/metadata/v1?limit=1",
 }
 # Hosts whose root answers 403 to scripts but whose real files download (signed TiC links, tn.gov with a browser agent)
 ROOT_403_OK = {"bcbsks.mrf.bcbs.com", "mrf.secure.bcbsks.com"}

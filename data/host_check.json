@@ -125,8 +125,58 @@
     "tested": "2026-12-14"
   },
   "download.medicaid.gov": {
+    "status": "ok",
+    "http": 404,
+    "tested": "2026-12-14"
+  },
+  "kslegislature.gov": {
+    "status": "ok",
+    "http": 301,
+    "tested": "2026-12-14"
+  },
+  "www.kslegislature.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-14"
+  },
+  "wapp.capitol.tn.gov": {
     "status": "blocked",
     "http": null,
+    "tested": "2026-12-14"
+  },
+  "www.capitol.tn.gov": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-14"
+  },
+  "www.federalregister.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-14"
+  },
+  "www.govinfo.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-14"
+  },
+  "api.govinfo.gov": {
+    "status": "blocked",
+    "http": null,
+    "tested": "2026-12-14"
+  },
+  "dataviz.ahrq.gov": {
+    "status": "ok",
+    "http": 200,
+    "tested": "2026-12-14"
+  },
+  "www.cbo.gov": {
+    "status": "site_refused",
+    "http": 403,
+    "tested": "2026-12-14"
+  },
+  "chronicdata.cdc.gov": {
+    "status": "ok",
+    "http": 200,
     "tested": "2026-12-14"
   }
 }
