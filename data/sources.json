@@ -359,18 +359,100 @@
     ],
     "status": "ok"
   },
-  "cms_hcris_raw": {
-    "name": "HCRIS Hospital Cost Report public use files (2552-10)",
+  "cms_hcris_raw_2021": {
+    "name": "HCRIS Hospital Cost Report public use file FY2021 (2552-10)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form",
+    "download_url": "https://downloads.cms.gov/FILES/HCRIS/HOSP10FY2021.zip",
+    "vintage": "FY2021",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Cost Report (CMS-2552-10) public use file, FY2021. https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form. Accessed 2026-12-14.",
+    "script": "scripts/fetch_cms_cost_report.py",
+    "outputs": [
+      "data/clean/ks/cms_hcris_alpha_2021.csv.gz",
+      "data/clean/ks/cms_hcris_nmrc_2021.csv.gz",
+      "data/clean/ks/cms_hcris_rpt_2021.csv",
+      "data/clean/tn/cms_hcris_alpha_2021.csv.gz",
+      "data/clean/tn/cms_hcris_nmrc_2021.csv.gz",
+      "data/clean/tn/cms_hcris_rpt_2021.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_hcris_raw_2022": {
+    "name": "HCRIS Hospital Cost Report public use file FY2022 (2552-10)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form",
+    "download_url": "https://downloads.cms.gov/FILES/HCRIS/HOSP10FY2022.zip",
+    "vintage": "FY2022",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Cost Report (CMS-2552-10) public use file, FY2022. https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form. Accessed 2026-12-14.",
+    "script": "scripts/fetch_cms_cost_report.py",
+    "outputs": [
+      "data/clean/ks/cms_hcris_alpha_2022.csv.gz",
+      "data/clean/ks/cms_hcris_nmrc_2022.csv.gz",
+      "data/clean/ks/cms_hcris_rpt_2022.csv",
+      "data/clean/tn/cms_hcris_alpha_2022.csv.gz",
+      "data/clean/tn/cms_hcris_nmrc_2022.csv.gz",
+      "data/clean/tn/cms_hcris_rpt_2022.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_hcris_raw_2023": {
+    "name": "HCRIS Hospital Cost Report public use file FY2023 (2552-10)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form",
+    "download_url": "https://downloads.cms.gov/FILES/HCRIS/HOSP10FY2023.zip",
+    "vintage": "FY2023",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Cost Report (CMS-2552-10) public use file, FY2023. https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form. Accessed 2026-12-14.",
+    "script": "scripts/fetch_cms_cost_report.py",
+    "outputs": [
+      "data/clean/ks/cms_hcris_alpha_2023.csv.gz",
+      "data/clean/ks/cms_hcris_nmrc_2023.csv.gz",
+      "data/clean/ks/cms_hcris_rpt_2023.csv",
+      "data/clean/tn/cms_hcris_alpha_2023.csv.gz",
+      "data/clean/tn/cms_hcris_nmrc_2023.csv.gz",
+      "data/clean/tn/cms_hcris_rpt_2023.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_hcris_raw_2024": {
+    "name": "HCRIS Hospital Cost Report public use file FY2024 (2552-10)",
     "publisher": "Centers for Medicare & Medicaid Services",
     "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form",
     "download_url": "https://downloads.cms.gov/FILES/HCRIS/HOSP10FY2024.zip",
     "vintage": "FY2024",
-    "retrieved": "2026-12-12",
-    "citation": "Centers for Medicare & Medicaid Services. Hospital Cost Report (CMS-2552-10) public use file, FY2024. https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form. Accessed 2026-12-12.",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Cost Report (CMS-2552-10) public use file, FY2024. https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form. Accessed 2026-12-14.",
     "script": "scripts/fetch_cms_cost_report.py",
-    "outputs": [],
-    "status": "blocked: downloads.cms.gov",
-    "notes": "Allow downloads.cms.gov (with the s) to fetch the raw HCRIS zips."
+    "outputs": [
+      "data/clean/ks/cms_hcris_alpha_2024.csv.gz",
+      "data/clean/ks/cms_hcris_nmrc_2024.csv.gz",
+      "data/clean/ks/cms_hcris_rpt_2024.csv",
+      "data/clean/tn/cms_hcris_alpha_2024.csv.gz",
+      "data/clean/tn/cms_hcris_nmrc_2024.csv.gz",
+      "data/clean/tn/cms_hcris_rpt_2024.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_hcris_raw_2025": {
+    "name": "HCRIS Hospital Cost Report public use file FY2025 (2552-10)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form",
+    "download_url": "https://downloads.cms.gov/FILES/HCRIS/HOSP10FY2025.zip",
+    "vintage": "FY2025",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Cost Report (CMS-2552-10) public use file, FY2025. https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form. Accessed 2026-12-14.",
+    "script": "scripts/fetch_cms_cost_report.py",
+    "outputs": [
+      "data/clean/ks/cms_hcris_alpha_2025.csv.gz",
+      "data/clean/ks/cms_hcris_nmrc_2025.csv.gz",
+      "data/clean/ks/cms_hcris_rpt_2025.csv",
+      "data/clean/tn/cms_hcris_alpha_2025.csv.gz",
+      "data/clean/tn/cms_hcris_nmrc_2025.csv.gz",
+      "data/clean/tn/cms_hcris_rpt_2025.csv"
+    ],
+    "status": "ok"
   },
   "cms_hospital_all_owners": {
     "name": "Hospital All Owners",
@@ -408,8 +490,8 @@
     "url": "https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report",
     "download_url": "https://data.cms.gov/sites/default/files/2026-10/46b1f5a0-a9dd-4431-beee-2ee7194b4135/CostReport_2024_Final.csv",
     "vintage": "data period 2020-2024; CMS release 2024-01-02",
-    "retrieved": "2026-12-12",
-    "citation": "Centers for Medicare & Medicaid Services. Hospital Provider Cost Report (data period ending 2024-12-31). data.cms.gov. https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report. Accessed 2026-12-12.",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Provider Cost Report (data period ending 2024-12-31). data.cms.gov. https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report. Accessed 2026-12-14.",
     "script": "scripts/fetch_cms_cost_report.py",
     "outputs": [
       "data/clean/ks/cms_hospital_cost_report.csv",

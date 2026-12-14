@@ -15,6 +15,7 @@ they reach sources.json or the console.
 from __future__ import annotations
 
 import csv
+import gzip
 import datetime as dt
 import io
 import json
@@ -224,7 +225,9 @@ def write_csv(rows: Iterable[dict], path: Path, columns: list[str] | None = None
     path.parent.mkdir(parents=True, exist_ok=True)
     if columns is None:
         columns = list(rows[0].keys()) if rows else []
-    with open(path, "w", newline="", encoding="utf-8") as f:
+    opener = (lambda: gzip.open(path, "wt", newline="", encoding="utf-8")) if path.suffix == ".gz" \
+        else (lambda: open(path, "w", newline="", encoding="utf-8"))
+    with opener() as f:
         w = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)

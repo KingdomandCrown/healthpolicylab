@@ -33,7 +33,7 @@ python scripts/fetch_all.py --only service_area inpatient
 | `fetch_cms_service_area.py` | CMS Hospital Service Area file (hospital x patient ZIP, 3 yrs) | `cms_hsa_flows.csv`, `cms_hsa_hospital_summary.csv` (PSA ZIPs), `cms_hsa_zip_summary.csv` (flow HHI, out-of-state share) |
 | `fetch_cms_enrollment.py` | CMS provider enrollment: hospitals, owners, changes of ownership, RHCs, FQHCs | `cms_hospital_enrollments.csv`, `cms_hospital_all_owners.csv`, `cms_hospital_chow.csv`, `cms_rhc_enrollments.csv`, `cms_fqhc_enrollments.csv` |
 | `fetch_cms_hospital_compare.py` | Care Compare (Hospital Compare): general info, quality, HCAHPS, MSPB, HRRP, HAC, HVBP, maternal | `compare_*.csv` |
-| `fetch_cms_cost_report.py` | HCRIS hospital cost reports: curated CMS extract (5 yrs); `--hcris-raw` for full RPT/NMRC/ALPHA tables | `cms_hospital_cost_report.csv`, `cms_hcris_*_<year>.csv` |
+| `fetch_cms_cost_report.py` | HCRIS hospital cost reports: curated CMS extract (5 yrs) and raw HCRIS FY2021-2025 (RPT/NMRC/ALPHA tables from downloads.cms.gov) | `cms_hospital_cost_report.csv`, `cms_hcris_rpt_<year>.csv`, `cms_hcris_nmrc_<year>.csv.gz`, `cms_hcris_alpha_<year>.csv.gz` |
 | `fetch_cms_physician.py` | Medicare Physician & Other Practitioners, by Provider | `cms_physician_by_provider.csv` |
 | `fetch_nppes.py` | NPPES NPI monthly full file | `nppes_organizations.csv`, `nppes_individuals.csv` |
 | `fetch_hrsa.py` | HRSA shortage areas (primary care, dental, mental health), MUA/P, health center sites | `hrsa_*.csv` |
@@ -75,12 +75,11 @@ python scripts/fetch_congress_bills.py && python scripts/build_bill_tracker.py
 - Hospital Service Area cells with 1-10 cases are suppressed (`*`), so out-of-state shares and ZIP flow HHIs
   are computed on the visible cases only and lean toward concentration.
 
-## Network status (tested 2026-12-12)
+## Network status (tested 2026-12-14)
 
 See `data/host_check.json`. Blocked or refused hosts:
 
 | Host to allow | What it blocks | Status |
 |---|---|---|
-| `downloads.cms.gov` | Raw HCRIS zips (`HOSP10FY<year>.zip`) | Network policy blocks it. Note the **s**: `download.cms.gov` (NPPES) is already allowed. The curated cost report extract on data.cms.gov works meanwhile. |
 | `www.ers.usda.gov` | RUCC, UIC, RUCA code files | Host is allowed, but the site answers 403 to scripted downloads. Save the four CSVs from a browser into `data/raw/usda_ers/` and rerun `fetch_usda_ers.py`. `ers.usda.gov` (no www) is also blocked by policy. |
 | `meps.ahrq.gov` | MEPS-IC employer premium history for both states | Network policy blocks it. The Kansas tab carries MEPS-IC family premiums 2016-2025 as published by KFF; Tennessee has none until this host is allowed. |
