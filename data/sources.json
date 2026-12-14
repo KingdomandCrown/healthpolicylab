@@ -1,0 +1,601 @@
+{
+  "cdc_places_county": {
+    "name": "PLACES: Local Data for Better Health, County Data, 2025 release",
+    "publisher": "Centers for Disease Control and Prevention",
+    "url": "https://data.cdc.gov/d/swc5-untb",
+    "download_url": "https://data.cdc.gov/resource/swc5-untb.json",
+    "vintage": "2025 release",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Disease Control and Prevention. PLACES: Local Data for Better Health, County Data, 2025 release. data.cdc.gov. https://data.cdc.gov/d/swc5-untb. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cdc_places.py",
+    "outputs": [
+      "data/clean/ks/cdc_places_county.csv",
+      "data/clean/tn/cdc_places_county.csv"
+    ],
+    "status": "ok",
+    "notes": "Model-based small-area estimates (BRFSS); see the PLACES methodology."
+  },
+  "cdc_places_tract": {
+    "name": "PLACES: Local Data for Better Health, Census Tract Data, 2025 release",
+    "publisher": "Centers for Disease Control and Prevention",
+    "url": "https://data.cdc.gov/d/cwsq-ngmh",
+    "download_url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+    "vintage": "2025 release",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Disease Control and Prevention. PLACES: Local Data for Better Health, Census Tract Data, 2025 release. data.cdc.gov. https://data.cdc.gov/d/cwsq-ngmh. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cdc_places.py",
+    "outputs": [
+      "data/clean/ks/cdc_places_tract.csv",
+      "data/clean/tn/cdc_places_tract.csv"
+    ],
+    "status": "ok",
+    "notes": "Model-based small-area estimates (BRFSS); see the PLACES methodology."
+  },
+  "cdc_places_zcta": {
+    "name": "PLACES: Local Data for Better Health, ZCTA Data, 2025 release",
+    "publisher": "Centers for Disease Control and Prevention",
+    "url": "https://data.cdc.gov/d/qnzd-25i4",
+    "download_url": "https://data.cdc.gov/resource/qnzd-25i4.json",
+    "vintage": "2025 release",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Disease Control and Prevention. PLACES: Local Data for Better Health, ZCTA Data, 2025 release. data.cdc.gov. https://data.cdc.gov/d/qnzd-25i4. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cdc_places.py",
+    "outputs": [
+      "data/clean/ks/cdc_places_zcta.csv",
+      "data/clean/tn/cdc_places_zcta.csv"
+    ],
+    "status": "ok",
+    "notes": "Model-based small-area estimates (BRFSS); see the PLACES methodology."
+  },
+  "census_acs5": {
+    "name": "American Community Survey 5-Year Estimates, 2020-2024",
+    "publisher": "U.S. Census Bureau",
+    "url": "https://www.census.gov/programs-surveys/acs",
+    "download_url": "https://api.census.gov/data/2024/acs/acs5",
+    "vintage": "2020-2024 5-year",
+    "retrieved": "2026-12-12",
+    "citation": "U.S. Census Bureau. American Community Survey 5-Year Estimates, 2020-2024, tables B01003, B01001, B19013, B17001, S2701. api.census.gov. Accessed 2026-12-12.",
+    "script": "scripts/fetch_census_acs.py",
+    "outputs": [
+      "data/clean/ks/census_acs5_county.csv",
+      "data/clean/ks/census_acs5_zcta.csv",
+      "data/clean/tn/census_acs5_county.csv",
+      "data/clean/tn/census_acs5_zcta.csv"
+    ],
+    "status": "ok",
+    "notes": "ZCTAs are assigned to a state by ZIP3 prefix; a few border ZCTAs may straddle states."
+  },
+  "cms_compare_complications_deaths": {
+    "name": "Care Compare: Complications and Deaths - Hospital",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/ynj2-r877",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/6af7c44d77436e5a1caac3ce39a83fe9_1795241115/Complications_and_Deaths-Hospital.csv",
+    "vintage": "released 2026-12-07, modified 2026-11-20",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Complications and Deaths - Hospital. Provider Data Catalog (Care Compare), modified 2026-11-20. https://data.cms.gov/provider-data/dataset/ynj2-r877. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_complications_deaths.csv",
+      "data/clean/tn/compare_complications_deaths.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_hac_reduction_program": {
+    "name": "Care Compare: Hospital-Acquired Condition (HAC) Reduction Program",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/yq43-i98g",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/74be67fd6833391f578abb5605d03ce6_1770163605/FY_2026_HAC_Reduction_Program_Hospital.csv",
+    "vintage": "released 2026-11-12, modified 2026-01-26",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital-Acquired Condition (HAC) Reduction Program. Provider Data Catalog (Care Compare), modified 2026-01-26. https://data.cms.gov/provider-data/dataset/yq43-i98g. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_hac_reduction_program.csv",
+      "data/clean/tn/compare_hac_reduction_program.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_hcahps": {
+    "name": "Care Compare: Patient survey (HCAHPS) - Hospital",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/dgck-syfz",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/78a50346fbe828ea0ce2837847af6a7c_1792599592/HCAHPS-Hospital.csv",
+    "vintage": "released 2026-11-12, modified 2026-10-19",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Patient survey (HCAHPS) - Hospital. Provider Data Catalog (Care Compare), modified 2026-10-19. https://data.cms.gov/provider-data/dataset/dgck-syfz. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_hcahps.csv",
+      "data/clean/tn/compare_hcahps.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_healthcare_associated_infections": {
+    "name": "Care Compare: Healthcare Associated Infections - Hospital",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/77hc-ibv8",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/43825e12dc0c923df9ba5cbdf473c9d5_1792599610/Healthcare_Associated_Infections-Hospital.csv",
+    "vintage": "released 2026-11-12, modified 2026-10-19",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Healthcare Associated Infections - Hospital. Provider Data Catalog (Care Compare), modified 2026-10-19. https://data.cms.gov/provider-data/dataset/77hc-ibv8. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_healthcare_associated_infections.csv",
+      "data/clean/tn/compare_healthcare_associated_infections.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_hospital_general_information": {
+    "name": "Care Compare: Hospital General Information",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv",
+    "vintage": "released 2026-11-12, modified 2026-10-26",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital General Information. Provider Data Catalog (Care Compare), modified 2026-10-26. https://data.cms.gov/provider-data/dataset/xubh-q36u. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_hospital_general_information.csv",
+      "data/clean/tn/compare_hospital_general_information.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_hvbp_total_performance": {
+    "name": "Care Compare: Hospital Value-Based Purchasing (HVBP) - Total Performance Score",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/ypbt-wvdk",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/5551d4839c1dd75e3f7fe1310a1e2369_1770163628/hvbp_tps.csv",
+    "vintage": "released 2026-11-12, modified 2026-01-26",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Value-Based Purchasing (HVBP) - Total Performance Score. Provider Data Catalog (Care Compare), modified 2026-01-26. https://data.cms.gov/provider-data/dataset/ypbt-wvdk. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_hvbp_total_performance.csv",
+      "data/clean/tn/compare_hvbp_total_performance.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_maternal_health": {
+    "name": "Care Compare: Maternal Health - Hospital",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/nrdb-3fcy",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/a4ec69ec51849447e9631f61f696f938_1793289945/Maternal_Health-Hospital_2.csv",
+    "vintage": "released 2026-11-12, modified 2026-10-29",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Maternal Health - Hospital. Provider Data Catalog (Care Compare), modified 2026-10-29. https://data.cms.gov/provider-data/dataset/nrdb-3fcy. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_maternal_health.csv",
+      "data/clean/tn/compare_maternal_health.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_mspb_hospital": {
+    "name": "Care Compare: Medicare Spending Per Beneficiary - Hospital",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/rrqw-56er",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/69874ce604586980ac088283c1b35095_1792599862/Medicare_Hospital_Spending_Per_Patient-Hospital.csv",
+    "vintage": "released 2026-11-12, modified 2026-10-19",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Medicare Spending Per Beneficiary - Hospital. Provider Data Catalog (Care Compare), modified 2026-10-19. https://data.cms.gov/provider-data/dataset/rrqw-56er. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_mspb_hospital.csv",
+      "data/clean/tn/compare_mspb_hospital.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_outpatient_imaging_efficiency": {
+    "name": "Care Compare: Outpatient Imaging Efficiency - Hospital",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/wkfw-kthe",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/d0134a9a89e59d49426cf5a2ad063b60_1792599881/Outpatient_Imaging_Efficiency-Hospital.csv",
+    "vintage": "released 2026-11-12, modified 2026-10-19",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Outpatient Imaging Efficiency - Hospital. Provider Data Catalog (Care Compare), modified 2026-10-19. https://data.cms.gov/provider-data/dataset/wkfw-kthe. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_outpatient_imaging_efficiency.csv",
+      "data/clean/tn/compare_outpatient_imaging_efficiency.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_readmissions_reduction_program": {
+    "name": "Care Compare: Hospital Readmissions Reduction Program",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/9n3s-kdb3",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/a171bc36c488d3e0dc33ec63abb469a6_1770163617/FY_2026_Hospital_Readmissions_Reduction_Program_Hospital.csv",
+    "vintage": "released 2026-11-12, modified 2026-01-26",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Readmissions Reduction Program. Provider Data Catalog (Care Compare), modified 2026-01-26. https://data.cms.gov/provider-data/dataset/9n3s-kdb3. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_readmissions_reduction_program.csv",
+      "data/clean/tn/compare_readmissions_reduction_program.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_spending_by_claim": {
+    "name": "Care Compare: Medicare Hospital Spending by Claim",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/nrth-mfg3",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/1f8cde9e222d5d49f88a894bcf7a8981_1770163638/Medicare_Hospital_Spending_by_Claim.csv",
+    "vintage": "released 2026-11-12, modified 2026-01-26",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Medicare Hospital Spending by Claim. Provider Data Catalog (Care Compare), modified 2026-01-26. https://data.cms.gov/provider-data/dataset/nrth-mfg3. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_spending_by_claim.csv",
+      "data/clean/tn/compare_spending_by_claim.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_timely_effective_care": {
+    "name": "Care Compare: Timely and Effective Care - Hospital",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/yv7e-xc69",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/0437b5494ac61507ad90f2af6b8085a7_1792599910/Timely_and_Effective_Care-Hospital.csv",
+    "vintage": "released 2026-11-12, modified 2026-10-19",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Timely and Effective Care - Hospital. Provider Data Catalog (Care Compare), modified 2026-10-19. https://data.cms.gov/provider-data/dataset/yv7e-xc69. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_timely_effective_care.csv",
+      "data/clean/tn/compare_timely_effective_care.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_compare_unplanned_hospital_visits": {
+    "name": "Care Compare: Unplanned Hospital Visits - Hospital",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-data/dataset/632h-zaca",
+    "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/30edc1d0417a34b58affcc2495a02b0a_1792599927/Unplanned_Hospital_Visits-Hospital.csv",
+    "vintage": "released 2026-11-12, modified 2026-10-20",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Unplanned Hospital Visits - Hospital. Provider Data Catalog (Care Compare), modified 2026-10-20. https://data.cms.gov/provider-data/dataset/632h-zaca. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_hospital_compare.py",
+    "outputs": [
+      "data/clean/ks/compare_unplanned_hospital_visits.csv",
+      "data/clean/tn/compare_unplanned_hospital_visits.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_fqhc_enrollments": {
+    "name": "Federally Qualified Health Center Enrollments",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/federally-qualified-health-center-enrollments",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-10/4d4824fe-c740-4136-9163-f86ca8fa6d01/FQHC_Enrollments_2026.09.29.csv",
+    "vintage": "data period 2026-12-31; CMS release 2026-10-01",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Federally Qualified Health Center Enrollments (data period ending 2026-12-31). data.cms.gov. https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/federally-qualified-health-center-enrollments. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_enrollment.py",
+    "outputs": [
+      "data/clean/ks/cms_fqhc_enrollments.csv",
+      "data/clean/tn/cms_fqhc_enrollments.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_hcris_raw": {
+    "name": "HCRIS Hospital Cost Report public use files (2552-10)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form",
+    "download_url": "https://downloads.cms.gov/FILES/HCRIS/HOSP10FY2024.zip",
+    "vintage": "FY2024",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Cost Report (CMS-2552-10) public use file, FY2024. https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports/hospital-2010-form. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_cost_report.py",
+    "outputs": [],
+    "status": "blocked: downloads.cms.gov",
+    "notes": "Allow downloads.cms.gov (with the s) to fetch the raw HCRIS zips."
+  },
+  "cms_hospital_all_owners": {
+    "name": "Hospital All Owners",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-11/937b8468-6c43-423e-bdd0-853e3e969020/Hospital_Owners_2026.11.12.csv",
+    "vintage": "data period 2026-11-30; CMS release 2026-11-01",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital All Owners (data period ending 2026-11-30). data.cms.gov. https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-all-owners. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_enrollment.py",
+    "outputs": [
+      "data/clean/ks/cms_hospital_all_owners.csv",
+      "data/clean/tn/cms_hospital_all_owners.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_hospital_chow": {
+    "name": "Hospital Change of Ownership",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-10/f94c78c7-c3b0-4935-bc54-a1f4126703c0/Hospital_CHOW_2026.09.29.csv",
+    "vintage": "data period 2026-09-30; CMS release 2026-09-01",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Change of Ownership (data period ending 2026-09-30). data.cms.gov. https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-change-of-ownership. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_enrollment.py",
+    "outputs": [
+      "data/clean/ks/cms_hospital_chow.csv",
+      "data/clean/tn/cms_hospital_chow.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_hospital_cost_report": {
+    "name": "Hospital Provider Cost Report",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-10/46b1f5a0-a9dd-4431-beee-2ee7194b4135/CostReport_2024_Final.csv",
+    "vintage": "data period 2020-2024; CMS release 2024-01-02",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Provider Cost Report (data period ending 2024-12-31). data.cms.gov. https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_cost_report.py",
+    "outputs": [
+      "data/clean/ks/cms_hospital_cost_report.csv",
+      "data/clean/tn/cms_hospital_cost_report.csv"
+    ],
+    "status": "ok",
+    "notes": "Curated HCRIS extract; one row per submitted report. data_year is the CMS release year; use Fiscal Year Begin/End Date for the reporting period."
+  },
+  "cms_hospital_enrollments": {
+    "name": "Hospital Enrollments",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-11/68a679e0-ec3c-4c6f-98cf-566084547755/Hospital_Enrollments_2026.11.12.csv",
+    "vintage": "data period 2026-11-30; CMS release 2026-11-01",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Enrollments (data period ending 2026-11-30). data.cms.gov. https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_enrollment.py",
+    "outputs": [
+      "data/clean/ks/cms_hospital_enrollments.csv",
+      "data/clean/tn/cms_hospital_enrollments.csv"
+    ],
+    "status": "ok"
+  },
+  "cms_hospital_service_area": {
+    "name": "Hospital Service Area File",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-inpatient-hospitals/hospital-service-area",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-06/5c0137be-b61d-4493-af6b-63a79b4a314c/Hospital_Service_Area_2025.csv",
+    "vintage": "2023-2025",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Hospital Service Area (data period ending 2025-12-31). data.cms.gov. https://data.cms.gov/provider-summary-by-type-of-service/medicare-inpatient-hospitals/hospital-service-area. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_service_area.py",
+    "outputs": [
+      "data/clean/ks/cms_hsa_flows.csv",
+      "data/clean/ks/cms_hsa_hospital_summary.csv",
+      "data/clean/ks/cms_hsa_zip_summary.csv",
+      "data/clean/tn/cms_hsa_flows.csv",
+      "data/clean/tn/cms_hsa_hospital_summary.csv",
+      "data/clean/tn/cms_hsa_zip_summary.csv"
+    ],
+    "status": "ok",
+    "notes": "Original Medicare inpatient stays by hospital CCN and beneficiary ZIP; cells of 1-10 cases suppressed. PSA = smallest ZIP set supplying 75% of a hospital's cases. Flow HHI uses Medicare patient shares by hospital (facility level, not system)."
+  },
+  "cms_inpatient_by_provider": {
+    "name": "Medicare Inpatient Hospitals - by Provider",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-inpatient-hospitals/medicare-inpatient-hospitals-by-provider",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-04/d9525c59-002b-45b3-af22-c81061a62dcd/mup_inp_ry26_p04_v10_dy24_prv.csv",
+    "vintage": "data period 2020-2024; CMS release 2024-01-01",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Medicare Inpatient Hospitals - by Provider (data period ending 2024-12-31). data.cms.gov. https://data.cms.gov/provider-summary-by-type-of-service/medicare-inpatient-hospitals/medicare-inpatient-hospitals-by-provider. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_inpatient.py",
+    "outputs": [
+      "data/clean/ks/cms_inpatient_by_provider.csv",
+      "data/clean/tn/cms_inpatient_by_provider.csv"
+    ],
+    "status": "ok",
+    "notes": "Original Medicare fee-for-service inpatient stays at IPPS hospitals; CAHs excluded."
+  },
+  "cms_inpatient_by_provider_service": {
+    "name": "Medicare Inpatient Hospitals - by Provider and Service",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-inpatient-hospitals/medicare-inpatient-hospitals-by-provider-and-service",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-04/828defb5-c9e6-4442-8c1b-f27bc0799daf/MUP_INP_RY26_P03_V10_DY24_PrvSvc.CSV",
+    "vintage": "data period 2024-12-31; CMS release 2024-01-01",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Medicare Inpatient Hospitals - by Provider and Service (data period ending 2024-12-31). data.cms.gov. https://data.cms.gov/provider-summary-by-type-of-service/medicare-inpatient-hospitals/medicare-inpatient-hospitals-by-provider-and-service. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_inpatient.py",
+    "outputs": [
+      "data/clean/ks/cms_inpatient_by_provider_service.csv",
+      "data/clean/tn/cms_inpatient_by_provider_service.csv"
+    ],
+    "status": "ok",
+    "notes": "MS-DRG level; CMS suppresses DRGs with fewer than 11 discharges at a hospital."
+  },
+  "cms_outpatient_by_provider_service": {
+    "name": "Medicare Outpatient Hospitals - by Provider and Service",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-outpatient-hospitals/medicare-outpatient-hospitals-by-provider-and-service",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-06/794975f5-e335-4cbf-8e87-982c834a9639/MUP_OUT_RY26_P04_V10_DY24_Prov_Svc.csv",
+    "vintage": "data period 2022-2024; CMS release 2024-01-01",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Medicare Outpatient Hospitals - by Provider and Service (data period ending 2024-12-31). data.cms.gov. https://data.cms.gov/provider-summary-by-type-of-service/medicare-outpatient-hospitals/medicare-outpatient-hospitals-by-provider-and-service. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_outpatient.py",
+    "outputs": [
+      "data/clean/ks/cms_outpatient_by_provider_service.csv",
+      "data/clean/tn/cms_outpatient_by_provider_service.csv"
+    ],
+    "status": "ok",
+    "notes": "OPPS services by APC; CMS suppresses APCs with fewer than 11 beneficiaries."
+  },
+  "cms_physician_by_provider": {
+    "name": "Medicare Physician & Other Practitioners - by Provider",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider",
+    "download_url": "https://data.cms.gov/data-api/v1/dataset/8889d81e-2ee7-448f-8713-f071038289b5/data",
+    "vintage": "2024-12-31",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Medicare Physician & Other Practitioners - by Provider (data period ending 2024-12-31). data.cms.gov. https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_physician.py",
+    "outputs": [
+      "data/clean/ks/cms_physician_by_provider.csv",
+      "data/clean/tn/cms_physician_by_provider.csv"
+    ],
+    "status": "ok",
+    "notes": "Original Medicare Part B; filtered by rendering provider state via the data-api."
+  },
+  "cms_rhc_enrollments": {
+    "name": "Rural Health Clinic Enrollments",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/rural-health-clinic-enrollments",
+    "download_url": "https://data.cms.gov/sites/default/files/2026-10/4ec65b51-2bb3-452b-8979-d96741c570ea/RHC_Enrollments_2026.09.29.csv",
+    "vintage": "data period 2026-12-31; CMS release 2026-10-01",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. Rural Health Clinic Enrollments (data period ending 2026-12-31). data.cms.gov. https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/rural-health-clinic-enrollments. Accessed 2026-12-12.",
+    "script": "scripts/fetch_cms_enrollment.py",
+    "outputs": [
+      "data/clean/ks/cms_rhc_enrollments.csv",
+      "data/clean/tn/cms_rhc_enrollments.csv"
+    ],
+    "status": "ok"
+  },
+  "ers_ruca_2020_tract": {
+    "name": "Rural-Urban Commuting Area Codes, 2020 (census tracts)",
+    "publisher": "USDA Economic Research Service",
+    "url": "https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes",
+    "download_url": "https://www.ers.usda.gov/media/5443/2020-rural-urban-commuting-area-codes-census-tracts.csv",
+    "vintage": "2020",
+    "retrieved": "2026-12-12",
+    "citation": "U.S. Department of Agriculture, Economic Research Service. Rural-Urban Commuting Area Codes, 2020 (census tracts). https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes. Accessed 2026-12-12.",
+    "script": "scripts/fetch_usda_ers.py",
+    "outputs": [],
+    "status": "blocked: www.ers.usda.gov returns 403 to scripted downloads",
+    "notes": "Workaround: download the CSV in a browser and save it to data/raw/usda_ers/ under the same file name; this script then trims it."
+  },
+  "ers_ruca_2020_zip": {
+    "name": "Rural-Urban Commuting Area Codes, 2020 (ZIP codes)",
+    "publisher": "USDA Economic Research Service",
+    "url": "https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes",
+    "download_url": "https://www.ers.usda.gov/media/5444/2020-rural-urban-commuting-area-codes-zip-codes.csv",
+    "vintage": "2020",
+    "retrieved": "2026-12-12",
+    "citation": "U.S. Department of Agriculture, Economic Research Service. Rural-Urban Commuting Area Codes, 2020 (ZIP codes). https://www.ers.usda.gov/data-products/rural-urban-commuting-area-codes. Accessed 2026-12-12.",
+    "script": "scripts/fetch_usda_ers.py",
+    "outputs": [],
+    "status": "blocked: www.ers.usda.gov returns 403 to scripted downloads",
+    "notes": "Workaround: download the CSV in a browser and save it to data/raw/usda_ers/ under the same file name; this script then trims it."
+  },
+  "ers_rucc_2023": {
+    "name": "Rural-Urban Continuum Codes, 2023",
+    "publisher": "USDA Economic Research Service",
+    "url": "https://www.ers.usda.gov/data-products/rural-urban-continuum-codes",
+    "download_url": "https://www.ers.usda.gov/media/5768/2023-rural-urban-continuum-codes.csv",
+    "vintage": "2023",
+    "retrieved": "2026-12-12",
+    "citation": "U.S. Department of Agriculture, Economic Research Service. Rural-Urban Continuum Codes, 2023. https://www.ers.usda.gov/data-products/rural-urban-continuum-codes. Accessed 2026-12-12.",
+    "script": "scripts/fetch_usda_ers.py",
+    "outputs": [],
+    "status": "blocked: www.ers.usda.gov returns 403 to scripted downloads",
+    "notes": "Workaround: download the CSV in a browser and save it to data/raw/usda_ers/ under the same file name; this script then trims it."
+  },
+  "ers_uic_2024": {
+    "name": "Urban Influence Codes, 2024",
+    "publisher": "USDA Economic Research Service",
+    "url": "https://www.ers.usda.gov/data-products/urban-influence-codes",
+    "download_url": "https://www.ers.usda.gov/media/6182/2024-urban-influence-codes.csv",
+    "vintage": "2024",
+    "retrieved": "2026-12-12",
+    "citation": "U.S. Department of Agriculture, Economic Research Service. Urban Influence Codes, 2024. https://www.ers.usda.gov/data-products/urban-influence-codes. Accessed 2026-12-12.",
+    "script": "scripts/fetch_usda_ers.py",
+    "outputs": [],
+    "status": "blocked: www.ers.usda.gov returns 403 to scripted downloads",
+    "notes": "Workaround: download the CSV in a browser and save it to data/raw/usda_ers/ under the same file name; this script then trims it."
+  },
+  "hrsa_health_center_sites": {
+    "name": "Health Center Service Delivery and Look-Alike Sites",
+    "publisher": "Health Resources and Services Administration",
+    "url": "https://data.hrsa.gov/data/download",
+    "download_url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+    "vintage": "current as of 2026-12-12 (updated daily)",
+    "retrieved": "2026-12-12",
+    "citation": "Health Resources and Services Administration. Health Center Service Delivery and Look-Alike Sites. HRSA Data Warehouse. https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv. Accessed 2026-12-12.",
+    "script": "scripts/fetch_hrsa.py",
+    "outputs": [
+      "data/clean/ks/hrsa_health_center_sites.csv",
+      "data/clean/tn/hrsa_health_center_sites.csv"
+    ],
+    "status": "ok",
+    "notes": "State column used: Site State Abbreviation."
+  },
+  "hrsa_hpsa_dental": {
+    "name": "Health Professional Shortage Areas: Dental Health",
+    "publisher": "Health Resources and Services Administration",
+    "url": "https://data.hrsa.gov/data/download",
+    "download_url": "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_DH.csv",
+    "vintage": "current as of 2026-12-12 (updated daily)",
+    "retrieved": "2026-12-12",
+    "citation": "Health Resources and Services Administration. Health Professional Shortage Areas: Dental Health. HRSA Data Warehouse. https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_DH.csv. Accessed 2026-12-12.",
+    "script": "scripts/fetch_hrsa.py",
+    "outputs": [
+      "data/clean/ks/hrsa_hpsa_dental.csv",
+      "data/clean/tn/hrsa_hpsa_dental.csv"
+    ],
+    "status": "ok",
+    "notes": "State column used: Primary State Abbreviation."
+  },
+  "hrsa_hpsa_mental_health": {
+    "name": "Health Professional Shortage Areas: Mental Health",
+    "publisher": "Health Resources and Services Administration",
+    "url": "https://data.hrsa.gov/data/download",
+    "download_url": "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_MH.csv",
+    "vintage": "current as of 2026-12-12 (updated daily)",
+    "retrieved": "2026-12-12",
+    "citation": "Health Resources and Services Administration. Health Professional Shortage Areas: Mental Health. HRSA Data Warehouse. https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_MH.csv. Accessed 2026-12-12.",
+    "script": "scripts/fetch_hrsa.py",
+    "outputs": [
+      "data/clean/ks/hrsa_hpsa_mental_health.csv",
+      "data/clean/tn/hrsa_hpsa_mental_health.csv"
+    ],
+    "status": "ok",
+    "notes": "State column used: Primary State Abbreviation."
+  },
+  "hrsa_hpsa_primary_care": {
+    "name": "Health Professional Shortage Areas: Primary Care",
+    "publisher": "Health Resources and Services Administration",
+    "url": "https://data.hrsa.gov/data/download",
+    "download_url": "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_PC.csv",
+    "vintage": "current as of 2026-12-12 (updated daily)",
+    "retrieved": "2026-12-12",
+    "citation": "Health Resources and Services Administration. Health Professional Shortage Areas: Primary Care. HRSA Data Warehouse. https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_PC.csv. Accessed 2026-12-12.",
+    "script": "scripts/fetch_hrsa.py",
+    "outputs": [
+      "data/clean/ks/hrsa_hpsa_primary_care.csv",
+      "data/clean/tn/hrsa_hpsa_primary_care.csv"
+    ],
+    "status": "ok",
+    "notes": "State column used: Primary State Abbreviation."
+  },
+  "hrsa_mua": {
+    "name": "Medically Underserved Areas/Populations",
+    "publisher": "Health Resources and Services Administration",
+    "url": "https://data.hrsa.gov/data/download",
+    "download_url": "https://data.hrsa.gov/DataDownload/DD_Files/MUA_DET.csv",
+    "vintage": "current as of 2026-12-12 (updated daily)",
+    "retrieved": "2026-12-12",
+    "citation": "Health Resources and Services Administration. Medically Underserved Areas/Populations. HRSA Data Warehouse. https://data.hrsa.gov/DataDownload/DD_Files/MUA_DET.csv. Accessed 2026-12-12.",
+    "script": "scripts/fetch_hrsa.py",
+    "outputs": [
+      "data/clean/ks/hrsa_mua.csv",
+      "data/clean/tn/hrsa_mua.csv"
+    ],
+    "status": "ok",
+    "notes": "State column used: Primary State Abbreviation."
+  },
+  "nppes": {
+    "name": "NPPES NPI Registry Data Dissemination (monthly full file)",
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "url": "https://download.cms.gov/nppes/NPI_Files.html",
+    "download_url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+    "vintage": "November 2026",
+    "retrieved": "2026-12-12",
+    "citation": "Centers for Medicare & Medicaid Services. National Plan and Provider Enumeration System (NPPES) Data Dissemination File, November 2026. https://download.cms.gov/nppes/NPI_Files.html. Accessed 2026-12-12.",
+    "script": "scripts/fetch_nppes.py",
+    "outputs": [
+      "data/clean/ks/nppes_individuals.csv",
+      "data/clean/ks/nppes_organizations.csv",
+      "data/clean/tn/nppes_individuals.csv",
+      "data/clean/tn/nppes_organizations.csv"
+    ],
+    "status": "ok",
+    "notes": "Filtered on practice-location state. Deactivated NPIs keep a deactivation date."
+  }
+}

@@ -1,0 +1,64 @@
+# Health Policy Lab data pipeline
+
+Public data feeds for the **Kansas Health Policy Lab** and the **Tennessee Health Policy Lab**.
+Each `scripts/fetch_*.py` pulls one source, saves the untouched download to `data/raw/`
+(gitignored), writes state-specific trimmed files to `data/clean/ks/` and `data/clean/tn/`,
+and records URL, vintage, and citation text in `data/sources.json`.
+
+## Rules
+
+- **Kansas and Tennessee never mix.** Every clean file is written once per state, and a Kansas file
+  holds only Kansas rows (and the reverse). New data sets go to both labs, each with its own state's data.
+- **Keys stay in the environment.** Scripts read `BEA_API_KEY`, `BLS_API_KEY`, `CENSUS_API_KEY`,
+  `FRED_API_KEY`, and `CONGRESS_API_KEY` from environment variables only. They never print, log, or
+  write key values; `_common.redact()` scrubs keys from any URL or error message. This repository is
+  public, so never add a `.env` file or paste a key into code.
+- **Raw files are not committed.** `data/raw/` is in `.gitignore`; rerun a script to rebuild it.
+
+## Run
+
+```bash
+pip install -r requirements.txt
+python scripts/check_hosts.py        # which hosts this environment can reach
+python scripts/fetch_all.py          # everything, hospital volume and service areas first
+python scripts/fetch_all.py --only service_area inpatient
+```
+
+## Scripts and outputs
+
+| Script | Source | Clean files (per state) |
+|---|---|---|
+| `fetch_cms_inpatient.py` | CMS Medicare Inpatient Hospitals, by Provider (5 yrs) and by Provider and Service (DRG) | `cms_inpatient_by_provider.csv`, `cms_inpatient_by_provider_service.csv` |
+| `fetch_cms_outpatient.py` | CMS Medicare Outpatient Hospitals, by Provider and Service (APC, 3 yrs) | `cms_outpatient_by_provider_service.csv` |
+| `fetch_cms_service_area.py` | CMS Hospital Service Area file (hospital x patient ZIP, 3 yrs) | `cms_hsa_flows.csv`, `cms_hsa_hospital_summary.csv` (PSA ZIPs), `cms_hsa_zip_summary.csv` (flow HHI, out-of-state share) |
+| `fetch_cms_enrollment.py` | CMS provider enrollment: hospitals, owners, changes of ownership, RHCs, FQHCs | `cms_hospital_enrollments.csv`, `cms_hospital_all_owners.csv`, `cms_hospital_chow.csv`, `cms_rhc_enrollments.csv`, `cms_fqhc_enrollments.csv` |
+| `fetch_cms_hospital_compare.py` | Care Compare (Hospital Compare): general info, quality, HCAHPS, MSPB, HRRP, HAC, HVBP, maternal | `compare_*.csv` |
+| `fetch_cms_cost_report.py` | HCRIS hospital cost reports: curated CMS extract (5 yrs); `--hcris-raw` for full RPT/NMRC/ALPHA tables | `cms_hospital_cost_report.csv`, `cms_hcris_*_<year>.csv` |
+| `fetch_cms_physician.py` | Medicare Physician & Other Practitioners, by Provider | `cms_physician_by_provider.csv` |
+| `fetch_nppes.py` | NPPES NPI monthly full file | `nppes_organizations.csv`, `nppes_individuals.csv` |
+| `fetch_hrsa.py` | HRSA shortage areas (primary care, dental, mental health), MUA/P, health center sites | `hrsa_*.csv` |
+| `fetch_usda_ers.py` | USDA ERS RUCC 2023, UIC 2024, RUCA 2020 (ZIP and tract) | `ers_*.csv` |
+| `fetch_cdc_places.py` | CDC PLACES 2025 release (county, ZCTA, tract) | `cdc_places_*.csv` |
+| `fetch_census_acs.py` | Census ACS 5-year: ZCTA and county population, 65+, income, poverty, uninsured | `census_acs5_*.csv` |
+
+`scripts/_common.py` holds the shared helpers: the data.cms.gov catalog lookup (always picks the newest
+release by title), downloads with retry, state assignment (CCN prefix KS `17` / TN `44`; ZIP3 KS `660-679`,
+TN `370-385`), and `record_source()` for `data/sources.json`.
+
+## Coverage notes
+
+- The Medicare inpatient and outpatient utilization files cover Original Medicare at IPPS/OPPS hospitals.
+  **Critical access hospitals are not in them.** The Hospital Service Area file and cost reports do include CAHs.
+- Hospital enrollment rows include hospital units (CCN letter in the third position: Z = CAH swing bed,
+  M/R = CAH psych/rehab). Count hospitals on all-digit CCNs. The November 2026 release lists 83 Kansas CAH CCNs.
+- Hospital Service Area cells with 1-10 cases are suppressed (`*`), so out-of-state shares and ZIP flow HHIs
+  are computed on the visible cases only and lean toward concentration.
+
+## Network status (tested 2026-12-12)
+
+See `data/host_check.json`. Blocked or refused hosts:
+
+| Host to allow | What it blocks | Status |
+|---|---|---|
+| `downloads.cms.gov` | Raw HCRIS zips (`HOSP10FY<year>.zip`) | Network policy blocks it. Note the **s**: `download.cms.gov` (NPPES) is already allowed. The curated cost report extract on data.cms.gov works meanwhile. |
+| `www.ers.usda.gov` | RUCC, UIC, RUCA code files | Host is allowed, but the site answers 403 to scripted downloads. Save the four CSVs from a browser into `data/raw/usda_ers/` and rerun `fetch_usda_ers.py`. `ers.usda.gov` (no www) is also blocked by policy. |

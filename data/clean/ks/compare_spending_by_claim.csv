@@ -1,0 +1,925 @@
+Facility Name,Facility ID,State,Period,Claim Type,Avg Spndg Per EP Hospital,Avg Spndg Per EP State,Avg Spndg Per EP National,Percent of Spndg Hospital,Percent of Spndg State,Percent of Spndg National,Start Date,End Date
+SAINT JOHN HOSPITAL,170009,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,15,15,19,0.07%,0.06%,0.07%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,3,1,1,0.01%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,59,49,46,0.28%,0.18%,0.17%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,85,271,208,0.41%,0.98%,0.76%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,14,15,17,0.07%,0.06%,0.06%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,8,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,502,783,785,2.42%,2.84%,2.86%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,During Index Hospital Admission,Inpatient,8877,13186,12477,42.82%,47.79%,45.41%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,During Index Hospital Admission,Durable Medical Equipment,5,27,23,0.02%,0.10%,0.08%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,During Index Hospital Admission,Carrier,555,1593,1546,2.68%,5.77%,5.63%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,562,628,758,2.71%,2.28%,2.76%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,241,213,220,1.16%,0.77%,0.80%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,4186,4038,4316,20.19%,14.64%,15.71%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,615,1285,1061,2.96%,4.66%,3.86%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3651,3970,4194,17.61%,14.39%,15.26%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,88,158,139,0.43%,0.57%,0.51%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1267,1345,1653,6.11%,4.88%,6.01%,01/01/2024,12/31/2024
+SAINT JOHN HOSPITAL,170009,KS,Complete Episode,Total,20732,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,20,15,19,0.07%,0.06%,0.07%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,1,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,35,49,46,0.12%,0.18%,0.17%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,256,271,208,0.90%,0.98%,0.76%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,12,15,17,0.04%,0.06%,0.06%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,12,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,672,783,785,2.35%,2.84%,2.86%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,During Index Hospital Admission,Inpatient,13491,13186,12477,47.30%,47.79%,45.41%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,During Index Hospital Admission,Durable Medical Equipment,24,27,23,0.09%,0.10%,0.08%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,During Index Hospital Admission,Carrier,1430,1593,1546,5.01%,5.77%,5.63%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,574,628,758,2.01%,2.28%,2.76%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,311,213,220,1.09%,0.77%,0.80%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,3919,4038,4316,13.74%,14.64%,15.71%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1351,1285,1061,4.74%,4.66%,3.86%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5377,3970,4194,18.85%,14.39%,15.26%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,106,158,139,0.37%,0.57%,0.51%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,931,1345,1653,3.26%,4.88%,6.01%,01/01/2024,12/31/2024
+SALINA REGIONAL HEALTH CENTER,170012,KS,Complete Episode,Total,28523,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,14,15,19,0.05%,0.06%,0.07%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,72,49,46,0.25%,0.18%,0.17%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,691,271,208,2.41%,0.98%,0.76%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,38,15,17,0.13%,0.06%,0.06%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,11,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,1323,783,785,4.62%,2.84%,2.86%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,During Index Hospital Admission,Inpatient,12925,13186,12477,45.14%,47.79%,45.41%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,During Index Hospital Admission,Durable Medical Equipment,27,27,23,0.09%,0.10%,0.08%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,During Index Hospital Admission,Carrier,1391,1593,1546,4.86%,5.77%,5.63%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,447,628,758,1.56%,2.28%,2.76%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,101,213,220,0.35%,0.77%,0.80%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,3375,4038,4316,11.79%,14.64%,15.71%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1843,1285,1061,6.44%,4.66%,3.86%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5247,3970,4194,18.33%,14.39%,15.26%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,138,158,139,0.48%,0.57%,0.51%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,986,1345,1653,3.44%,4.88%,6.01%,01/01/2024,12/31/2024
+HAYS MEDICAL CENTER,170013,KS,Complete Episode,Total,28629,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,10,15,19,0.04%,0.06%,0.07%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,30,49,46,0.13%,0.18%,0.17%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,138,271,208,0.59%,0.98%,0.76%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,75,15,17,0.32%,0.06%,0.06%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,10,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,555,783,785,2.39%,2.84%,2.86%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,During Index Hospital Admission,Inpatient,9645,13186,12477,41.52%,47.79%,45.41%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,During Index Hospital Admission,Durable Medical Equipment,29,27,23,0.13%,0.10%,0.08%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,During Index Hospital Admission,Carrier,680,1593,1546,2.93%,5.77%,5.63%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,566,628,758,2.44%,2.28%,2.76%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,360,213,220,1.55%,0.77%,0.80%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2377,4038,4316,10.23%,14.64%,15.71%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1337,1285,1061,5.75%,4.66%,3.86%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,6353,3970,4194,27.35%,14.39%,15.26%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,232,158,139,1.00%,0.57%,0.51%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,832,1345,1653,3.58%,4.88%,6.01%,01/01/2024,12/31/2024
+ADVENTHEALTH OTTAWA,170014,KS,Complete Episode,Total,23229,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,18,15,19,0.07%,0.06%,0.07%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,49,49,46,0.19%,0.18%,0.17%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,197,271,208,0.78%,0.98%,0.76%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,34,15,17,0.13%,0.06%,0.06%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,8,12,12,0.03%,0.04%,0.04%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,680,783,785,2.68%,2.84%,2.86%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,During Index Hospital Admission,Inpatient,11754,13186,12477,46.35%,47.79%,45.41%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,During Index Hospital Admission,Durable Medical Equipment,12,27,23,0.05%,0.10%,0.08%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,During Index Hospital Admission,Carrier,1243,1593,1546,4.90%,5.77%,5.63%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,575,628,758,2.27%,2.28%,2.76%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,330,213,220,1.30%,0.77%,0.80%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,3234,4038,4316,12.75%,14.64%,15.71%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1424,1285,1061,5.62%,4.66%,3.86%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4683,3970,4194,18.47%,14.39%,15.26%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,107,158,139,0.42%,0.57%,0.51%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1011,1345,1653,3.99%,4.88%,6.01%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM - ST FRANCIS CAMPUS,170016,KS,Complete Episode,Total,25358,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,19,15,19,0.10%,0.06%,0.07%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,45,271,208,0.22%,0.98%,0.76%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,4,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,461,783,785,2.26%,2.84%,2.86%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,During Index Hospital Admission,Inpatient,9880,13186,12477,48.42%,47.79%,45.41%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,During Index Hospital Admission,Durable Medical Equipment,10,27,23,0.05%,0.10%,0.08%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,During Index Hospital Admission,Carrier,564,1593,1546,2.76%,5.77%,5.63%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,759,628,758,3.72%,2.28%,2.76%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,745,213,220,3.65%,0.77%,0.80%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1271,4038,4316,6.23%,14.64%,15.71%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,617,1285,1061,3.02%,4.66%,3.86%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4671,3970,4194,22.89%,14.39%,15.26%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,79,158,139,0.39%,0.57%,0.51%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1280,1345,1653,6.27%,4.88%,6.01%,01/01/2024,12/31/2024
+SUSAN B ALLEN MEMORIAL HOSPITAL,170017,KS,Complete Episode,Total,20406,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,10,15,19,0.04%,0.06%,0.07%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,1,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,58,49,46,0.23%,0.18%,0.17%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,461,271,208,1.81%,0.98%,0.76%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,5,15,17,0.02%,0.06%,0.06%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,11,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,461,783,785,1.81%,2.84%,2.86%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,During Index Hospital Admission,Inpatient,11912,13186,12477,46.83%,47.79%,45.41%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,During Index Hospital Admission,Durable Medical Equipment,31,27,23,0.12%,0.10%,0.08%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,During Index Hospital Admission,Carrier,985,1593,1546,3.87%,5.77%,5.63%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,543,628,758,2.14%,2.28%,2.76%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,300,213,220,1.18%,0.77%,0.80%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,3421,4038,4316,13.45%,14.64%,15.71%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1375,1285,1061,5.41%,4.66%,3.86%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4468,3970,4194,17.56%,14.39%,15.26%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,122,158,139,0.48%,0.57%,0.51%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1275,1345,1653,5.01%,4.88%,6.01%,01/01/2024,12/31/2024
+HUTCHINSON REGIONAL MEDICAL CENTER INC,170020,KS,Complete Episode,Total,25439,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,13,15,19,0.05%,0.06%,0.07%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,47,49,46,0.18%,0.18%,0.17%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,538,271,208,2.03%,0.98%,0.76%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,13,15,17,0.05%,0.06%,0.06%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,4,12,12,0.01%,0.04%,0.04%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,872,783,785,3.30%,2.84%,2.86%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,During Index Hospital Admission,Inpatient,11164,13186,12477,42.20%,47.79%,45.41%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,During Index Hospital Admission,Durable Medical Equipment,51,27,23,0.19%,0.10%,0.08%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,During Index Hospital Admission,Carrier,1035,1593,1546,3.91%,5.77%,5.63%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,596,628,758,2.25%,2.28%,2.76%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,42,213,220,0.16%,0.77%,0.80%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,4526,4038,4316,17.11%,14.64%,15.71%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1236,1285,1061,4.67%,4.66%,3.86%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4827,3970,4194,18.25%,14.39%,15.26%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,105,158,139,0.40%,0.57%,0.51%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1386,1345,1653,5.24%,4.88%,6.01%,01/01/2024,12/31/2024
+ST. CATHERINE HOSPITAL - GARDEN CITY,170023,KS,Complete Episode,Total,26454,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,1,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,12,49,46,0.05%,0.18%,0.17%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,177,271,208,0.75%,0.98%,0.76%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,4,15,17,0.02%,0.06%,0.06%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,7,12,12,0.03%,0.04%,0.04%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,807,783,785,3.45%,2.84%,2.86%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,During Index Hospital Admission,Inpatient,12018,13186,12477,51.31%,47.79%,45.41%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,During Index Hospital Admission,Durable Medical Equipment,6,27,23,0.03%,0.10%,0.08%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,During Index Hospital Admission,Carrier,636,1593,1546,2.71%,5.77%,5.63%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,349,628,758,1.49%,2.28%,2.76%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,98,213,220,0.42%,0.77%,0.80%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1036,4038,4316,4.42%,14.64%,15.71%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1131,1285,1061,4.83%,4.66%,3.86%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,6536,3970,4194,27.91%,14.39%,15.26%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,73,158,139,0.31%,0.57%,0.51%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,530,1345,1653,2.26%,4.88%,6.01%,01/01/2024,12/31/2024
+PRATT REGIONAL MEDICAL CENTER,170027,KS,Complete Episode,Total,23422,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,19,15,19,0.06%,0.06%,0.07%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,46,49,46,0.15%,0.18%,0.17%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,258,271,208,0.82%,0.98%,0.76%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,5,15,17,0.02%,0.06%,0.06%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,27,12,12,0.09%,0.04%,0.04%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,669,783,785,2.14%,2.84%,2.86%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,During Index Hospital Admission,Inpatient,15676,13186,12477,50.12%,47.79%,45.41%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,During Index Hospital Admission,Durable Medical Equipment,40,27,23,0.13%,0.10%,0.08%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,During Index Hospital Admission,Carrier,2193,1593,1546,7.01%,5.77%,5.63%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,634,628,758,2.03%,2.28%,2.76%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,185,213,220,0.59%,0.77%,0.80%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,5469,4038,4316,17.48%,14.64%,15.71%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,2258,1285,1061,7.22%,4.66%,3.86%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,2058,3970,4194,6.58%,14.39%,15.26%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,261,158,139,0.84%,0.57%,0.51%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1479,1345,1653,4.73%,4.88%,6.01%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HOSPITAL,170040,KS,Complete Episode,Total,31278,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,9,15,19,0.03%,0.06%,0.07%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,35,49,46,0.13%,0.18%,0.17%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,136,271,208,0.53%,0.98%,0.76%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,10,15,17,0.04%,0.06%,0.06%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,9,12,12,0.03%,0.04%,0.04%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,692,783,785,2.67%,2.84%,2.86%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,During Index Hospital Admission,Inpatient,11913,13186,12477,45.99%,47.79%,45.41%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,During Index Hospital Admission,Durable Medical Equipment,22,27,23,0.08%,0.10%,0.08%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,During Index Hospital Admission,Carrier,1609,1593,1546,6.21%,5.77%,5.63%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,548,628,758,2.12%,2.28%,2.76%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,214,213,220,0.82%,0.77%,0.80%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,4452,4038,4316,17.19%,14.64%,15.71%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1144,1285,1061,4.42%,4.66%,3.86%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3570,3970,4194,13.78%,14.39%,15.26%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,139,158,139,0.54%,0.57%,0.51%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1401,1345,1653,5.41%,4.88%,6.01%,01/01/2024,12/31/2024
+UNIVERSITY OF KANSAS HEALTH SYSTEM OLATHE HOSPITAL,170049,KS,Complete Episode,Total,25903,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,24,15,19,0.11%,0.06%,0.07%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,5,1,1,0.02%,0.00%,0.00%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,12,49,46,0.05%,0.18%,0.17%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,221,271,208,1.02%,0.98%,0.76%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,8,15,17,0.04%,0.06%,0.06%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,9,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,642,783,785,2.96%,2.84%,2.86%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,During Index Hospital Admission,Inpatient,10416,13186,12477,48.00%,47.79%,45.41%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,During Index Hospital Admission,Durable Medical Equipment,12,27,23,0.06%,0.10%,0.08%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,During Index Hospital Admission,Carrier,649,1593,1546,2.99%,5.77%,5.63%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,746,628,758,3.44%,2.28%,2.76%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,155,213,220,0.71%,0.77%,0.80%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2011,4038,4316,9.27%,14.64%,15.71%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,774,1285,1061,3.57%,4.66%,3.86%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4871,3970,4194,22.45%,14.39%,15.26%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,101,158,139,0.46%,0.57%,0.51%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1045,1345,1653,4.82%,4.88%,6.01%,01/01/2024,12/31/2024
+SOUTHWEST MEDICAL CENTER,170068,KS,Complete Episode,Total,21699,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,0,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,66,49,46,0.40%,0.18%,0.17%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,67,271,208,0.40%,0.98%,0.76%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,8,12,12,0.05%,0.04%,0.04%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,559,783,785,3.38%,2.84%,2.86%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,During Index Hospital Admission,Inpatient,8171,13186,12477,49.34%,47.79%,45.41%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,During Index Hospital Admission,Durable Medical Equipment,10,27,23,0.06%,0.10%,0.08%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,During Index Hospital Admission,Carrier,620,1593,1546,3.74%,5.77%,5.63%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,422,628,758,2.55%,2.28%,2.76%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,305,213,220,1.84%,0.77%,0.80%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1413,4038,4316,8.53%,14.64%,15.71%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,793,1285,1061,4.79%,4.66%,3.86%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3177,3970,4194,19.18%,14.39%,15.26%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,75,158,139,0.45%,0.57%,0.51%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,874,1345,1653,5.28%,4.88%,6.01%,01/01/2024,12/31/2024
+STORMONT VAIL HEALTH FLINT HILLS LLC,170074,KS,Complete Episode,Total,16560,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,17,15,19,0.06%,0.06%,0.07%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,1,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,56,49,46,0.19%,0.18%,0.17%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,294,271,208,1.01%,0.98%,0.76%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,16,15,17,0.06%,0.06%,0.06%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,7,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,749,783,785,2.58%,2.84%,2.86%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,During Index Hospital Admission,Inpatient,12721,13186,12477,43.76%,47.79%,45.41%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,During Index Hospital Admission,Durable Medical Equipment,22,27,23,0.08%,0.10%,0.08%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,During Index Hospital Admission,Carrier,1935,1593,1546,6.66%,5.77%,5.63%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,652,628,758,2.24%,2.28%,2.76%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,265,213,220,0.91%,0.77%,0.80%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,5154,4038,4316,17.73%,14.64%,15.71%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1387,1285,1061,4.77%,4.66%,3.86%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4417,3970,4194,15.20%,14.39%,15.26%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,88,158,139,0.30%,0.57%,0.51%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1288,1345,1653,4.43%,4.88%,6.01%,01/01/2024,12/31/2024
+STORMONT VAIL HOSPITAL,170086,KS,Complete Episode,Total,29070,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,2,15,19,0.01%,0.06%,0.07%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,15,49,46,0.06%,0.18%,0.17%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,179,271,208,0.74%,0.98%,0.76%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,21,15,17,0.09%,0.06%,0.06%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,12,12,12,0.05%,0.04%,0.04%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,661,783,785,2.73%,2.84%,2.86%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,During Index Hospital Admission,Inpatient,10107,13186,12477,41.79%,47.79%,45.41%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,During Index Hospital Admission,Durable Medical Equipment,14,27,23,0.06%,0.10%,0.08%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,During Index Hospital Admission,Carrier,1147,1593,1546,4.74%,5.77%,5.63%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,472,628,758,1.95%,2.28%,2.76%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,227,213,220,0.94%,0.77%,0.80%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,3369,4038,4316,13.93%,14.64%,15.71%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,866,1285,1061,3.58%,4.66%,3.86%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5307,3970,4194,21.94%,14.39%,15.26%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,116,158,139,0.48%,0.57%,0.51%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1672,1345,1653,6.91%,4.88%,6.01%,01/01/2024,12/31/2024
+NMC HEALTH,170103,KS,Complete Episode,Total,24187,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,26,15,19,0.10%,0.06%,0.07%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,50,49,46,0.19%,0.18%,0.17%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,93,271,208,0.35%,0.98%,0.76%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,17,15,17,0.06%,0.06%,0.06%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,8,12,12,0.03%,0.04%,0.04%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,718,783,785,2.68%,2.84%,2.86%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,During Index Hospital Admission,Inpatient,12462,13186,12477,46.55%,47.79%,45.41%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,During Index Hospital Admission,Durable Medical Equipment,9,27,23,0.03%,0.10%,0.08%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,During Index Hospital Admission,Carrier,1380,1593,1546,5.15%,5.77%,5.63%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,816,628,758,3.05%,2.28%,2.76%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,206,213,220,0.77%,0.77%,0.80%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,4725,4038,4316,17.65%,14.64%,15.71%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1096,1285,1061,4.10%,4.66%,3.86%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3641,3970,4194,13.60%,14.39%,15.26%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,116,158,139,0.43%,0.57%,0.51%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1408,1345,1653,5.26%,4.88%,6.01%,01/01/2024,12/31/2024
+ADVENTHEALTH SHAWNEE MISSION,170104,KS,Complete Episode,Total,26772,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,8,15,19,0.04%,0.06%,0.07%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,3,1,1,0.01%,0.00%,0.00%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,132,49,46,0.62%,0.18%,0.17%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,365,271,208,1.70%,0.98%,0.76%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,19,12,12,0.09%,0.04%,0.04%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,477,783,785,2.23%,2.84%,2.86%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,During Index Hospital Admission,Inpatient,9925,13186,12477,46.32%,47.79%,45.41%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,During Index Hospital Admission,Durable Medical Equipment,6,27,23,0.03%,0.10%,0.08%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,During Index Hospital Admission,Carrier,601,1593,1546,2.80%,5.77%,5.63%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,440,628,758,2.05%,2.28%,2.76%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,297,213,220,1.39%,0.77%,0.80%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1704,4038,4316,7.95%,14.64%,15.71%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1341,1285,1061,6.26%,4.66%,3.86%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4767,3970,4194,22.25%,14.39%,15.26%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,146,158,139,0.68%,0.57%,0.51%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1195,1345,1653,5.58%,4.88%,6.01%,01/01/2024,12/31/2024
+MCPHERSON HOSPITAL,170105,KS,Complete Episode,Total,21424,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,4,15,19,0.03%,0.06%,0.07%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,19,271,208,0.11%,0.98%,0.76%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,6,15,17,0.04%,0.06%,0.06%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,0,12,12,0.00%,0.04%,0.04%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,572,783,785,3.47%,2.84%,2.86%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,During Index Hospital Admission,Inpatient,7722,13186,12477,46.81%,47.79%,45.41%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,During Index Hospital Admission,Durable Medical Equipment,6,27,23,0.04%,0.10%,0.08%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,During Index Hospital Admission,Carrier,597,1593,1546,3.62%,5.77%,5.63%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,493,628,758,2.99%,2.28%,2.76%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,459,213,220,2.78%,0.77%,0.80%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1351,4038,4316,8.19%,14.64%,15.71%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1040,1285,1061,6.30%,4.66%,3.86%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3405,3970,4194,20.64%,14.39%,15.26%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,32,158,139,0.20%,0.57%,0.51%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,789,1345,1653,4.79%,4.88%,6.01%,01/01/2024,12/31/2024
+MIAMI COUNTY MEDICAL CENTER,170109,KS,Complete Episode,Total,16497,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,23,15,19,0.10%,0.06%,0.07%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,427,271,208,1.87%,0.98%,0.76%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,4,15,17,0.02%,0.06%,0.06%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,4,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,506,783,785,2.22%,2.84%,2.86%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,During Index Hospital Admission,Inpatient,10700,13186,12477,46.92%,47.79%,45.41%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,During Index Hospital Admission,Durable Medical Equipment,19,27,23,0.08%,0.10%,0.08%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,During Index Hospital Admission,Carrier,848,1593,1546,3.72%,5.77%,5.63%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,405,628,758,1.78%,2.28%,2.76%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,368,213,220,1.61%,0.77%,0.80%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2969,4038,4316,13.02%,14.64%,15.71%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1169,1285,1061,5.13%,4.66%,3.86%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4575,3970,4194,20.06%,14.39%,15.26%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,56,158,139,0.25%,0.57%,0.51%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,732,1345,1653,3.21%,4.88%,6.01%,01/01/2024,12/31/2024
+LABETTE HEALTH,170120,KS,Complete Episode,Total,22804,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,20,15,19,0.07%,0.06%,0.07%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,50,49,46,0.18%,0.18%,0.17%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,382,271,208,1.38%,0.98%,0.76%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,63,15,17,0.23%,0.06%,0.06%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,8,12,12,0.03%,0.04%,0.04%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,954,783,785,3.44%,2.84%,2.86%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,During Index Hospital Admission,Inpatient,13760,13186,12477,49.56%,47.79%,45.41%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,During Index Hospital Admission,Durable Medical Equipment,26,27,23,0.10%,0.10%,0.08%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,During Index Hospital Admission,Carrier,1596,1593,1546,5.75%,5.77%,5.63%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,546,628,758,1.96%,2.28%,2.76%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,263,213,220,0.95%,0.77%,0.80%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2954,4038,4316,10.64%,14.64%,15.71%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,865,1285,1061,3.12%,4.66%,3.86%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4263,3970,4194,15.35%,14.39%,15.26%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,106,158,139,0.38%,0.57%,0.51%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1908,1345,1653,6.87%,4.88%,6.01%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC.,170122,KS,Complete Episode,Total,27767,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,17,15,19,0.06%,0.06%,0.07%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,2,1,1,0.01%,0.00%,0.00%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,42,49,46,0.14%,0.18%,0.17%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,469,271,208,1.60%,0.98%,0.76%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,23,15,17,0.08%,0.06%,0.06%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,11,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,1192,783,785,4.07%,2.84%,2.86%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,During Index Hospital Admission,Inpatient,14018,13186,12477,47.88%,47.79%,45.41%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,During Index Hospital Admission,Durable Medical Equipment,28,27,23,0.09%,0.10%,0.08%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,During Index Hospital Admission,Carrier,1648,1593,1546,5.63%,5.77%,5.63%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,656,628,758,2.24%,2.28%,2.76%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,176,213,220,0.60%,0.77%,0.80%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,3001,4038,4316,10.25%,14.64%,15.71%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,834,1285,1061,2.85%,4.66%,3.86%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5262,3970,4194,17.97%,14.39%,15.26%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,132,158,139,0.45%,0.57%,0.51%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1768,1345,1653,6.04%,4.88%,6.01%,01/01/2024,12/31/2024
+WESLEY MEDICAL CENTER,170123,KS,Complete Episode,Total,29279,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+LMH,170137,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,19,15,19,0.08%,0.06%,0.07%,01/01/2024,12/31/2024
+LMH,170137,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,1,1,1,0.01%,0.00%,0.00%,01/01/2024,12/31/2024
+LMH,170137,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,77,49,46,0.32%,0.18%,0.17%,01/01/2024,12/31/2024
+LMH,170137,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,81,271,208,0.33%,0.98%,0.76%,01/01/2024,12/31/2024
+LMH,170137,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,8,15,17,0.03%,0.06%,0.06%,01/01/2024,12/31/2024
+LMH,170137,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,10,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+LMH,170137,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,602,783,785,2.49%,2.84%,2.86%,01/01/2024,12/31/2024
+LMH,170137,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LMH,170137,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LMH,170137,KS,During Index Hospital Admission,Inpatient,11658,13186,12477,48.25%,47.79%,45.41%,01/01/2024,12/31/2024
+LMH,170137,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LMH,170137,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+LMH,170137,KS,During Index Hospital Admission,Durable Medical Equipment,22,27,23,0.09%,0.10%,0.08%,01/01/2024,12/31/2024
+LMH,170137,KS,During Index Hospital Admission,Carrier,1294,1593,1546,5.35%,5.77%,5.63%,01/01/2024,12/31/2024
+LMH,170137,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,829,628,758,3.43%,2.28%,2.76%,01/01/2024,12/31/2024
+LMH,170137,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,316,213,220,1.31%,0.77%,0.80%,01/01/2024,12/31/2024
+LMH,170137,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,3333,4038,4316,13.80%,14.64%,15.71%,01/01/2024,12/31/2024
+LMH,170137,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1086,1285,1061,4.50%,4.66%,3.86%,01/01/2024,12/31/2024
+LMH,170137,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3534,3970,4194,14.63%,14.39%,15.26%,01/01/2024,12/31/2024
+LMH,170137,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,163,158,139,0.67%,0.57%,0.51%,01/01/2024,12/31/2024
+LMH,170137,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1126,1345,1653,4.66%,4.88%,6.01%,01/01/2024,12/31/2024
+LMH,170137,KS,Complete Episode,Total,24160,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,12,15,19,0.05%,0.06%,0.07%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,40,49,46,0.16%,0.18%,0.17%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,407,271,208,1.67%,0.98%,0.76%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,20,15,17,0.08%,0.06%,0.06%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,2,12,12,0.01%,0.04%,0.04%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,639,783,785,2.62%,2.84%,2.86%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,During Index Hospital Admission,Inpatient,10860,13186,12477,44.49%,47.79%,45.41%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,During Index Hospital Admission,Durable Medical Equipment,29,27,23,0.12%,0.10%,0.08%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,During Index Hospital Admission,Carrier,1033,1593,1546,4.23%,5.77%,5.63%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,416,628,758,1.70%,2.28%,2.76%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,88,213,220,0.36%,0.77%,0.80%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2837,4038,4316,11.62%,14.64%,15.71%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1282,1285,1061,5.25%,4.66%,3.86%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5227,3970,4194,21.41%,14.39%,15.26%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,44,158,139,0.18%,0.57%,0.51%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1476,1345,1653,6.05%,4.88%,6.01%,01/01/2024,12/31/2024
+ASCENSION VIA CHRISTI HOSPITAL MANHATTAN INC,170142,KS,Complete Episode,Total,24410,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,19,15,19,0.07%,0.06%,0.07%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,1,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,43,49,46,0.16%,0.18%,0.17%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,367,271,208,1.34%,0.98%,0.76%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,25,15,17,0.09%,0.06%,0.06%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,7,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,665,783,785,2.42%,2.84%,2.86%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,During Index Hospital Admission,Inpatient,11759,13186,12477,42.83%,47.79%,45.41%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,During Index Hospital Admission,Durable Medical Equipment,34,27,23,0.13%,0.10%,0.08%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,During Index Hospital Admission,Carrier,1479,1593,1546,5.39%,5.77%,5.63%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,640,628,758,2.33%,2.28%,2.76%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,238,213,220,0.87%,0.77%,0.80%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,4590,4038,4316,16.72%,14.64%,15.71%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,914,1285,1061,3.33%,4.66%,3.86%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5120,3970,4194,18.65%,14.39%,15.26%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,170,158,139,0.62%,0.57%,0.51%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1384,1345,1653,5.04%,4.88%,6.01%,01/01/2024,12/31/2024
+PROVIDENCE MEDICAL CENTER,170146,KS,Complete Episode,Total,27455,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,0,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,53,49,46,0.23%,0.18%,0.17%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,244,271,208,1.05%,0.98%,0.76%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,4,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,925,783,785,3.99%,2.84%,2.86%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,During Index Hospital Admission,Inpatient,10947,13186,12477,47.21%,47.79%,45.41%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,During Index Hospital Admission,Durable Medical Equipment,15,27,23,0.06%,0.10%,0.08%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,During Index Hospital Admission,Carrier,882,1593,1546,3.80%,5.77%,5.63%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,421,628,758,1.81%,2.28%,2.76%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,144,213,220,0.62%,0.77%,0.80%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1440,4038,4316,6.21%,14.64%,15.71%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1180,1285,1061,5.09%,4.66%,3.86%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5750,3970,4194,24.80%,14.39%,15.26%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,60,158,139,0.26%,0.57%,0.51%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1126,1345,1653,4.86%,4.88%,6.01%,01/01/2024,12/31/2024
+CENTURA ST. CATHERINE-DODGE CITY,170175,KS,Complete Episode,Total,23190,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,10,15,19,0.03%,0.06%,0.07%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,89,49,46,0.30%,0.18%,0.17%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,233,271,208,0.79%,0.98%,0.76%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,15,15,17,0.05%,0.06%,0.06%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,7,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,846,783,785,2.87%,2.84%,2.86%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,During Index Hospital Admission,Inpatient,13519,13186,12477,45.79%,47.79%,45.41%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,During Index Hospital Admission,Durable Medical Equipment,11,27,23,0.04%,0.10%,0.08%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,During Index Hospital Admission,Carrier,1638,1593,1546,5.55%,5.77%,5.63%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,631,628,758,2.14%,2.28%,2.76%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,211,213,220,0.71%,0.77%,0.80%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,5307,4038,4316,17.98%,14.64%,15.71%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,974,1285,1061,3.30%,4.66%,3.86%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4424,3970,4194,14.99%,14.39%,15.26%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,105,158,139,0.36%,0.57%,0.51%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1500,1345,1653,5.08%,4.88%,6.01%,01/01/2024,12/31/2024
+OVERLAND PARK REG MED CTR,170176,KS,Complete Episode,Total,29520,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,13,15,19,0.05%,0.06%,0.07%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,54,49,46,0.20%,0.18%,0.17%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,146,271,208,0.54%,0.98%,0.76%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,6,15,17,0.02%,0.06%,0.06%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,6,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,850,783,785,3.17%,2.84%,2.86%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,During Index Hospital Admission,Inpatient,12070,13186,12477,44.96%,47.79%,45.41%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,During Index Hospital Admission,Durable Medical Equipment,13,27,23,0.05%,0.10%,0.08%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,During Index Hospital Admission,Carrier,1477,1593,1546,5.50%,5.77%,5.63%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,792,628,758,2.95%,2.28%,2.76%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,207,213,220,0.77%,0.77%,0.80%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,5274,4038,4316,19.64%,14.64%,15.71%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,958,1285,1061,3.57%,4.66%,3.86%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3295,3970,4194,12.27%,14.39%,15.26%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,114,158,139,0.43%,0.57%,0.51%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1575,1345,1653,5.87%,4.88%,6.01%,01/01/2024,12/31/2024
+MENORAH MEDICAL CENTER,170182,KS,Complete Episode,Total,26849,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,0,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,5,271,208,0.02%,0.98%,0.76%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,8,12,12,0.03%,0.04%,0.04%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,747,783,785,2.95%,2.84%,2.86%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,During Index Hospital Admission,Inpatient,15093,13186,12477,59.63%,47.79%,45.41%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,During Index Hospital Admission,Durable Medical Equipment,5,27,23,0.02%,0.10%,0.08%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,During Index Hospital Admission,Carrier,1507,1593,1546,5.95%,5.77%,5.63%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,497,628,758,1.96%,2.28%,2.76%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,0,213,220,0.00%,0.77%,0.80%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,541,4038,4316,2.14%,14.64%,15.71%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,609,1285,1061,2.41%,4.66%,3.86%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5006,3970,4194,19.78%,14.39%,15.26%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,30,158,139,0.12%,0.57%,0.51%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1263,1345,1653,4.99%,4.88%,6.01%,01/01/2024,12/31/2024
+KANSAS SURGERY & RECOVERY CENTER,170183,KS,Complete Episode,Total,25310,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,14,15,19,0.06%,0.06%,0.07%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,68,49,46,0.27%,0.18%,0.17%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,232,271,208,0.94%,0.98%,0.76%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,24,15,17,0.10%,0.06%,0.06%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,5,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,644,783,785,2.61%,2.84%,2.86%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,During Index Hospital Admission,Inpatient,9447,13186,12477,38.25%,47.79%,45.41%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,During Index Hospital Admission,Durable Medical Equipment,8,27,23,0.03%,0.10%,0.08%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,During Index Hospital Admission,Carrier,1270,1593,1546,5.14%,5.77%,5.63%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,735,628,758,2.97%,2.28%,2.76%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,259,213,220,1.05%,0.77%,0.80%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,5215,4038,4316,21.12%,14.64%,15.71%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1171,1285,1061,4.74%,4.66%,3.86%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3951,3970,4194,16.00%,14.39%,15.26%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,101,158,139,0.41%,0.57%,0.51%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1552,1345,1653,6.29%,4.88%,6.01%,01/01/2024,12/31/2024
+SAINT LUKE'S SOUTH HOSPITAL,170185,KS,Complete Episode,Total,24694,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,5,15,19,0.02%,0.06%,0.07%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,72,49,46,0.27%,0.18%,0.17%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,719,271,208,2.67%,0.98%,0.76%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,12,15,17,0.04%,0.06%,0.06%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,14,12,12,0.05%,0.04%,0.04%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,978,783,785,3.63%,2.84%,2.86%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,During Index Hospital Admission,Inpatient,16728,13186,12477,62.06%,47.79%,45.41%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,During Index Hospital Admission,Durable Medical Equipment,37,27,23,0.14%,0.10%,0.08%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,During Index Hospital Admission,Carrier,1765,1593,1546,6.55%,5.77%,5.63%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,559,628,758,2.07%,2.28%,2.76%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,62,213,220,0.23%,0.77%,0.80%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1636,4038,4316,6.07%,14.64%,15.71%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,792,1285,1061,2.94%,4.66%,3.86%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,2629,3970,4194,9.75%,14.39%,15.26%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,79,158,139,0.29%,0.57%,0.51%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,869,1345,1653,3.22%,4.88%,6.01%,01/01/2024,12/31/2024
+KANSAS HEART HOSPITAL,170186,KS,Complete Episode,Total,26956,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,0,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,62,271,208,0.31%,0.98%,0.76%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,33,15,17,0.16%,0.06%,0.06%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,3,12,12,0.01%,0.04%,0.04%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,189,783,785,0.94%,2.84%,2.86%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,During Index Hospital Admission,Inpatient,13502,13186,12477,67.13%,47.79%,45.41%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,During Index Hospital Admission,Durable Medical Equipment,292,27,23,1.45%,0.10%,0.08%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,During Index Hospital Admission,Carrier,1645,1593,1546,8.18%,5.77%,5.63%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,130,628,758,0.64%,2.28%,2.76%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,0,213,220,0.00%,0.77%,0.80%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,338,4038,4316,1.68%,14.64%,15.71%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,910,1285,1061,4.53%,4.66%,3.86%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,2425,3970,4194,12.05%,14.39%,15.26%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,39,158,139,0.19%,0.57%,0.51%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,546,1345,1653,2.72%,4.88%,6.01%,01/01/2024,12/31/2024
+SALINA SURGICAL HOSPITAL,170187,KS,Complete Episode,Total,20115,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,0,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,8,271,208,0.04%,0.98%,0.76%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,1,12,12,0.01%,0.04%,0.04%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,212,783,785,1.12%,2.84%,2.86%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,During Index Hospital Admission,Inpatient,14322,13186,12477,75.65%,47.79%,45.41%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,During Index Hospital Admission,Durable Medical Equipment,117,27,23,0.62%,0.10%,0.08%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,During Index Hospital Admission,Carrier,1912,1593,1546,10.10%,5.77%,5.63%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,381,628,758,2.01%,2.28%,2.76%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,0,213,220,0.00%,0.77%,0.80%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,485,4038,4316,2.56%,14.64%,15.71%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,710,1285,1061,3.75%,4.66%,3.86%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,181,3970,4194,0.96%,14.39%,15.26%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,121,158,139,0.64%,0.57%,0.51%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,482,1345,1653,2.55%,4.88%,6.01%,01/01/2024,12/31/2024
+KANSAS CITY ORTHOPAEDIC INSTITUTE,170188,KS,Complete Episode,Total,18933,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,29,15,19,0.12%,0.06%,0.07%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,104,271,208,0.42%,0.98%,0.76%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,4,12,12,0.02%,0.04%,0.04%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,425,783,785,1.72%,2.84%,2.86%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,During Index Hospital Admission,Inpatient,14928,13186,12477,60.42%,47.79%,45.41%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,During Index Hospital Admission,Durable Medical Equipment,13,27,23,0.05%,0.10%,0.08%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,During Index Hospital Admission,Carrier,1380,1593,1546,5.59%,5.77%,5.63%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,468,628,758,1.89%,2.28%,2.76%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,0,213,220,0.00%,0.77%,0.80%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,0,4038,4316,0.00%,14.64%,15.71%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1003,1285,1061,4.06%,4.66%,3.86%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5748,3970,4194,23.26%,14.39%,15.26%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,42,158,139,0.17%,0.57%,0.51%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,566,1345,1653,2.29%,4.88%,6.01%,01/01/2024,12/31/2024
+MANHATTAN SURGICAL HOSPITAL LLC,170190,KS,Complete Episode,Total,24709,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,22,15,19,0.09%,0.06%,0.07%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,25,1,1,0.10%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,109,271,208,0.45%,0.98%,0.76%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,42,15,17,0.17%,0.06%,0.06%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,11,12,12,0.05%,0.04%,0.04%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,600,783,785,2.46%,2.84%,2.86%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,During Index Hospital Admission,Inpatient,10119,13186,12477,41.46%,47.79%,45.41%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,During Index Hospital Admission,Durable Medical Equipment,14,27,23,0.06%,0.10%,0.08%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,During Index Hospital Admission,Carrier,802,1593,1546,3.28%,5.77%,5.63%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,572,628,758,2.34%,2.28%,2.76%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,630,213,220,2.58%,0.77%,0.80%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2082,4038,4316,8.53%,14.64%,15.71%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,1054,1285,1061,4.32%,4.66%,3.86%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,7306,3970,4194,29.93%,14.39%,15.26%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,77,158,139,0.31%,0.57%,0.51%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,945,1345,1653,3.87%,4.88%,6.01%,01/01/2024,12/31/2024
+UNIVERSITY  OF KS HLTH SYSTEM GREAT BEND CAMPUS,170191,KS,Complete Episode,Total,24411,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,0,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,22,271,208,0.09%,0.98%,0.76%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,13,12,12,0.05%,0.04%,0.04%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,664,783,785,2.66%,2.84%,2.86%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,During Index Hospital Admission,Inpatient,17184,13186,12477,68.87%,47.79%,45.41%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,During Index Hospital Admission,Durable Medical Equipment,1,27,23,0.01%,0.10%,0.08%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,During Index Hospital Admission,Carrier,1628,1593,1546,6.52%,5.77%,5.63%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,777,628,758,3.12%,2.28%,2.76%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,56,213,220,0.23%,0.77%,0.80%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2458,4038,4316,9.85%,14.64%,15.71%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,765,1285,1061,3.07%,4.66%,3.86%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,472,3970,4194,1.89%,14.39%,15.26%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,37,158,139,0.15%,0.57%,0.51%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,871,1345,1653,3.49%,4.88%,6.01%,01/01/2024,12/31/2024
+ASCENTIST HOSPITAL LLC,170194,KS,Complete Episode,Total,24949,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,1,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,56,49,46,0.15%,0.18%,0.17%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,23,271,208,0.06%,0.98%,0.76%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,14,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,1661,783,785,4.53%,2.84%,2.86%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,During Index Hospital Admission,Inpatient,23558,13186,12477,64.24%,47.79%,45.41%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,During Index Hospital Admission,Durable Medical Equipment,8,27,23,0.02%,0.10%,0.08%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,During Index Hospital Admission,Carrier,2474,1593,1546,6.75%,5.77%,5.63%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,528,628,758,1.44%,2.28%,2.76%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,19,213,220,0.05%,0.77%,0.80%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2588,4038,4316,7.06%,14.64%,15.71%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,418,1285,1061,1.14%,4.66%,3.86%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3058,3970,4194,8.34%,14.39%,15.26%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,1386,158,139,3.78%,0.57%,0.51%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,881,1345,1653,2.40%,4.88%,6.01%,01/01/2024,12/31/2024
+KANSAS SPINE & SPECIALTY HOSPITAL LLC,170196,KS,Complete Episode,Total,36673,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,9,15,19,0.03%,0.06%,0.07%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,50,49,46,0.19%,0.18%,0.17%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,301,271,208,1.13%,0.98%,0.76%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,15,15,17,0.06%,0.06%,0.06%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,21,12,12,0.08%,0.04%,0.04%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,931,783,785,3.51%,2.84%,2.86%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,During Index Hospital Admission,Inpatient,13922,13186,12477,52.48%,47.79%,45.41%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,During Index Hospital Admission,Durable Medical Equipment,29,27,23,0.11%,0.10%,0.08%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,During Index Hospital Admission,Carrier,1522,1593,1546,5.74%,5.77%,5.63%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,498,628,758,1.88%,2.28%,2.76%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,156,213,220,0.59%,0.77%,0.80%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2240,4038,4316,8.44%,14.64%,15.71%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,728,1285,1061,2.74%,4.66%,3.86%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,4372,3970,4194,16.48%,14.39%,15.26%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,240,158,139,0.90%,0.57%,0.51%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1494,1345,1653,5.63%,4.88%,6.01%,01/01/2024,12/31/2024
+KANSAS MEDICAL CENTER LLC,170197,KS,Complete Episode,Total,26528,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,0,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,17,271,208,0.06%,0.98%,0.76%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,12,12,12,0.04%,0.04%,0.04%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,99,783,785,0.35%,2.84%,2.86%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,During Index Hospital Admission,Inpatient,19174,13186,12477,67.66%,47.79%,45.41%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,During Index Hospital Admission,Durable Medical Equipment,136,27,23,0.48%,0.10%,0.08%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,During Index Hospital Admission,Carrier,2885,1593,1546,10.18%,5.77%,5.63%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,320,628,758,1.13%,2.28%,2.76%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,0,213,220,0.00%,0.77%,0.80%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1113,4038,4316,3.93%,14.64%,15.71%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,843,1285,1061,2.97%,4.66%,3.86%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3229,3970,4194,11.40%,14.39%,15.26%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,168,158,139,0.59%,0.57%,0.51%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,341,1345,1653,1.20%,4.88%,6.01%,01/01/2024,12/31/2024
+SUMMIT SURGICAL LLC,170198,KS,Complete Episode,Total,28339,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,33,15,19,0.15%,0.06%,0.07%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,243,271,208,1.11%,0.98%,0.76%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,1,12,12,0.01%,0.04%,0.04%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,729,783,785,3.34%,2.84%,2.86%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,During Index Hospital Admission,Inpatient,9728,13186,12477,44.55%,47.79%,45.41%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,During Index Hospital Admission,Durable Medical Equipment,29,27,23,0.13%,0.10%,0.08%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,During Index Hospital Admission,Carrier,1039,1593,1546,4.76%,5.77%,5.63%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,753,628,758,3.45%,2.28%,2.76%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,293,213,220,1.34%,0.77%,0.80%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2617,4038,4316,11.98%,14.64%,15.71%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,665,1285,1061,3.05%,4.66%,3.86%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,3811,3970,4194,17.45%,14.39%,15.26%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,148,158,139,0.68%,0.57%,0.51%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1747,1345,1653,8.00%,4.88%,6.01%,01/01/2024,12/31/2024
+VIA CHRISTI HOSPITAL WICHITA ST TERESA INC,170200,KS,Complete Episode,Total,21836,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,0,15,19,0.00%,0.06%,0.07%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,0,49,46,0.00%,0.18%,0.17%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,5,271,208,0.01%,0.98%,0.76%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,13,12,12,0.03%,0.04%,0.04%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,834,783,785,2.16%,2.84%,2.86%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,During Index Hospital Admission,Inpatient,26721,13186,12477,69.29%,47.79%,45.41%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,During Index Hospital Admission,Durable Medical Equipment,107,27,23,0.28%,0.10%,0.08%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,During Index Hospital Admission,Carrier,3307,1593,1546,8.58%,5.77%,5.63%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,615,628,758,1.60%,2.28%,2.76%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,0,213,220,0.00%,0.77%,0.80%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,2658,4038,4316,6.89%,14.64%,15.71%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,407,1285,1061,1.06%,4.66%,3.86%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,2230,3970,4194,5.78%,14.39%,15.26%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,1179,158,139,3.06%,0.57%,0.51%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,487,1345,1653,1.26%,4.88%,6.01%,01/01/2024,12/31/2024
+MERCY SPECIALTY HOSPITAL SOUTHEAST KANSAS,170203,KS,Complete Episode,Total,38564,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,13,15,19,0.07%,0.06%,0.07%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,54,49,46,0.28%,0.18%,0.17%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,45,271,208,0.23%,0.98%,0.76%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,33,12,12,0.17%,0.04%,0.04%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,588,783,785,3.00%,2.84%,2.86%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,During Index Hospital Admission,Inpatient,8894,13186,12477,45.35%,47.79%,45.41%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,During Index Hospital Admission,Durable Medical Equipment,14,27,23,0.07%,0.10%,0.08%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,During Index Hospital Admission,Carrier,529,1593,1546,2.70%,5.77%,5.63%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,756,628,758,3.86%,2.28%,2.76%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,214,213,220,1.09%,0.77%,0.80%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,1251,4038,4316,6.38%,14.64%,15.71%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,436,1285,1061,2.23%,4.66%,3.86%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,5497,3970,4194,28.03%,14.39%,15.26%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,89,158,139,0.45%,0.57%,0.51%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1198,1345,1653,6.11%,4.88%,6.01%,01/01/2024,12/31/2024
+ROCK REGIONAL HOSPITAL LLC,170204,KS,Complete Episode,Total,19613,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 to 3 days Prior to Index Hospital Admission,Home Health Agency,14,15,19,0.06%,0.06%,0.07%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 to 3 days Prior to Index Hospital Admission,Hospice,0,1,1,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 to 3 days Prior to Index Hospital Admission,Inpatient,28,49,46,0.12%,0.18%,0.17%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 to 3 days Prior to Index Hospital Admission,Outpatient,214,271,208,0.90%,0.98%,0.76%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 to 3 days Prior to Index Hospital Admission,Skilled Nursing Facility,0,15,17,0.00%,0.06%,0.06%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 to 3 days Prior to Index Hospital Admission,Durable Medical Equipment,11,12,12,0.05%,0.04%,0.04%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 to 3 days Prior to Index Hospital Admission,Carrier,718,783,785,3.01%,2.84%,2.86%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,During Index Hospital Admission,Home Health Agency,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,During Index Hospital Admission,Hospice,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,During Index Hospital Admission,Inpatient,11427,13186,12477,47.91%,47.79%,45.41%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,During Index Hospital Admission,Outpatient,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,During Index Hospital Admission,Skilled Nursing Facility,0,0,0,0.00%,0.00%,0.00%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,During Index Hospital Admission,Durable Medical Equipment,11,27,23,0.05%,0.10%,0.08%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,During Index Hospital Admission,Carrier,1026,1593,1546,4.30%,5.77%,5.63%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 through 30 days After Discharge from Index Hospital Admission,Home Health Agency,917,628,758,3.85%,2.28%,2.76%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 through 30 days After Discharge from Index Hospital Admission,Hospice,221,213,220,0.93%,0.77%,0.80%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 through 30 days After Discharge from Index Hospital Admission,Inpatient,4460,4038,4316,18.70%,14.64%,15.71%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 through 30 days After Discharge from Index Hospital Admission,Outpatient,948,1285,1061,3.98%,4.66%,3.86%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 through 30 days After Discharge from Index Hospital Admission,Skilled Nursing Facility,2448,3970,4194,10.26%,14.39%,15.26%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 through 30 days After Discharge from Index Hospital Admission,Durable Medical Equipment,105,158,139,0.44%,0.57%,0.51%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,1 through 30 days After Discharge from Index Hospital Admission,Carrier,1300,1345,1653,5.45%,4.88%,6.01%,01/01/2024,12/31/2024
+ADVENTHEALTH SOUTH OVERLAND PARK INC,170208,KS,Complete Episode,Total,23849,27591,27477,100.0%,100.0%,100.0%,01/01/2024,12/31/2024
