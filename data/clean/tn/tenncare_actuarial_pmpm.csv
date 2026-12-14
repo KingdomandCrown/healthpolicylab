@@ -1,0 +1,1545 @@
+report_fy,table,fiscal_year,row,column,value,unit
+2021,expenditures,2020,East,MCO Acute Care,1611855197.0,dollars
+2021,expenditures,2020,East,CHOICES,629660929.0,dollars
+2021,expenditures,2020,East,Acute Care & CHOICES,2241516127.0,dollars
+2021,expenditures,2020,East,Pharmacy,519674750.0,dollars
+2021,expenditures,2020,East,Total,2761190876.0,dollars
+2021,expenditures,2020,Middle,MCO Acute Care,1614851111.0,dollars
+2021,expenditures,2020,Middle,CHOICES,598303592.0,dollars
+2021,expenditures,2020,Middle,Acute Care & CHOICES,2213154703.0,dollars
+2021,expenditures,2020,Middle,Pharmacy,416283369.0,dollars
+2021,expenditures,2020,Middle,Total,2629438072.0,dollars
+2021,expenditures,2020,West,MCO Acute Care,1203070686.0,dollars
+2021,expenditures,2020,West,CHOICES,499756272.0,dollars
+2021,expenditures,2020,West,Acute Care & CHOICES,1702826958.0,dollars
+2021,expenditures,2020,West,Pharmacy,304464084.0,dollars
+2021,expenditures,2020,West,Total,2007291042.0,dollars
+2021,expenditures,2020,TennCare Select,MCO Acute Care,406557394.0,dollars
+2021,expenditures,2020,TennCare Select,Acute Care & CHOICES,406557394.0,dollars
+2021,expenditures,2020,TennCare Select,Total,406557394.0,dollars
+2021,expenditures,2020,Total,MCO Acute Care,4836334387.0,dollars
+2021,expenditures,2020,Total,CHOICES,1727720793.0,dollars
+2021,expenditures,2020,Total,Acute Care & CHOICES,6564055181.0,dollars
+2021,expenditures,2020,Total,Pharmacy,1240422203.0,dollars
+2021,expenditures,2020,Total,Total,7804477384.0,dollars
+2021,expenditures,2020,Total - PMPM,MCO Acute Care,286.78,pmpm
+2021,expenditures,2020,Total - PMPM,CHOICES,5072.25,pmpm
+2021,expenditures,2020,Total - PMPM,Acute Care & CHOICES,381.52,pmpm
+2021,expenditures,2020,Total - PMPM,Pharmacy,72.1,pmpm
+2021,expenditures,2020,Total - PMPM,Total,453.62,pmpm
+2021,expenditures,2020,Member Months,MCO Acute Care,16864242.0,member_months
+2021,expenditures,2020,Member Months,CHOICES,340622.0,member_months
+2021,expenditures,2020,Member Months,Acute Care & CHOICES,17204864.0,member_months
+2021,expenditures,2020,Member Months,Pharmacy,17205159.0,member_months
+2021,expenditures,2020,Member Months,Total,17204864.0,member_months
+2021,expenditures,2021,East,MCO Acute Care,1736561936.0,dollars
+2021,expenditures,2021,East,CHOICES,599793103.0,dollars
+2021,expenditures,2021,East,Acute Care & CHOICES,2336355039.0,dollars
+2021,expenditures,2021,East,Pharmacy,542287452.0,dollars
+2021,expenditures,2021,East,Total,2878642491.0,dollars
+2021,expenditures,2021,Middle,MCO Acute Care,1748854344.0,dollars
+2021,expenditures,2021,Middle,CHOICES,572511245.0,dollars
+2021,expenditures,2021,Middle,Acute Care & CHOICES,2321365590.0,dollars
+2021,expenditures,2021,Middle,Pharmacy,428044080.0,dollars
+2021,expenditures,2021,Middle,Total,2749409670.0,dollars
+2021,expenditures,2021,West,MCO Acute Care,1290047205.0,dollars
+2021,expenditures,2021,West,CHOICES,463559552.0,dollars
+2021,expenditures,2021,West,Acute Care & CHOICES,1753606757.0,dollars
+2021,expenditures,2021,West,Pharmacy,301479622.0,dollars
+2021,expenditures,2021,West,Total,2055086379.0,dollars
+2021,expenditures,2021,TennCare Select,MCO Acute Care,373768822.0,dollars
+2021,expenditures,2021,TennCare Select,Acute Care & CHOICES,373768822.0,dollars
+2021,expenditures,2021,TennCare Select,Total,373768822.0,dollars
+2021,expenditures,2021,Total,MCO Acute Care,5149232308.0,dollars
+2021,expenditures,2021,Total,CHOICES,1635863900.0,dollars
+2021,expenditures,2021,Total,Acute Care & CHOICES,6785096208.0,dollars
+2021,expenditures,2021,Total,Pharmacy,1271811154.0,dollars
+2021,expenditures,2021,Total,Total,8056907362.0,dollars
+2021,expenditures,2021,Total - PMPM,MCO Acute Care,286.45,pmpm
+2021,expenditures,2021,Total - PMPM,CHOICES,5113.73,pmpm
+2021,expenditures,2021,Total - PMPM,Acute Care & CHOICES,370.85,pmpm
+2021,expenditures,2021,Total - PMPM,Pharmacy,69.51,pmpm
+2021,expenditures,2021,Total - PMPM,Total,440.37,pmpm
+2021,expenditures,2021,Member Months,MCO Acute Care,17976018.0,member_months
+2021,expenditures,2021,Member Months,CHOICES,319897.0,member_months
+2021,expenditures,2021,Member Months,Acute Care & CHOICES,18295914.0,member_months
+2021,expenditures,2021,Member Months,Pharmacy,18295914.0,member_months
+2021,expenditures,2021,Member Months,Total,18295914.0,member_months
+2021,directed_total,2020,East,MCO Acute Care,220270213.0,dollars
+2021,directed_total,2020,East,CHOICES,6221835.0,dollars
+2021,directed_total,2020,East,Acute Care & CHOICES,226492048.0,dollars
+2021,directed_total,2020,Middle,MCO Acute Care,279591625.0,dollars
+2021,directed_total,2020,Middle,CHOICES,6960186.0,dollars
+2021,directed_total,2020,Middle,Acute Care & CHOICES,286551811.0,dollars
+2021,directed_total,2020,West,MCO Acute Care,183426211.0,dollars
+2021,directed_total,2020,West,CHOICES,5008974.0,dollars
+2021,directed_total,2020,West,Acute Care & CHOICES,188435185.0,dollars
+2021,directed_total,2020,TennCare Select,MCO Acute Care,3929531.0,dollars
+2021,directed_total,2020,TennCare Select,Acute Care & CHOICES,3929531.0,dollars
+2021,directed_total,2020,Total,MCO Acute Care,687217580.0,dollars
+2021,directed_total,2020,Total,CHOICES,18190995.0,dollars
+2021,directed_total,2020,Total,Acute Care & CHOICES,705408576.0,dollars
+2021,directed_total,2020,Total - PMPM,MCO Acute Care,40.75,pmpm
+2021,directed_total,2020,Total - PMPM,CHOICES,53.41,pmpm
+2021,directed_total,2020,Total - PMPM,Acute Care & CHOICES,41.0,pmpm
+2021,directed_total,2020,Member Months,MCO Acute Care,16864242.0,member_months
+2021,directed_total,2020,Member Months,CHOICES,340622.0,member_months
+2021,directed_total,2020,Member Months,Acute Care & CHOICES,17204864.0,member_months
+2021,directed_total,2021,East,MCO Acute Care,238482941.0,dollars
+2021,directed_total,2021,East,CHOICES,32993967.0,dollars
+2021,directed_total,2021,East,Acute Care & CHOICES,271476908.0,dollars
+2021,directed_total,2021,Middle,MCO Acute Care,298971540.0,dollars
+2021,directed_total,2021,Middle,CHOICES,31814847.0,dollars
+2021,directed_total,2021,Middle,Acute Care & CHOICES,330786388.0,dollars
+2021,directed_total,2021,West,MCO Acute Care,197281291.0,dollars
+2021,directed_total,2021,West,CHOICES,25793059.0,dollars
+2021,directed_total,2021,West,Acute Care & CHOICES,223074350.0,dollars
+2021,directed_total,2021,TennCare Select,MCO Acute Care,4504002.0,dollars
+2021,directed_total,2021,TennCare Select,Acute Care & CHOICES,4504002.0,dollars
+2021,directed_total,2021,Total,MCO Acute Care,739239774.0,dollars
+2021,directed_total,2021,Total,CHOICES,90601873.0,dollars
+2021,directed_total,2021,Total,Acute Care & CHOICES,829841647.0,dollars
+2021,directed_total,2021,Total - PMPM,MCO Acute Care,41.12,pmpm
+2021,directed_total,2021,Total - PMPM,CHOICES,283.22,pmpm
+2021,directed_total,2021,Total - PMPM,Acute Care & CHOICES,45.36,pmpm
+2021,directed_total,2021,Member Months,MCO Acute Care,17976018.0,member_months
+2021,directed_total,2021,Member Months,CHOICES,319897.0,member_months
+2021,directed_total,2021,Member Months,Acute Care & CHOICES,18295914.0,member_months
+2021,acute_pmpm_excl_rx,2020,Medicaid (TANF & Related),East,233.61,pmpm
+2021,acute_pmpm_excl_rx,2020,Medicaid (TANF & Related),Middle,227.34,pmpm
+2021,acute_pmpm_excl_rx,2020,Medicaid (TANF & Related),West,195.79,pmpm
+2021,acute_pmpm_excl_rx,2020,Medicaid (TANF & Related),MCO Total,220.52,pmpm
+2021,acute_pmpm_excl_rx,2020,Medicaid (TANF & Related),TennCare Select,205.99,pmpm
+2021,acute_pmpm_excl_rx,2020,Medicaid (TANF & Related),NC + TCS,220.08,pmpm
+2021,acute_pmpm_excl_rx,2020,Disabled,East,901.18,pmpm
+2021,acute_pmpm_excl_rx,2020,Disabled,Middle,1042.71,pmpm
+2021,acute_pmpm_excl_rx,2020,Disabled,West,991.16,pmpm
+2021,acute_pmpm_excl_rx,2020,Disabled,MCO Total,971.71,pmpm
+2021,acute_pmpm_excl_rx,2020,Disabled,TennCare Select,940.8,pmpm
+2021,acute_pmpm_excl_rx,2020,Disabled,NC + TCS,965.26,pmpm
+2021,acute_pmpm_excl_rx,2020,Duals/Waiver Duals,East,135.58,pmpm
+2021,acute_pmpm_excl_rx,2020,Duals/Waiver Duals,Middle,193.38,pmpm
+2021,acute_pmpm_excl_rx,2020,Duals/Waiver Duals,West,167.21,pmpm
+2021,acute_pmpm_excl_rx,2020,Duals/Waiver Duals,MCO Total,162.07,pmpm
+2021,acute_pmpm_excl_rx,2020,Duals/Waiver Duals,TennCare Select,33.53,pmpm
+2021,acute_pmpm_excl_rx,2020,Duals/Waiver Duals,NC + TCS,159.09,pmpm
+2021,acute_pmpm_excl_rx,2020,All Eligibility Groups,East,282.14,pmpm
+2021,acute_pmpm_excl_rx,2020,All Eligibility Groups,Middle,279.91,pmpm
+2021,acute_pmpm_excl_rx,2020,All Eligibility Groups,West,261.96,pmpm
+2021,acute_pmpm_excl_rx,2020,All Eligibility Groups,MCO Total,275.58,pmpm
+2021,acute_pmpm_excl_rx,2020,All Eligibility Groups,TennCare Select,514.91,pmpm
+2021,acute_pmpm_excl_rx,2020,All Eligibility Groups,NC + TCS,286.78,pmpm
+2021,acute_pmpm_excl_rx,2020,Member Months,East,5713035.0,member_months
+2021,acute_pmpm_excl_rx,2020,Member Months,Middle,5769120.0,member_months
+2021,acute_pmpm_excl_rx,2020,Member Months,West,4592511.0,member_months
+2021,acute_pmpm_excl_rx,2020,Member Months,MCO Total,16074666.0,member_months
+2021,acute_pmpm_excl_rx,2020,Member Months,TennCare Select,789575.0,member_months
+2021,acute_pmpm_excl_rx,2020,Member Months,NC + TCS,16864242.0,member_months
+2021,acute_pmpm_incl_rx,2020,Medicaid (TANF & Related),East,293.34,pmpm
+2021,acute_pmpm_incl_rx,2020,Medicaid (TANF & Related),Middle,273.1,pmpm
+2021,acute_pmpm_incl_rx,2020,Medicaid (TANF & Related),West,232.73,pmpm
+2021,acute_pmpm_incl_rx,2020,Medicaid (TANF & Related),MCO Total,268.61,pmpm
+2021,acute_pmpm_incl_rx,2020,Medicaid (TANF & Related),TennCare Select,254.08,pmpm
+2021,acute_pmpm_incl_rx,2020,Medicaid (TANF & Related),NC + TCS,268.17,pmpm
+2021,acute_pmpm_incl_rx,2020,Disabled,East,1279.73,pmpm
+2021,acute_pmpm_incl_rx,2020,Disabled,Middle,1388.18,pmpm
+2021,acute_pmpm_incl_rx,2020,Disabled,West,1289.12,pmpm
+2021,acute_pmpm_incl_rx,2020,Disabled,MCO Total,1314.18,pmpm
+2021,acute_pmpm_incl_rx,2020,Disabled,TennCare Select,1283.26,pmpm
+2021,acute_pmpm_incl_rx,2020,Disabled,NC + TCS,1307.72,pmpm
+2021,acute_pmpm_incl_rx,2020,Duals/Waiver Duals,East,137.38,pmpm
+2021,acute_pmpm_incl_rx,2020,Duals/Waiver Duals,Middle,195.37,pmpm
+2021,acute_pmpm_incl_rx,2020,Duals/Waiver Duals,West,169.07,pmpm
+2021,acute_pmpm_incl_rx,2020,Duals/Waiver Duals,MCO Total,163.95,pmpm
+2021,acute_pmpm_incl_rx,2020,Duals/Waiver Duals,TennCare Select,35.4,pmpm
+2021,acute_pmpm_incl_rx,2020,Duals/Waiver Duals,NC + TCS,160.96,pmpm
+2021,acute_pmpm_incl_rx,2020,All Eligibility Groups,East,367.59,pmpm
+2021,acute_pmpm_incl_rx,2020,All Eligibility Groups,Middle,346.79,pmpm
+2021,acute_pmpm_incl_rx,2020,All Eligibility Groups,West,324.11,pmpm
+2021,acute_pmpm_incl_rx,2020,All Eligibility Groups,MCO Total,347.67,pmpm
+2021,acute_pmpm_incl_rx,2020,All Eligibility Groups,TennCare Select,587.0,pmpm
+2021,acute_pmpm_incl_rx,2020,All Eligibility Groups,NC + TCS,358.88,pmpm
+2021,acute_pmpm_incl_rx,2020,Member Months,East,5713035.0,member_months
+2021,acute_pmpm_incl_rx,2020,Member Months,Middle,5769120.0,member_months
+2021,acute_pmpm_incl_rx,2020,Member Months,West,4592511.0,member_months
+2021,acute_pmpm_incl_rx,2020,Member Months,MCO Total,16074666.0,member_months
+2021,acute_pmpm_incl_rx,2020,Member Months,TennCare Select,789575.0,member_months
+2021,acute_pmpm_incl_rx,2020,Member Months,NC + TCS,16864242.0,member_months
+2021,acute_pmpm_excl_rx,2021,Medicaid (TANF & Related),East,233.45,pmpm
+2021,acute_pmpm_excl_rx,2021,Medicaid (TANF & Related),Middle,226.93,pmpm
+2021,acute_pmpm_excl_rx,2021,Medicaid (TANF & Related),West,197.25,pmpm
+2021,acute_pmpm_excl_rx,2021,Medicaid (TANF & Related),MCO Total,220.81,pmpm
+2021,acute_pmpm_excl_rx,2021,Medicaid (TANF & Related),TennCare Select,225.71,pmpm
+2021,acute_pmpm_excl_rx,2021,Medicaid (TANF & Related),NC + TCS,220.91,pmpm
+2021,acute_pmpm_excl_rx,2021,Disabled,East,951.63,pmpm
+2021,acute_pmpm_excl_rx,2021,Disabled,Middle,1088.76,pmpm
+2021,acute_pmpm_excl_rx,2021,Disabled,West,1038.03,pmpm
+2021,acute_pmpm_excl_rx,2021,Disabled,MCO Total,1019.99,pmpm
+2021,acute_pmpm_excl_rx,2021,Disabled,TennCare Select,1013.17,pmpm
+2021,acute_pmpm_excl_rx,2021,Disabled,NC + TCS,1018.7,pmpm
+2021,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,East,149.99,pmpm
+2021,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,Middle,203.39,pmpm
+2021,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,West,176.61,pmpm
+2021,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,MCO Total,173.82,pmpm
+2021,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,TennCare Select,36.79,pmpm
+2021,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,NC + TCS,170.89,pmpm
+2021,acute_pmpm_excl_rx,2021,All Eligibility Groups,East,278.42,pmpm
+2021,acute_pmpm_excl_rx,2021,All Eligibility Groups,Middle,262.77,pmpm
+2021,acute_pmpm_excl_rx,2021,All Eligibility Groups,West,275.48,pmpm
+2021,acute_pmpm_excl_rx,2021,All Eligibility Groups,MCO Total,583.1,pmpm
+2021,acute_pmpm_excl_rx,2021,All Eligibility Groups,TennCare Select,286.45,pmpm
+2021,acute_pmpm_excl_rx,2021,All Eligibility Groups,NC + TCS,228.61,pmpm
+2021,acute_pmpm_excl_rx,2021,Member Months,East,6281456.0,member_months
+2021,acute_pmpm_excl_rx,2021,Member Months,Middle,4909417.0,member_months
+2021,acute_pmpm_excl_rx,2021,Member Months,West,17335012.0,member_months
+2021,acute_pmpm_excl_rx,2021,Member Months,MCO Total,641006.0,member_months
+2021,acute_pmpm_excl_rx,2021,Member Months,TennCare Select,17976018.0,member_months
+2021,acute_pmpm_excl_rx,2021,Member Months,NC + TCS,265925.0,member_months
+2021,acute_pmpm_incl_rx,2021,Medicaid (TANF & Related),East,294.17,pmpm
+2021,acute_pmpm_incl_rx,2021,Medicaid (TANF & Related),Middle,273.48,pmpm
+2021,acute_pmpm_incl_rx,2021,Medicaid (TANF & Related),West,234.83,pmpm
+2021,acute_pmpm_incl_rx,2021,Medicaid (TANF & Related),MCO Total,269.69,pmpm
+2021,acute_pmpm_incl_rx,2021,Medicaid (TANF & Related),TennCare Select,274.6,pmpm
+2021,acute_pmpm_incl_rx,2021,Medicaid (TANF & Related),NC + TCS,269.8,pmpm
+2021,acute_pmpm_incl_rx,2021,Disabled,East,1330.23,pmpm
+2021,acute_pmpm_incl_rx,2021,Disabled,Middle,1432.58,pmpm
+2021,acute_pmpm_incl_rx,2021,Disabled,West,1340.15,pmpm
+2021,acute_pmpm_incl_rx,2021,Disabled,MCO Total,1364.76,pmpm
+2021,acute_pmpm_incl_rx,2021,Disabled,TennCare Select,1357.94,pmpm
+2021,acute_pmpm_incl_rx,2021,Disabled,NC + TCS,1363.47,pmpm
+2021,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,East,151.8,pmpm
+2021,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,Middle,205.38,pmpm
+2021,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,West,178.47,pmpm
+2021,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,MCO Total,175.7,pmpm
+2021,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,TennCare Select,38.67,pmpm
+2021,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,NC + TCS,172.77,pmpm
+2021,acute_pmpm_incl_rx,2021,All Eligibility Groups,East,343.16,pmpm
+2021,acute_pmpm_incl_rx,2021,All Eligibility Groups,Middle,320.78,pmpm
+2021,acute_pmpm_incl_rx,2021,All Eligibility Groups,West,344.99,pmpm
+2021,acute_pmpm_incl_rx,2021,All Eligibility Groups,MCO Total,652.61,pmpm
+2021,acute_pmpm_incl_rx,2021,All Eligibility Groups,TennCare Select,355.96,pmpm
+2021,acute_pmpm_incl_rx,2021,All Eligibility Groups,NC + TCS,260.19,pmpm
+2021,acute_pmpm_incl_rx,2021,Member Months,East,6281456.0,member_months
+2021,acute_pmpm_incl_rx,2021,Member Months,Middle,4909417.0,member_months
+2021,acute_pmpm_incl_rx,2021,Member Months,West,17335012.0,member_months
+2021,acute_pmpm_incl_rx,2021,Member Months,MCO Total,641006.0,member_months
+2021,acute_pmpm_incl_rx,2021,Member Months,TennCare Select,17976018.0,member_months
+2021,acute_pmpm_incl_rx,2021,Member Months,NC + TCS,265925.0,member_months
+2022,expenditures,2021,East,MCO Acute Care,1750811243.0,dollars
+2022,expenditures,2021,East,CHOICES,591208645.0,dollars
+2022,expenditures,2021,East,Acute Care & CHOICES,2342019888.0,dollars
+2022,expenditures,2021,East,Pharmacy,554418233.0,dollars
+2022,expenditures,2021,East,Total,2896438122.0,dollars
+2022,expenditures,2021,Middle,MCO Acute Care,1768673822.0,dollars
+2022,expenditures,2021,Middle,CHOICES,573269457.0,dollars
+2022,expenditures,2021,Middle,Acute Care & CHOICES,2341943279.0,dollars
+2022,expenditures,2021,Middle,Pharmacy,436984533.0,dollars
+2022,expenditures,2021,Middle,Total,2778927812.0,dollars
+2022,expenditures,2021,West,MCO Acute Care,1301356737.0,dollars
+2022,expenditures,2021,West,CHOICES,455400422.0,dollars
+2022,expenditures,2021,West,Acute Care & CHOICES,1756757159.0,dollars
+2022,expenditures,2021,West,Pharmacy,314858552.0,dollars
+2022,expenditures,2021,West,Total,2071615711.0,dollars
+2022,expenditures,2021,TennCare Select,MCO Acute Care,347761014.0,dollars
+2022,expenditures,2021,TennCare Select,Acute Care & CHOICES,347761014.0,dollars
+2022,expenditures,2021,TennCare Select,Total,347761014.0,dollars
+2022,expenditures,2021,Total,MCO Acute Care,5168602816.0,dollars
+2022,expenditures,2021,Total,CHOICES,1619878524.0,dollars
+2022,expenditures,2021,Total,Acute Care & CHOICES,6788481340.0,dollars
+2022,expenditures,2021,Total,Pharmacy,1306261318.0,dollars
+2022,expenditures,2021,Total,Total,8094742658.0,dollars
+2022,expenditures,2021,Total - PMPM,MCO Acute Care,285.51,pmpm
+2022,expenditures,2021,Total - PMPM,CHOICES,5196.32,pmpm
+2022,expenditures,2021,Total - PMPM,Acute Care & CHOICES,368.65,pmpm
+2022,expenditures,2021,Total - PMPM,Pharmacy,70.94,pmpm
+2022,expenditures,2021,Total - PMPM,Total,439.59,pmpm
+2022,expenditures,2021,Member Months,MCO Acute Care,18102764.0,member_months
+2022,expenditures,2021,Member Months,CHOICES,311736.0,member_months
+2022,expenditures,2021,Member Months,Acute Care & CHOICES,18414500.0,member_months
+2022,expenditures,2021,Member Months,Pharmacy,18414600.0,member_months
+2022,expenditures,2021,Member Months,Total,18414500.0,member_months
+2022,expenditures,2022,East,MCO Acute Care,1903857368.0,dollars
+2022,expenditures,2022,East,CHOICES,607740348.0,dollars
+2022,expenditures,2022,East,Acute Care & CHOICES,2511597716.0,dollars
+2022,expenditures,2022,East,Pharmacy,605529333.0,dollars
+2022,expenditures,2022,East,Total,3117127050.0,dollars
+2022,expenditures,2022,Middle,MCO Acute Care,1930185957.0,dollars
+2022,expenditures,2022,Middle,CHOICES,596237791.0,dollars
+2022,expenditures,2022,Middle,Acute Care & CHOICES,2526423747.0,dollars
+2022,expenditures,2022,Middle,Pharmacy,471736004.0,dollars
+2022,expenditures,2022,Middle,Total,2998159751.0,dollars
+2022,expenditures,2022,West,MCO Acute Care,1396977275.0,dollars
+2022,expenditures,2022,West,CHOICES,475789965.0,dollars
+2022,expenditures,2022,West,Acute Care & CHOICES,1872767240.0,dollars
+2022,expenditures,2022,West,Pharmacy,331316207.0,dollars
+2022,expenditures,2022,West,Total,2204083448.0,dollars
+2022,expenditures,2022,TennCare Select,MCO Acute Care,309332972.0,dollars
+2022,expenditures,2022,TennCare Select,Acute Care & CHOICES,309332972.0,dollars
+2022,expenditures,2022,TennCare Select,Total,309332972.0,dollars
+2022,expenditures,2022,Total,MCO Acute Care,5540353572.0,dollars
+2022,expenditures,2022,Total,CHOICES,1679768104.0,dollars
+2022,expenditures,2022,Total,Acute Care & CHOICES,7220121676.0,dollars
+2022,expenditures,2022,Total,Pharmacy,1408581545.0,dollars
+2022,expenditures,2022,Total,Total,8628703221.0,dollars
+2022,expenditures,2022,Total - PMPM,MCO Acute Care,288.44,pmpm
+2022,expenditures,2022,Total - PMPM,CHOICES,5315.63,pmpm
+2022,expenditures,2022,Total - PMPM,Acute Care & CHOICES,369.8,pmpm
+2022,expenditures,2022,Total - PMPM,Pharmacy,71.92,pmpm
+2022,expenditures,2022,Total - PMPM,Total,441.95,pmpm
+2022,expenditures,2022,Member Months,MCO Acute Care,19208315.0,member_months
+2022,expenditures,2022,Member Months,CHOICES,316005.0,member_months
+2022,expenditures,2022,Member Months,Acute Care & CHOICES,19524320.0,member_months
+2022,expenditures,2022,Member Months,Pharmacy,19586179.0,member_months
+2022,expenditures,2022,Member Months,Total,19524320.0,member_months
+2022,directed_total,2021,East,MCO Acute Care,240803122.0,dollars
+2022,directed_total,2021,East,CHOICES,5726726.0,dollars
+2022,directed_total,2021,East,Acute Care & CHOICES,246529847.0,dollars
+2022,directed_total,2021,Middle,MCO Acute Care,321988774.0,dollars
+2022,directed_total,2021,Middle,CHOICES,6698374.0,dollars
+2022,directed_total,2021,Middle,Acute Care & CHOICES,328687148.0,dollars
+2022,directed_total,2021,West,MCO Acute Care,199035831.0,dollars
+2022,directed_total,2021,West,CHOICES,4480919.0,dollars
+2022,directed_total,2021,West,Acute Care & CHOICES,203516750.0,dollars
+2022,directed_total,2021,TennCare Select,MCO Acute Care,4009056.0,dollars
+2022,directed_total,2021,TennCare Select,Acute Care & CHOICES,4009056.0,dollars
+2022,directed_total,2021,Total,MCO Acute Care,765836783.0,dollars
+2022,directed_total,2021,Total,CHOICES,16906019.0,dollars
+2022,directed_total,2021,Total,Acute Care & CHOICES,782742802.0,dollars
+2022,directed_total,2021,Total - PMPM,MCO Acute Care,42.3,pmpm
+2022,directed_total,2021,Total - PMPM,CHOICES,54.23,pmpm
+2022,directed_total,2021,Total - PMPM,Acute Care & CHOICES,42.51,pmpm
+2022,directed_total,2021,Member Months,MCO Acute Care,18102764.0,member_months
+2022,directed_total,2021,Member Months,CHOICES,311736.0,member_months
+2022,directed_total,2021,Member Months,Acute Care & CHOICES,18414500.0,member_months
+2022,directed_total,2022,East,MCO Acute Care,256266102.0,dollars
+2022,directed_total,2022,East,CHOICES,2329762.0,dollars
+2022,directed_total,2022,East,Acute Care & CHOICES,258595864.0,dollars
+2022,directed_total,2022,Middle,MCO Acute Care,354165560.0,dollars
+2022,directed_total,2022,Middle,CHOICES,6544784.0,dollars
+2022,directed_total,2022,Middle,Acute Care & CHOICES,360710344.0,dollars
+2022,directed_total,2022,West,MCO Acute Care,212715561.0,dollars
+2022,directed_total,2022,West,CHOICES,2011842.0,dollars
+2022,directed_total,2022,West,Acute Care & CHOICES,214727404.0,dollars
+2022,directed_total,2022,TennCare Select,MCO Acute Care,4256529.0,dollars
+2022,directed_total,2022,TennCare Select,Acute Care & CHOICES,4256529.0,dollars
+2022,directed_total,2022,Total,MCO Acute Care,827403751.0,dollars
+2022,directed_total,2022,Total,CHOICES,10886389.0,dollars
+2022,directed_total,2022,Total,Acute Care & CHOICES,838290141.0,dollars
+2022,directed_total,2022,Total - PMPM,MCO Acute Care,43.08,pmpm
+2022,directed_total,2022,Total - PMPM,CHOICES,34.45,pmpm
+2022,directed_total,2022,Total - PMPM,Acute Care & CHOICES,42.94,pmpm
+2022,directed_total,2022,Member Months,MCO Acute Care,19208315.0,member_months
+2022,directed_total,2022,Member Months,CHOICES,316005.0,member_months
+2022,directed_total,2022,Member Months,Acute Care & CHOICES,19524320.0,member_months
+2022,acute_pmpm_excl_rx,2021,Disabled,East,953.51,pmpm
+2022,acute_pmpm_excl_rx,2021,Disabled,Middle,1086.04,pmpm
+2022,acute_pmpm_excl_rx,2021,Disabled,West,1028.89,pmpm
+2022,acute_pmpm_excl_rx,2021,Disabled,MCO Total,1017.36,pmpm
+2022,acute_pmpm_excl_rx,2021,Disabled,TennCare Select,945.53,pmpm
+2022,acute_pmpm_excl_rx,2021,Disabled,NC + TCS,1004.34,pmpm
+2022,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,East,150.02,pmpm
+2022,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,Middle,202.82,pmpm
+2022,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,West,174.94,pmpm
+2022,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,MCO Total,173.23,pmpm
+2022,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,TennCare Select,225.69,pmpm
+2022,acute_pmpm_excl_rx,2021,Duals/Waiver Duals,NC + TCS,174.37,pmpm
+2022,acute_pmpm_excl_rx,2021,All Eligibility Groups,East,282.91,pmpm
+2022,acute_pmpm_excl_rx,2021,All Eligibility Groups,Middle,278.72,pmpm
+2022,acute_pmpm_excl_rx,2021,All Eligibility Groups,West,263.64,pmpm
+2022,acute_pmpm_excl_rx,2021,All Eligibility Groups,MCO Total,275.94,pmpm
+2022,acute_pmpm_excl_rx,2021,All Eligibility Groups,TennCare Select,550.02,pmpm
+2022,acute_pmpm_excl_rx,2021,All Eligibility Groups,NC + TCS,285.51,pmpm
+2022,acute_pmpm_excl_rx,2021,All Eligibility Groups,CoverKids,204.0,pmpm
+2022,acute_pmpm_excl_rx,2021,Member Months,East,6188603.0,member_months
+2022,acute_pmpm_excl_rx,2021,Member Months,Middle,6345812.0,member_months
+2022,acute_pmpm_excl_rx,2021,Member Months,West,4936083.0,member_months
+2022,acute_pmpm_excl_rx,2021,Member Months,MCO Total,17470498.0,member_months
+2022,acute_pmpm_excl_rx,2021,Member Months,TennCare Select,632266.0,member_months
+2022,acute_pmpm_excl_rx,2021,Member Months,NC + TCS,18102764.0,member_months
+2022,acute_pmpm_excl_rx,2021,Member Months,CoverKids,525522.0,member_months
+2022,acute_pmpm_incl_rx,2021,Disabled,East,1345.58,pmpm
+2022,acute_pmpm_incl_rx,2021,Disabled,Middle,1430.58,pmpm
+2022,acute_pmpm_incl_rx,2021,Disabled,West,1330.63,pmpm
+2022,acute_pmpm_incl_rx,2021,Disabled,MCO Total,1365.71,pmpm
+2022,acute_pmpm_incl_rx,2021,Disabled,TennCare Select,1293.89,pmpm
+2022,acute_pmpm_incl_rx,2021,Disabled,NC + TCS,1352.69,pmpm
+2022,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,East,151.99,pmpm
+2022,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,Middle,205.49,pmpm
+2022,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,West,176.85,pmpm
+2022,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,MCO Total,175.4,pmpm
+2022,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,TennCare Select,227.86,pmpm
+2022,acute_pmpm_incl_rx,2021,Duals/Waiver Duals,NC + TCS,176.55,pmpm
+2022,acute_pmpm_incl_rx,2021,All Eligibility Groups,East,368.46,pmpm
+2022,acute_pmpm_incl_rx,2021,All Eligibility Groups,Middle,343.52,pmpm
+2022,acute_pmpm_incl_rx,2021,All Eligibility Groups,West,324.3,pmpm
+2022,acute_pmpm_incl_rx,2021,All Eligibility Groups,MCO Total,346.88,pmpm
+2022,acute_pmpm_incl_rx,2021,All Eligibility Groups,TennCare Select,620.96,pmpm
+2022,acute_pmpm_incl_rx,2021,All Eligibility Groups,NC + TCS,356.45,pmpm
+2022,acute_pmpm_incl_rx,2021,All Eligibility Groups,CoverKids,238.37,pmpm
+2022,acute_pmpm_incl_rx,2021,Member Months,East,6188603.0,member_months
+2022,acute_pmpm_incl_rx,2021,Member Months,Middle,6345812.0,member_months
+2022,acute_pmpm_incl_rx,2021,Member Months,West,4936083.0,member_months
+2022,acute_pmpm_incl_rx,2021,Member Months,MCO Total,17470498.0,member_months
+2022,acute_pmpm_incl_rx,2021,Member Months,TennCare Select,632266.0,member_months
+2022,acute_pmpm_incl_rx,2021,Member Months,NC + TCS,18102764.0,member_months
+2022,acute_pmpm_incl_rx,2021,Member Months,CoverKids,525522.0,member_months
+2022,acute_pmpm_excl_rx,2022,Disabled,East,999.92,pmpm
+2022,acute_pmpm_excl_rx,2022,Disabled,Middle,1129.81,pmpm
+2022,acute_pmpm_excl_rx,2022,Disabled,West,1051.9,pmpm
+2022,acute_pmpm_excl_rx,2022,Disabled,MCO Total,1055.98,pmpm
+2022,acute_pmpm_excl_rx,2022,Disabled,TennCare Select,963.88,pmpm
+2022,acute_pmpm_excl_rx,2022,Disabled,NC + TCS,1040.75,pmpm
+2022,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,East,165.55,pmpm
+2022,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,Middle,212.29,pmpm
+2022,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,West,186.65,pmpm
+2022,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,MCO Total,185.92,pmpm
+2022,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,TennCare Select,230.58,pmpm
+2022,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,NC + TCS,186.15,pmpm
+2022,acute_pmpm_excl_rx,2022,All Eligibility Groups,East,283.15,pmpm
+2022,acute_pmpm_excl_rx,2022,All Eligibility Groups,Middle,266.35,pmpm
+2022,acute_pmpm_excl_rx,2022,All Eligibility Groups,West,280.34,pmpm
+2022,acute_pmpm_excl_rx,2022,All Eligibility Groups,MCO Total,563.72,pmpm
+2022,acute_pmpm_excl_rx,2022,All Eligibility Groups,TennCare Select,288.44,pmpm
+2022,acute_pmpm_excl_rx,2022,All Eligibility Groups,NC + TCS,226.14,pmpm
+2022,acute_pmpm_excl_rx,2022,Member Months,East,6816805.0,member_months
+2022,acute_pmpm_excl_rx,2022,Member Months,Middle,5244983.0,member_months
+2022,acute_pmpm_excl_rx,2022,Member Months,West,18659580.0,member_months
+2022,acute_pmpm_excl_rx,2022,Member Months,MCO Total,548735.0,member_months
+2022,acute_pmpm_excl_rx,2022,Member Months,TennCare Select,19208315.0,member_months
+2022,acute_pmpm_excl_rx,2022,Member Months,NC + TCS,571418.0,member_months
+2022,acute_pmpm_incl_rx,2022,Disabled,East,1403.11,pmpm
+2022,acute_pmpm_incl_rx,2022,Disabled,Middle,1480.69,pmpm
+2022,acute_pmpm_incl_rx,2022,Disabled,West,1365.09,pmpm
+2022,acute_pmpm_incl_rx,2022,Disabled,MCO Total,1415.08,pmpm
+2022,acute_pmpm_incl_rx,2022,Disabled,TennCare Select,1322.97,pmpm
+2022,acute_pmpm_incl_rx,2022,Disabled,NC + TCS,1399.84,pmpm
+2022,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,East,167.58,pmpm
+2022,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,Middle,215.04,pmpm
+2022,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,West,188.61,pmpm
+2022,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,MCO Total,188.16,pmpm
+2022,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,TennCare Select,232.82,pmpm
+2022,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,NC + TCS,188.39,pmpm
+2022,acute_pmpm_incl_rx,2022,All Eligibility Groups,East,375.92,pmpm
+2022,acute_pmpm_incl_rx,2022,All Eligibility Groups,Middle,349.1,pmpm
+2022,acute_pmpm_incl_rx,2022,All Eligibility Groups,West,326.56,pmpm
+2022,acute_pmpm_incl_rx,2022,All Eligibility Groups,MCO Total,352.26,pmpm
+2022,acute_pmpm_incl_rx,2022,All Eligibility Groups,TennCare Select,635.64,pmpm
+2022,acute_pmpm_incl_rx,2022,All Eligibility Groups,NC + TCS,360.35,pmpm
+2022,acute_pmpm_incl_rx,2022,All Eligibility Groups,CoverKids,262.02,pmpm
+2022,acute_pmpm_incl_rx,2022,Member Months,East,6597792.0,member_months
+2022,acute_pmpm_incl_rx,2022,Member Months,Middle,6816805.0,member_months
+2022,acute_pmpm_incl_rx,2022,Member Months,West,5244983.0,member_months
+2022,acute_pmpm_incl_rx,2022,Member Months,MCO Total,18659580.0,member_months
+2022,acute_pmpm_incl_rx,2022,Member Months,TennCare Select,548735.0,member_months
+2022,acute_pmpm_incl_rx,2022,Member Months,NC + TCS,19208315.0,member_months
+2022,acute_pmpm_incl_rx,2022,Member Months,CoverKids,571418.0,member_months
+2023,expenditures,2022,East,MCO Acute Care,1922364474.0,dollars
+2023,expenditures,2022,East,CHOICES,588242357.0,dollars
+2023,expenditures,2022,East,Acute Care & CHOICES,2510606831.0,dollars
+2023,expenditures,2022,East,Pharmacy,651695131.0,dollars
+2023,expenditures,2022,East,Total,3162301962.0,dollars
+2023,expenditures,2022,Middle,MCO Acute Care,1957602925.0,dollars
+2023,expenditures,2022,Middle,CHOICES,577740466.0,dollars
+2023,expenditures,2022,Middle,Acute Care & CHOICES,2535343390.0,dollars
+2023,expenditures,2022,Middle,Pharmacy,496946455.0,dollars
+2023,expenditures,2022,Middle,Total,3032289845.0,dollars
+2023,expenditures,2022,West,MCO Acute Care,1411520638.0,dollars
+2023,expenditures,2022,West,CHOICES,452924707.0,dollars
+2023,expenditures,2022,West,Acute Care & CHOICES,1864445345.0,dollars
+2023,expenditures,2022,West,Pharmacy,349655499.0,dollars
+2023,expenditures,2022,West,Total,2214100844.0,dollars
+2023,expenditures,2022,TennCare Select,MCO Acute Care,313674696.0,dollars
+2023,expenditures,2022,TennCare Select,Acute Care & CHOICES,313674696.0,dollars
+2023,expenditures,2022,TennCare Select,Total,313674696.0,dollars
+2023,expenditures,2022,Total,MCO Acute Care,5605162733.0,dollars
+2023,expenditures,2022,Total,CHOICES,1618907530.0,dollars
+2023,expenditures,2022,Total,Acute Care & CHOICES,7224070263.0,dollars
+2023,expenditures,2022,Total,Pharmacy,1498297085.0,dollars
+2023,expenditures,2022,Total,Total,8722367348.0,dollars
+2023,expenditures,2022,Total - PMPM,MCO Acute Care,288.39,pmpm
+2023,expenditures,2022,Total - PMPM,CHOICES,5401.79,pmpm
+2023,expenditures,2022,Total - PMPM,Acute Care & CHOICES,366.04,pmpm
+2023,expenditures,2022,Total - PMPM,Pharmacy,75.91,pmpm
+2023,expenditures,2022,Total - PMPM,Total,441.96,pmpm
+2023,expenditures,2022,Member Months,MCO Acute Care,19435973.0,member_months
+2023,expenditures,2022,Member Months,CHOICES,299698.0,member_months
+2023,expenditures,2022,Member Months,Acute Care & CHOICES,19735672.0,member_months
+2023,expenditures,2022,Member Months,Pharmacy,19737047.0,member_months
+2023,expenditures,2022,Member Months,Total,19735672.0,member_months
+2023,expenditures,2023,East,MCO Acute Care,2017735839.0,dollars
+2023,expenditures,2023,East,CHOICES,613728147.0,dollars
+2023,expenditures,2023,East,Acute Care & CHOICES,2631463986.0,dollars
+2023,expenditures,2023,East,Pharmacy,701395556.0,dollars
+2023,expenditures,2023,East,Total,3332859542.0,dollars
+2023,expenditures,2023,Middle,MCO Acute Care,2066362740.0,dollars
+2023,expenditures,2023,Middle,CHOICES,601944419.0,dollars
+2023,expenditures,2023,Middle,Acute Care & CHOICES,2668307160.0,dollars
+2023,expenditures,2023,Middle,Pharmacy,527581613.0,dollars
+2023,expenditures,2023,Middle,Total,3195888773.0,dollars
+2023,expenditures,2023,West,MCO Acute Care,1445212722.0,dollars
+2023,expenditures,2023,West,CHOICES,488996487.0,dollars
+2023,expenditures,2023,West,Acute Care & CHOICES,1934209209.0,dollars
+2023,expenditures,2023,West,Pharmacy,367903395.0,dollars
+2023,expenditures,2023,West,Total,2302112604.0,dollars
+2023,expenditures,2023,TennCare Select,MCO Acute Care,288906070.0,dollars
+2023,expenditures,2023,TennCare Select,Acute Care & CHOICES,288906070.0,dollars
+2023,expenditures,2023,TennCare Select,Total,288906070.0,dollars
+2023,expenditures,2023,Total,MCO Acute Care,5818217372.0,dollars
+2023,expenditures,2023,Total,CHOICES,1704669053.0,dollars
+2023,expenditures,2023,Total,Acute Care & CHOICES,7522886425.0,dollars
+2023,expenditures,2023,Total,Pharmacy,1596880564.0,dollars
+2023,expenditures,2023,Total,Total,9119766989.0,dollars
+2023,expenditures,2023,Total - PMPM,MCO Acute Care,285.37,pmpm
+2023,expenditures,2023,Total - PMPM,CHOICES,5493.27,pmpm
+2023,expenditures,2023,Total - PMPM,Acute Care & CHOICES,363.45,pmpm
+2023,expenditures,2023,Total - PMPM,Pharmacy,77.17,pmpm
+2023,expenditures,2023,Total - PMPM,Total,440.6,pmpm
+2023,expenditures,2023,Member Months,MCO Acute Care,20388269.0,member_months
+2023,expenditures,2023,Member Months,CHOICES,310319.0,member_months
+2023,expenditures,2023,Member Months,Acute Care & CHOICES,20698589.0,member_months
+2023,expenditures,2023,Member Months,Pharmacy,20693903.0,member_months
+2023,expenditures,2023,Member Months,Total,20698589.0,member_months
+2023,directed_total,2022,East,MCO Acute Care,216533713.0,dollars
+2023,directed_total,2022,East,CHOICES,3913504.0,dollars
+2023,directed_total,2022,East,Acute Care & CHOICES,220447216.0,dollars
+2023,directed_total,2022,Middle,MCO Acute Care,324629350.0,dollars
+2023,directed_total,2022,Middle,CHOICES,5213972.0,dollars
+2023,directed_total,2022,Middle,Acute Care & CHOICES,329843322.0,dollars
+2023,directed_total,2022,West,MCO Acute Care,176399323.0,dollars
+2023,directed_total,2022,West,CHOICES,2929659.0,dollars
+2023,directed_total,2022,West,Acute Care & CHOICES,179328982.0,dollars
+2023,directed_total,2022,TennCare Select,MCO Acute Care,1185133.0,dollars
+2023,directed_total,2022,TennCare Select,Acute Care & CHOICES,1185133.0,dollars
+2023,directed_total,2022,Total,MCO Acute Care,718747518.0,dollars
+2023,directed_total,2022,Total,CHOICES,12057135.0,dollars
+2023,directed_total,2022,Total,Acute Care & CHOICES,730804653.0,dollars
+2023,directed_total,2022,Total - PMPM,MCO Acute Care,36.98,pmpm
+2023,directed_total,2022,Total - PMPM,CHOICES,40.23,pmpm
+2023,directed_total,2022,Total - PMPM,Acute Care & CHOICES,37.03,pmpm
+2023,directed_total,2022,Member Months,MCO Acute Care,19435973.0,member_months
+2023,directed_total,2022,Member Months,CHOICES,299698.0,member_months
+2023,directed_total,2022,Member Months,Acute Care & CHOICES,19735672.0,member_months
+2023,directed_total,2023,East,MCO Acute Care,248277307.0,dollars
+2023,directed_total,2023,East,CHOICES,4280780.0,dollars
+2023,directed_total,2023,East,Acute Care & CHOICES,252558087.0,dollars
+2023,directed_total,2023,Middle,MCO Acute Care,365471129.0,dollars
+2023,directed_total,2023,Middle,CHOICES,5441932.0,dollars
+2023,directed_total,2023,Middle,Acute Care & CHOICES,370913061.0,dollars
+2023,directed_total,2023,West,MCO Acute Care,187391646.0,dollars
+2023,directed_total,2023,West,CHOICES,3070091.0,dollars
+2023,directed_total,2023,West,Acute Care & CHOICES,190461737.0,dollars
+2023,directed_total,2023,TennCare Select,MCO Acute Care,2777679.0,dollars
+2023,directed_total,2023,TennCare Select,Acute Care & CHOICES,2777679.0,dollars
+2023,directed_total,2023,Total,MCO Acute Care,803917761.0,dollars
+2023,directed_total,2023,Total,CHOICES,12792803.0,dollars
+2023,directed_total,2023,Total,Acute Care & CHOICES,816710563.0,dollars
+2023,directed_total,2023,Total - PMPM,MCO Acute Care,39.43,pmpm
+2023,directed_total,2023,Total - PMPM,CHOICES,41.22,pmpm
+2023,directed_total,2023,Total - PMPM,Acute Care & CHOICES,39.46,pmpm
+2023,directed_total,2023,Member Months,MCO Acute Care,20388269.0,member_months
+2023,directed_total,2023,Member Months,CHOICES,310319.0,member_months
+2023,directed_total,2023,Member Months,Acute Care & CHOICES,20698589.0,member_months
+2023,acute_pmpm_excl_rx,2022,Medicaid (TANF & Related),East,236.87,pmpm
+2023,acute_pmpm_excl_rx,2022,Medicaid (TANF & Related),Middle,231.26,pmpm
+2023,acute_pmpm_excl_rx,2022,Medicaid (TANF & Related),West,200.99,pmpm
+2023,acute_pmpm_excl_rx,2022,Medicaid (TANF & Related),MCO Total,224.76,pmpm
+2023,acute_pmpm_excl_rx,2022,Medicaid (TANF & Related),TennCare Select,181.24,pmpm
+2023,acute_pmpm_excl_rx,2022,Medicaid (TANF & Related),NC + TCS,223.9,pmpm
+2023,acute_pmpm_excl_rx,2022,Disabled,East,983.1,pmpm
+2023,acute_pmpm_excl_rx,2022,Disabled,Middle,1110.12,pmpm
+2023,acute_pmpm_excl_rx,2022,Disabled,West,1035.23,pmpm
+2023,acute_pmpm_excl_rx,2022,Disabled,MCO Total,1038.53,pmpm
+2023,acute_pmpm_excl_rx,2022,Disabled,TennCare Select,899.53,pmpm
+2023,acute_pmpm_excl_rx,2022,Disabled,NC + TCS,1015.36,pmpm
+2023,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,East,166.18,pmpm
+2023,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,Middle,213.96,pmpm
+2023,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,West,188.15,pmpm
+2023,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,MCO Total,187.13,pmpm
+2023,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,TennCare Select,217.52,pmpm
+2023,acute_pmpm_excl_rx,2022,Duals/Waiver Duals,NC + TCS,187.78,pmpm
+2023,acute_pmpm_excl_rx,2022,All Eligibility Groups,East,288.98,pmpm
+2023,acute_pmpm_excl_rx,2022,All Eligibility Groups,Middle,284.73,pmpm
+2023,acute_pmpm_excl_rx,2022,All Eligibility Groups,West,267.3,pmpm
+2023,acute_pmpm_excl_rx,2022,All Eligibility Groups,MCO Total,281.34,pmpm
+2023,acute_pmpm_excl_rx,2022,All Eligibility Groups,TennCare Select,499.56,pmpm
+2023,acute_pmpm_excl_rx,2022,All Eligibility Groups,NC + TCS,288.39,pmpm
+2023,acute_pmpm_excl_rx,2022,All Eligibility Groups,CoverKids,210.42,pmpm
+2023,acute_pmpm_excl_rx,2022,Member Months,East,6652162.0,member_months
+2023,acute_pmpm_excl_rx,2022,Member Months,Middle,6875265.0,member_months
+2023,acute_pmpm_excl_rx,2022,Member Months,West,5280640.0,member_months
+2023,acute_pmpm_excl_rx,2022,Member Months,MCO Total,18808067.0,member_months
+2023,acute_pmpm_excl_rx,2022,Member Months,TennCare Select,627907.0,member_months
+2023,acute_pmpm_excl_rx,2022,Member Months,NC + TCS,19435973.0,member_months
+2023,acute_pmpm_excl_rx,2022,Member Months,CoverKids,533949.0,member_months
+2023,acute_pmpm_incl_rx,2022,Medicaid (TANF & Related),East,306.02,pmpm
+2023,acute_pmpm_incl_rx,2022,Medicaid (TANF & Related),Middle,280.82,pmpm
+2023,acute_pmpm_incl_rx,2022,Medicaid (TANF & Related),West,241.41,pmpm
+2023,acute_pmpm_incl_rx,2022,Medicaid (TANF & Related),MCO Total,278.51,pmpm
+2023,acute_pmpm_incl_rx,2022,Medicaid (TANF & Related),TennCare Select,235.0,pmpm
+2023,acute_pmpm_incl_rx,2022,Medicaid (TANF & Related),NC + TCS,277.66,pmpm
+2023,acute_pmpm_incl_rx,2022,Disabled,East,1410.67,pmpm
+2023,acute_pmpm_incl_rx,2022,Disabled,Middle,1465.4,pmpm
+2023,acute_pmpm_incl_rx,2022,Disabled,West,1345.13,pmpm
+2023,acute_pmpm_incl_rx,2022,Disabled,MCO Total,1405.79,pmpm
+2023,acute_pmpm_incl_rx,2022,Disabled,TennCare Select,1266.79,pmpm
+2023,acute_pmpm_incl_rx,2022,Disabled,NC + TCS,1382.63,pmpm
+2023,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,East,168.93,pmpm
+2023,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,Middle,216.09,pmpm
+2023,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,West,190.36,pmpm
+2023,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,MCO Total,189.53,pmpm
+2023,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,TennCare Select,219.92,pmpm
+2023,acute_pmpm_incl_rx,2022,Duals/Waiver Duals,NC + TCS,190.18,pmpm
+2023,acute_pmpm_incl_rx,2022,All Eligibility Groups,East,383.0,pmpm
+2023,acute_pmpm_incl_rx,2022,All Eligibility Groups,Middle,352.97,pmpm
+2023,acute_pmpm_incl_rx,2022,All Eligibility Groups,West,330.6,pmpm
+2023,acute_pmpm_incl_rx,2022,All Eligibility Groups,MCO Total,357.25,pmpm
+2023,acute_pmpm_incl_rx,2022,All Eligibility Groups,TennCare Select,575.47,pmpm
+2023,acute_pmpm_incl_rx,2022,All Eligibility Groups,NC + TCS,364.3,pmpm
+2023,acute_pmpm_incl_rx,2022,All Eligibility Groups,CoverKids,251.77,pmpm
+2023,acute_pmpm_incl_rx,2022,Member Months,East,6652162.0,member_months
+2023,acute_pmpm_incl_rx,2022,Member Months,Middle,6875265.0,member_months
+2023,acute_pmpm_incl_rx,2022,Member Months,West,5280640.0,member_months
+2023,acute_pmpm_incl_rx,2022,Member Months,MCO Total,18808067.0,member_months
+2023,acute_pmpm_incl_rx,2022,Member Months,TennCare Select,627907.0,member_months
+2023,acute_pmpm_incl_rx,2022,Member Months,NC + TCS,19435973.0,member_months
+2023,acute_pmpm_incl_rx,2022,Member Months,CoverKids,533949.0,member_months
+2023,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),East,240.73,pmpm
+2023,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),Middle,235.02,pmpm
+2023,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),West,198.59,pmpm
+2023,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),MCO Total,226.91,pmpm
+2023,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),TennCare Select,183.6,pmpm
+2023,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),NC + TCS,226.1,pmpm
+2023,acute_pmpm_excl_rx,2023,Disabled,East,990.52,pmpm
+2023,acute_pmpm_excl_rx,2023,Disabled,Middle,1100.67,pmpm
+2023,acute_pmpm_excl_rx,2023,Disabled,West,1040.49,pmpm
+2023,acute_pmpm_excl_rx,2023,Disabled,MCO Total,1040.3,pmpm
+2023,acute_pmpm_excl_rx,2023,Disabled,TennCare Select,905.94,pmpm
+2023,acute_pmpm_excl_rx,2023,Disabled,NC + TCS,1019.31,pmpm
+2023,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,East,162.97,pmpm
+2023,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,Middle,208.15,pmpm
+2023,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,West,185.35,pmpm
+2023,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,MCO Total,183.28,pmpm
+2023,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,TennCare Select,220.26,pmpm
+2023,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,NC + TCS,183.49,pmpm
+2023,acute_pmpm_excl_rx,2023,All Eligibility Groups,East,288.48,pmpm
+2023,acute_pmpm_excl_rx,2023,All Eligibility Groups,Middle,283.52,pmpm
+2023,acute_pmpm_excl_rx,2023,All Eligibility Groups,West,261.54,pmpm
+2023,acute_pmpm_excl_rx,2023,All Eligibility Groups,MCO Total,279.14,pmpm
+2023,acute_pmpm_excl_rx,2023,All Eligibility Groups,TennCare Select,498.26,pmpm
+2023,acute_pmpm_excl_rx,2023,All Eligibility Groups,NC + TCS,285.37,pmpm
+2023,acute_pmpm_excl_rx,2023,All Eligibility Groups,CoverKids,204.19,pmpm
+2023,acute_pmpm_excl_rx,2023,Member Months,East,6994428.0,member_months
+2023,acute_pmpm_excl_rx,2023,Member Months,Middle,7288324.0,member_months
+2023,acute_pmpm_excl_rx,2023,Member Months,West,5525687.0,member_months
+2023,acute_pmpm_excl_rx,2023,Member Months,MCO Total,19808438.0,member_months
+2023,acute_pmpm_excl_rx,2023,Member Months,TennCare Select,579831.0,member_months
+2023,acute_pmpm_excl_rx,2023,Member Months,NC + TCS,20388269.0,member_months
+2023,acute_pmpm_excl_rx,2023,Member Months,CoverKids,494610.0,member_months
+2023,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),East,313.29,pmpm
+2023,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),Middle,287.11,pmpm
+2023,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),West,241.1,pmpm
+2023,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),MCO Total,283.4,pmpm
+2023,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),TennCare Select,240.1,pmpm
+2023,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),NC + TCS,282.59,pmpm
+2023,acute_pmpm_incl_rx,2023,Disabled,East,1430.11,pmpm
+2023,acute_pmpm_incl_rx,2023,Disabled,Middle,1462.8,pmpm
+2023,acute_pmpm_incl_rx,2023,Disabled,West,1359.94,pmpm
+2023,acute_pmpm_incl_rx,2023,Disabled,MCO Total,1417.96,pmpm
+2023,acute_pmpm_incl_rx,2023,Disabled,TennCare Select,1283.6,pmpm
+2023,acute_pmpm_incl_rx,2023,Disabled,NC + TCS,1396.97,pmpm
+2023,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,East,165.8,pmpm
+2023,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,Middle,210.34,pmpm
+2023,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,West,187.63,pmpm
+2023,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,MCO Total,185.76,pmpm
+2023,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,TennCare Select,222.73,pmpm
+2023,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,NC + TCS,185.97,pmpm
+2023,acute_pmpm_incl_rx,2023,All Eligibility Groups,East,384.54,pmpm
+2023,acute_pmpm_incl_rx,2023,All Eligibility Groups,Middle,353.02,pmpm
+2023,acute_pmpm_incl_rx,2023,All Eligibility Groups,West,324.95,pmpm
+2023,acute_pmpm_incl_rx,2023,All Eligibility Groups,MCO Total,356.31,pmpm
+2023,acute_pmpm_incl_rx,2023,All Eligibility Groups,TennCare Select,575.43,pmpm
+2023,acute_pmpm_incl_rx,2023,All Eligibility Groups,NC + TCS,362.54,pmpm
+2023,acute_pmpm_incl_rx,2023,All Eligibility Groups,CoverKids,248.56,pmpm
+2023,acute_pmpm_incl_rx,2023,Member Months,East,6994428.0,member_months
+2023,acute_pmpm_incl_rx,2023,Member Months,Middle,7288324.0,member_months
+2023,acute_pmpm_incl_rx,2023,Member Months,West,5525687.0,member_months
+2023,acute_pmpm_incl_rx,2023,Member Months,MCO Total,19808438.0,member_months
+2023,acute_pmpm_incl_rx,2023,Member Months,TennCare Select,579831.0,member_months
+2023,acute_pmpm_incl_rx,2023,Member Months,NC + TCS,20388269.0,member_months
+2023,acute_pmpm_incl_rx,2023,Member Months,CoverKids,494610.0,member_months
+2024,expenditures,2023,East,MCO Acute Care,2010553417.0,dollars
+2024,expenditures,2023,East,CHOICES,630924897.0,dollars
+2024,expenditures,2023,East,Acute Care & CHOICES,2641478314.0,dollars
+2024,expenditures,2023,East,Pharmacy,734348060.0,dollars
+2024,expenditures,2023,East,Total,3375826374.0,dollars
+2024,expenditures,2023,Middle,MCO Acute Care,2056083738.0,dollars
+2024,expenditures,2023,Middle,CHOICES,619657836.0,dollars
+2024,expenditures,2023,Middle,Acute Care & CHOICES,2675741574.0,dollars
+2024,expenditures,2023,Middle,Pharmacy,552221394.0,dollars
+2024,expenditures,2023,Middle,Total,3227962969.0,dollars
+2024,expenditures,2023,West,MCO Acute Care,1444003652.0,dollars
+2024,expenditures,2023,West,CHOICES,503236733.0,dollars
+2024,expenditures,2023,West,Acute Care & CHOICES,1947240385.0,dollars
+2024,expenditures,2023,West,Pharmacy,386050382.0,dollars
+2024,expenditures,2023,West,Total,2333290766.0,dollars
+2024,expenditures,2023,TennCare Select,MCO Acute Care,286389754.0,dollars
+2024,expenditures,2023,TennCare Select,Acute Care & CHOICES,286389754.0,dollars
+2024,expenditures,2023,TennCare Select,Total,286389754.0,dollars
+2024,expenditures,2023,Total,MCO Acute Care,5797030561.0,dollars
+2024,expenditures,2023,Total,CHOICES,1753819466.0,dollars
+2024,expenditures,2023,Total,Acute Care & CHOICES,7550850027.0,dollars
+2024,expenditures,2023,Total,Pharmacy,1672619836.0,dollars
+2024,expenditures,2023,Total,Total,9223469863.0,dollars
+2024,expenditures,2023,Total - PMPM,MCO Acute Care,283.54,pmpm
+2024,expenditures,2023,Total - PMPM,CHOICES,5637.63,pmpm
+2024,expenditures,2023,Total - PMPM,Acute Care & CHOICES,363.79,pmpm
+2024,expenditures,2023,Total - PMPM,Pharmacy,79.91,pmpm
+2024,expenditures,2023,Total - PMPM,Total,440.64,pmpm
+2024,expenditures,2023,Member Months,MCO Acute Care,20445033.0,member_months
+2024,expenditures,2023,Member Months,CHOICES,311091.0,member_months
+2024,expenditures,2023,Member Months,Acute Care & CHOICES,20756124.0,member_months
+2024,expenditures,2023,Member Months,Pharmacy,20932184.0,member_months
+2024,expenditures,2023,Member Months,Total,20932184.0,member_months
+2024,expenditures,2024,East,MCO Acute Care,1929616804.0,dollars
+2024,expenditures,2024,East,CHOICES,644264938.0,dollars
+2024,expenditures,2024,East,Acute Care & CHOICES,2573881742.0,dollars
+2024,expenditures,2024,East,Pharmacy,700491946.0,dollars
+2024,expenditures,2024,East,Total,3274373688.0,dollars
+2024,expenditures,2024,Middle,MCO Acute Care,1969672638.0,dollars
+2024,expenditures,2024,Middle,CHOICES,645434404.0,dollars
+2024,expenditures,2024,Middle,Acute Care & CHOICES,2615107042.0,dollars
+2024,expenditures,2024,Middle,Pharmacy,517309163.0,dollars
+2024,expenditures,2024,Middle,Total,3132416205.0,dollars
+2024,expenditures,2024,West,MCO Acute Care,1351469157.0,dollars
+2024,expenditures,2024,West,CHOICES,535904935.0,dollars
+2024,expenditures,2024,West,Acute Care & CHOICES,1887374092.0,dollars
+2024,expenditures,2024,West,Pharmacy,363135863.0,dollars
+2024,expenditures,2024,West,Total,2250509955.0,dollars
+2024,expenditures,2024,TennCare Select,MCO Acute Care,210993772.0,dollars
+2024,expenditures,2024,TennCare Select,Acute Care & CHOICES,210993772.0,dollars
+2024,expenditures,2024,TennCare Select,Total,210993772.0,dollars
+2024,expenditures,2024,Total,MCO Acute Care,5461752370.0,dollars
+2024,expenditures,2024,Total,CHOICES,1825604277.0,dollars
+2024,expenditures,2024,Total,Acute Care & CHOICES,7287356648.0,dollars
+2024,expenditures,2024,Total,Pharmacy,1580936972.0,dollars
+2024,expenditures,2024,Total,Total,8868293619.0,dollars
+2024,expenditures,2024,Total - PMPM,MCO Acute Care,294.18,pmpm
+2024,expenditures,2024,Total - PMPM,CHOICES,5932.02,pmpm
+2024,expenditures,2024,Total - PMPM,Acute Care & CHOICES,386.11,pmpm
+2024,expenditures,2024,Total - PMPM,Pharmacy,83.76,pmpm
+2024,expenditures,2024,Total - PMPM,Total,469.87,pmpm
+2024,expenditures,2024,Member Months,MCO Acute Care,18566108.0,member_months
+2024,expenditures,2024,Member Months,CHOICES,307754.0,member_months
+2024,expenditures,2024,Member Months,Acute Care & CHOICES,18873862.0,member_months
+2024,expenditures,2024,Member Months,Pharmacy,18873862.0,member_months
+2024,expenditures,2024,Member Months,Total,18873862.0,member_months
+2024,directed_add_on,2023,East,MCO Acute Care,241373011.0,dollars
+2024,directed_add_on,2023,East,CHOICES,3936793.0,dollars
+2024,directed_add_on,2023,East,Acute Care & CHOICES,245309804.0,dollars
+2024,directed_add_on,2023,Middle,MCO Acute Care,378801791.0,dollars
+2024,directed_add_on,2023,Middle,CHOICES,5589973.0,dollars
+2024,directed_add_on,2023,Middle,Acute Care & CHOICES,384391764.0,dollars
+2024,directed_add_on,2023,West,MCO Acute Care,193101164.0,dollars
+2024,directed_add_on,2023,West,CHOICES,3076043.0,dollars
+2024,directed_add_on,2023,West,Acute Care & CHOICES,196177207.0,dollars
+2024,directed_add_on,2023,TennCare Select,MCO Acute Care,3344247.0,dollars
+2024,directed_add_on,2023,TennCare Select,Acute Care & CHOICES,3344247.0,dollars
+2024,directed_add_on,2023,Total,MCO Acute Care,816620213.0,dollars
+2024,directed_add_on,2023,Total,CHOICES,12602809.0,dollars
+2024,directed_add_on,2023,Total,Acute Care & CHOICES,829223022.0,dollars
+2024,directed_add_on,2023,Total - PMPM,MCO Acute Care,39.94,pmpm
+2024,directed_add_on,2023,Total - PMPM,CHOICES,40.51,pmpm
+2024,directed_add_on,2023,Total - PMPM,Acute Care & CHOICES,39.95,pmpm
+2024,directed_add_on,2023,Member Months,MCO Acute Care,20445033.0,member_months
+2024,directed_add_on,2023,Member Months,CHOICES,311091.0,member_months
+2024,directed_add_on,2023,Member Months,Acute Care & CHOICES,20756124.0,member_months
+2024,directed_separate,2023,East,MCO Acute Care,63581860.0,dollars
+2024,directed_separate,2023,East,CHOICES,52380414.0,dollars
+2024,directed_separate,2023,East,Acute Care & CHOICES,115962273.0,dollars
+2024,directed_separate,2023,Middle,MCO Acute Care,66478474.0,dollars
+2024,directed_separate,2023,Middle,CHOICES,50151246.0,dollars
+2024,directed_separate,2023,Middle,Acute Care & CHOICES,116629720.0,dollars
+2024,directed_separate,2023,West,MCO Acute Care,50084753.0,dollars
+2024,directed_separate,2023,West,CHOICES,40201201.0,dollars
+2024,directed_separate,2023,West,Acute Care & CHOICES,90285954.0,dollars
+2024,directed_separate,2023,Total,MCO Acute Care,180145086.0,dollars
+2024,directed_separate,2023,Total,CHOICES,142732861.0,dollars
+2024,directed_separate,2023,Total,Acute Care & CHOICES,322877947.0,dollars
+2024,directed_separate,2023,Total - PMPM,MCO Acute Care,8.81,pmpm
+2024,directed_separate,2023,Total - PMPM,CHOICES,458.81,pmpm
+2024,directed_separate,2023,Total - PMPM,Acute Care & CHOICES,15.56,pmpm
+2024,directed_separate,2023,Member Months,MCO Acute Care,20445033.0,member_months
+2024,directed_separate,2023,Member Months,CHOICES,311091.0,member_months
+2024,directed_separate,2023,Member Months,Acute Care & CHOICES,20756124.0,member_months
+2024,directed_add_on,2024,East,MCO Acute Care,134475128.0,dollars
+2024,directed_add_on,2024,East,CHOICES,2165510.0,dollars
+2024,directed_add_on,2024,East,Acute Care & CHOICES,136640638.0,dollars
+2024,directed_add_on,2024,Middle,MCO Acute Care,204970345.0,dollars
+2024,directed_add_on,2024,Middle,CHOICES,3070475.0,dollars
+2024,directed_add_on,2024,Middle,Acute Care & CHOICES,208040820.0,dollars
+2024,directed_add_on,2024,West,MCO Acute Care,113447443.0,dollars
+2024,directed_add_on,2024,West,CHOICES,1866934.0,dollars
+2024,directed_add_on,2024,West,Acute Care & CHOICES,115314377.0,dollars
+2024,directed_add_on,2024,TennCare Select,MCO Acute Care,4132567.0,dollars
+2024,directed_add_on,2024,TennCare Select,Acute Care & CHOICES,4132567.0,dollars
+2024,directed_add_on,2024,Total,MCO Acute Care,457025483.0,dollars
+2024,directed_add_on,2024,Total,CHOICES,7102918.0,dollars
+2024,directed_add_on,2024,Total,Acute Care & CHOICES,464128401.0,dollars
+2024,directed_add_on,2024,Total - PMPM,MCO Acute Care,24.62,pmpm
+2024,directed_add_on,2024,Total - PMPM,CHOICES,23.08,pmpm
+2024,directed_add_on,2024,Total - PMPM,Acute Care & CHOICES,24.59,pmpm
+2024,directed_add_on,2024,Member Months,MCO Acute Care,18566108.0,member_months
+2024,directed_add_on,2024,Member Months,CHOICES,307754.0,member_months
+2024,directed_add_on,2024,Member Months,Acute Care & CHOICES,18873862.0,member_months
+2024,directed_separate,2024,East,MCO Acute Care,271625981.0,dollars
+2024,directed_separate,2024,East,CHOICES,50563071.0,dollars
+2024,directed_separate,2024,East,Acute Care & CHOICES,322189052.0,dollars
+2024,directed_separate,2024,Middle,MCO Acute Care,280666691.0,dollars
+2024,directed_separate,2024,Middle,CHOICES,49304538.0,dollars
+2024,directed_separate,2024,Middle,Acute Care & CHOICES,329971229.0,dollars
+2024,directed_separate,2024,West,MCO Acute Care,214055971.0,dollars
+2024,directed_separate,2024,West,CHOICES,40424317.0,dollars
+2024,directed_separate,2024,West,Acute Care & CHOICES,254480289.0,dollars
+2024,directed_separate,2024,TennCare Select,MCO Acute Care,643779.0,dollars
+2024,directed_separate,2024,TennCare Select,Acute Care & CHOICES,643779.0,dollars
+2024,directed_separate,2024,Total,MCO Acute Care,766992422.0,dollars
+2024,directed_separate,2024,Total,CHOICES,140291926.0,dollars
+2024,directed_separate,2024,Total,Acute Care & CHOICES,907284348.0,dollars
+2024,directed_separate,2024,Total - PMPM,MCO Acute Care,41.31,pmpm
+2024,directed_separate,2024,Total - PMPM,CHOICES,455.86,pmpm
+2024,directed_separate,2024,Total - PMPM,Acute Care & CHOICES,48.07,pmpm
+2024,directed_separate,2024,Member Months,MCO Acute Care,18566108.0,member_months
+2024,directed_separate,2024,Member Months,CHOICES,307754.0,member_months
+2024,directed_separate,2024,Member Months,Acute Care & CHOICES,18873862.0,member_months
+2024,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),East,239.19,pmpm
+2024,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),Middle,233.2,pmpm
+2024,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),West,197.52,pmpm
+2024,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),MCO Total,225.4,pmpm
+2024,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),TennCare Select,162.43,pmpm
+2024,acute_pmpm_excl_rx,2023,Medicaid (TANF & Related),NC + TCS,224.12,pmpm
+2024,acute_pmpm_excl_rx,2023,Disabled,East,997.42,pmpm
+2024,acute_pmpm_excl_rx,2023,Disabled,Middle,1106.73,pmpm
+2024,acute_pmpm_excl_rx,2023,Disabled,West,1048.32,pmpm
+2024,acute_pmpm_excl_rx,2023,Disabled,MCO Total,1047.23,pmpm
+2024,acute_pmpm_excl_rx,2023,Disabled,TennCare Select,874.5,pmpm
+2024,acute_pmpm_excl_rx,2023,Disabled,NC + TCS,1019.89,pmpm
+2024,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,East,163.99,pmpm
+2024,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,Middle,209.61,pmpm
+2024,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,West,186.92,pmpm
+2024,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,MCO Total,184.6,pmpm
+2024,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,TennCare Select,168.28,pmpm
+2024,acute_pmpm_excl_rx,2023,Duals/Waiver Duals,NC + TCS,184.24,pmpm
+2024,acute_pmpm_excl_rx,2023,All Eligibility Groups,East,287.54,pmpm
+2024,acute_pmpm_excl_rx,2023,All Eligibility Groups,Middle,282.19,pmpm
+2024,acute_pmpm_excl_rx,2023,All Eligibility Groups,West,261.4,pmpm
+2024,acute_pmpm_excl_rx,2023,All Eligibility Groups,MCO Total,278.28,pmpm
+2024,acute_pmpm_excl_rx,2023,All Eligibility Groups,TennCare Select,445.91,pmpm
+2024,acute_pmpm_excl_rx,2023,All Eligibility Groups,NC + TCS,283.54,pmpm
+2024,acute_pmpm_excl_rx,2023,All Eligibility Groups,CoverKids,220.51,pmpm
+2024,acute_pmpm_excl_rx,2023,Member Months,East,6992331.0,member_months
+2024,acute_pmpm_excl_rx,2023,Member Months,Middle,7286232.0,member_months
+2024,acute_pmpm_excl_rx,2023,Member Months,West,5524217.0,member_months
+2024,acute_pmpm_excl_rx,2023,Member Months,MCO Total,19802780.0,member_months
+2024,acute_pmpm_excl_rx,2023,Member Months,TennCare Select,642253.0,member_months
+2024,acute_pmpm_excl_rx,2023,Member Months,NC + TCS,20445033.0,member_months
+2024,acute_pmpm_excl_rx,2023,Member Months,CoverKids,499102.0,member_months
+2024,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),East,316.3,pmpm
+2024,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),Middle,286.9,pmpm
+2024,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),West,241.99,pmpm
+2024,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),MCO Total,284.6,pmpm
+2024,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),TennCare Select,221.64,pmpm
+2024,acute_pmpm_incl_rx,2023,Medicaid (TANF & Related),NC + TCS,283.32,pmpm
+2024,acute_pmpm_incl_rx,2023,Disabled,East,1438.33,pmpm
+2024,acute_pmpm_incl_rx,2023,Disabled,Middle,1466.86,pmpm
+2024,acute_pmpm_incl_rx,2023,Disabled,West,1368.07,pmpm
+2024,acute_pmpm_incl_rx,2023,Disabled,MCO Total,1424.02,pmpm
+2024,acute_pmpm_incl_rx,2023,Disabled,TennCare Select,1251.29,pmpm
+2024,acute_pmpm_incl_rx,2023,Disabled,NC + TCS,1396.67,pmpm
+2024,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,East,166.19,pmpm
+2024,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,Middle,211.4,pmpm
+2024,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,West,189.48,pmpm
+2024,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,MCO Total,186.77,pmpm
+2024,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,TennCare Select,170.45,pmpm
+2024,acute_pmpm_incl_rx,2023,Duals/Waiver Duals,NC + TCS,186.41,pmpm
+2024,acute_pmpm_incl_rx,2023,All Eligibility Groups,East,387.53,pmpm
+2024,acute_pmpm_incl_rx,2023,All Eligibility Groups,Middle,353.25,pmpm
+2024,acute_pmpm_incl_rx,2023,All Eligibility Groups,West,327.76,pmpm
+2024,acute_pmpm_incl_rx,2023,All Eligibility Groups,MCO Total,358.18,pmpm
+2024,acute_pmpm_incl_rx,2023,All Eligibility Groups,TennCare Select,525.82,pmpm
+2024,acute_pmpm_incl_rx,2023,All Eligibility Groups,NC + TCS,363.45,pmpm
+2024,acute_pmpm_incl_rx,2023,All Eligibility Groups,CoverKids,268.01,pmpm
+2024,acute_pmpm_incl_rx,2023,Member Months,East,6992331.0,member_months
+2024,acute_pmpm_incl_rx,2023,Member Months,Middle,7286232.0,member_months
+2024,acute_pmpm_incl_rx,2023,Member Months,West,5524217.0,member_months
+2024,acute_pmpm_incl_rx,2023,Member Months,MCO Total,19802780.0,member_months
+2024,acute_pmpm_incl_rx,2023,Member Months,TennCare Select,642253.0,member_months
+2024,acute_pmpm_incl_rx,2023,Member Months,NC + TCS,20445033.0,member_months
+2024,acute_pmpm_incl_rx,2023,Member Months,CoverKids,499102.0,member_months
+2024,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),East,252.96,pmpm
+2024,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),Middle,245.13,pmpm
+2024,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),West,202.12,pmpm
+2024,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),MCO Total,236.05,pmpm
+2024,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),TennCare Select,184.97,pmpm
+2024,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),NC + TCS,235.21,pmpm
+2024,acute_pmpm_excl_rx,2024,Disabled,East,1002.9,pmpm
+2024,acute_pmpm_excl_rx,2024,Disabled,Middle,1110.35,pmpm
+2024,acute_pmpm_excl_rx,2024,Disabled,West,1041.79,pmpm
+2024,acute_pmpm_excl_rx,2024,Disabled,MCO Total,1048.53,pmpm
+2024,acute_pmpm_excl_rx,2024,Disabled,TennCare Select,859.08,pmpm
+2024,acute_pmpm_excl_rx,2024,Disabled,NC + TCS,1024.85,pmpm
+2024,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,East,163.03,pmpm
+2024,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,Middle,197.21,pmpm
+2024,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,West,178.04,pmpm
+2024,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,MCO Total,177.93,pmpm
+2024,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,TennCare Select,170.68,pmpm
+2024,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,NC + TCS,177.88,pmpm
+2024,acute_pmpm_excl_rx,2024,All Eligibility Groups,East,301.43,pmpm
+2024,acute_pmpm_excl_rx,2024,All Eligibility Groups,Middle,294.59,pmpm
+2024,acute_pmpm_excl_rx,2024,All Eligibility Groups,West,268.95,pmpm
+2024,acute_pmpm_excl_rx,2024,All Eligibility Groups,MCO Total,289.89,pmpm
+2024,acute_pmpm_excl_rx,2024,All Eligibility Groups,TennCare Select,465.36,pmpm
+2024,acute_pmpm_excl_rx,2024,All Eligibility Groups,NC + TCS,294.18,pmpm
+2024,acute_pmpm_excl_rx,2024,All Eligibility Groups,CoverKids,233.23,pmpm
+2024,acute_pmpm_excl_rx,2024,Member Months,East,6401537.0,member_months
+2024,acute_pmpm_excl_rx,2024,Member Months,Middle,6686231.0,member_months
+2024,acute_pmpm_excl_rx,2024,Member Months,West,5024937.0,member_months
+2024,acute_pmpm_excl_rx,2024,Member Months,MCO Total,18112705.0,member_months
+2024,acute_pmpm_excl_rx,2024,Member Months,TennCare Select,453403.0,member_months
+2024,acute_pmpm_excl_rx,2024,Member Months,NC + TCS,18566108.0,member_months
+2024,acute_pmpm_excl_rx,2024,Member Months,CoverKids,466391.0,member_months
+2024,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),East,333.1,pmpm
+2024,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),Middle,300.68,pmpm
+2024,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),West,248.35,pmpm
+2024,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),MCO Total,297.55,pmpm
+2024,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),TennCare Select,246.46,pmpm
+2024,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),NC + TCS,296.7,pmpm
+2024,acute_pmpm_incl_rx,2024,Disabled,East,1475.22,pmpm
+2024,acute_pmpm_incl_rx,2024,Disabled,Middle,1495.76,pmpm
+2024,acute_pmpm_incl_rx,2024,Disabled,West,1388.73,pmpm
+2024,acute_pmpm_incl_rx,2024,Disabled,MCO Total,1454.34,pmpm
+2024,acute_pmpm_incl_rx,2024,Disabled,TennCare Select,1264.88,pmpm
+2024,acute_pmpm_incl_rx,2024,Disabled,NC + TCS,1430.65,pmpm
+2024,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,East,165.39,pmpm
+2024,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,Middle,199.13,pmpm
+2024,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,West,180.78,pmpm
+2024,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,MCO Total,180.26,pmpm
+2024,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,TennCare Select,173.01,pmpm
+2024,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,NC + TCS,180.21,pmpm
+2024,acute_pmpm_incl_rx,2024,All Eligibility Groups,East,406.41,pmpm
+2024,acute_pmpm_incl_rx,2024,All Eligibility Groups,Middle,368.89,pmpm
+2024,acute_pmpm_incl_rx,2024,All Eligibility Groups,West,338.26,pmpm
+2024,acute_pmpm_incl_rx,2024,All Eligibility Groups,MCO Total,373.66,pmpm
+2024,acute_pmpm_incl_rx,2024,All Eligibility Groups,TennCare Select,549.12,pmpm
+2024,acute_pmpm_incl_rx,2024,All Eligibility Groups,NC + TCS,377.94,pmpm
+2024,acute_pmpm_incl_rx,2024,All Eligibility Groups,CoverKids,283.2,pmpm
+2024,acute_pmpm_incl_rx,2024,Member Months,East,6401537.0,member_months
+2024,acute_pmpm_incl_rx,2024,Member Months,Middle,6686231.0,member_months
+2024,acute_pmpm_incl_rx,2024,Member Months,West,5024937.0,member_months
+2024,acute_pmpm_incl_rx,2024,Member Months,MCO Total,18112705.0,member_months
+2024,acute_pmpm_incl_rx,2024,Member Months,TennCare Select,453403.0,member_months
+2024,acute_pmpm_incl_rx,2024,Member Months,NC + TCS,18566108.0,member_months
+2024,acute_pmpm_incl_rx,2024,Member Months,CoverKids,466391.0,member_months
+2025,expenditures,2024,East,MCO Acute Care,1950529590.0,dollars
+2025,expenditures,2024,East,CHOICES,656493788.0,dollars
+2025,expenditures,2024,East,Acute Care & CHOICES,2607023378.0,dollars
+2025,expenditures,2024,East,Pharmacy,698670710.0,dollars
+2025,expenditures,2024,East,Total,3305694088.0,dollars
+2025,expenditures,2024,Middle,MCO Acute Care,1994247516.0,dollars
+2025,expenditures,2024,Middle,CHOICES,661047003.0,dollars
+2025,expenditures,2024,Middle,Acute Care & CHOICES,2655294519.0,dollars
+2025,expenditures,2024,Middle,Pharmacy,523499831.0,dollars
+2025,expenditures,2024,Middle,Total,3178794349.0,dollars
+2025,expenditures,2024,West,MCO Acute Care,1363864570.0,dollars
+2025,expenditures,2024,West,CHOICES,547770571.0,dollars
+2025,expenditures,2024,West,Acute Care & CHOICES,1911635142.0,dollars
+2025,expenditures,2024,West,Pharmacy,378366260.0,dollars
+2025,expenditures,2024,West,Total,2290001402.0,dollars
+2025,expenditures,2024,TennCare Select,MCO Acute Care,219611529.0,dollars
+2025,expenditures,2024,TennCare Select,Acute Care & CHOICES,219611529.0,dollars
+2025,expenditures,2024,TennCare Select,Total,219611529.0,dollars
+2025,expenditures,2024,Total - Paid,MCO Acute Care,5528253206.0,dollars
+2025,expenditures,2024,Total - Paid,CHOICES,1865311362.0,dollars
+2025,expenditures,2024,Total - Paid,Acute Care & CHOICES,7393564568.0,dollars
+2025,expenditures,2024,Total - Paid,Pharmacy,1600536801.0,dollars
+2025,expenditures,2024,Total - Paid,Total,8994101368.0,dollars
+2025,expenditures,2024,Total - PMPM,MCO Acute Care,297.96,pmpm
+2025,expenditures,2024,Total - PMPM,CHOICES,6027.65,pmpm
+2025,expenditures,2024,Total - PMPM,Acute Care & CHOICES,391.95,pmpm
+2025,expenditures,2024,Total - PMPM,Pharmacy,83.58,pmpm
+2025,expenditures,2024,Total - PMPM,Total,469.65,pmpm
+2025,expenditures,2024,Member Months,MCO Acute Care,18553921.0,member_months
+2025,expenditures,2024,Member Months,CHOICES,309459.0,member_months
+2025,expenditures,2024,Member Months,Acute Care & CHOICES,18863380.0,member_months
+2025,expenditures,2024,Member Months,Pharmacy,19150688.0,member_months
+2025,expenditures,2024,Member Months,Total,19150688.0,member_months
+2025,expenditures,2025,East,MCO Acute Care,1829966434.0,dollars
+2025,expenditures,2025,East,CHOICES,694949229.0,dollars
+2025,expenditures,2025,East,Acute Care & CHOICES,2524915663.0,dollars
+2025,expenditures,2025,East,Pharmacy,642873109.0,dollars
+2025,expenditures,2025,East,Total,3167788772.0,dollars
+2025,expenditures,2025,Middle,MCO Acute Care,1879141049.0,dollars
+2025,expenditures,2025,Middle,CHOICES,697880509.0,dollars
+2025,expenditures,2025,Middle,Acute Care & CHOICES,2577021557.0,dollars
+2025,expenditures,2025,Middle,Pharmacy,470693638.0,dollars
+2025,expenditures,2025,Middle,Total,3047715195.0,dollars
+2025,expenditures,2025,West,MCO Acute Care,1260226683.0,dollars
+2025,expenditures,2025,West,CHOICES,595772193.0,dollars
+2025,expenditures,2025,West,Acute Care & CHOICES,1855998876.0,dollars
+2025,expenditures,2025,West,Pharmacy,343285428.0,dollars
+2025,expenditures,2025,West,Total,2199284303.0,dollars
+2025,expenditures,2025,TennCare Select,MCO Acute Care,216244360.0,dollars
+2025,expenditures,2025,TennCare Select,Acute Care & CHOICES,216244360.0,dollars
+2025,expenditures,2025,TennCare Select,Total,216244360.0,dollars
+2025,expenditures,2025,Total - Paid,MCO Acute Care,5185578526.0,dollars
+2025,expenditures,2025,Total - Paid,CHOICES,1988601930.0,dollars
+2025,expenditures,2025,Total - Paid,Acute Care & CHOICES,7174180456.0,dollars
+2025,expenditures,2025,Total - Paid,Pharmacy,1456852175.0,dollars
+2025,expenditures,2025,Total - Paid,Total,8631032630.0,dollars
+2025,expenditures,2025,Total - PMPM,MCO Acute Care,316.55,pmpm
+2025,expenditures,2025,Total - PMPM,CHOICES,6427.72,pmpm
+2025,expenditures,2025,Total - PMPM,Acute Care & CHOICES,429.83,pmpm
+2025,expenditures,2025,Total - PMPM,Pharmacy,87.28,pmpm
+2025,expenditures,2025,Total - PMPM,Total,517.11,pmpm
+2025,expenditures,2025,Member Months,MCO Acute Care,16381439.0,member_months
+2025,expenditures,2025,Member Months,CHOICES,309379.0,member_months
+2025,expenditures,2025,Member Months,Acute Care & CHOICES,16690818.0,member_months
+2025,expenditures,2025,Member Months,Pharmacy,16690816.0,member_months
+2025,expenditures,2025,Member Months,Total,16690818.0,member_months
+2025,directed_add_on,2024,East,MCO Acute Care,128776864.0,dollars
+2025,directed_add_on,2024,East,CHOICES,2137686.0,dollars
+2025,directed_add_on,2024,East,Acute Care & CHOICES,130914550.0,dollars
+2025,directed_add_on,2024,Middle,MCO Acute Care,200391607.0,dollars
+2025,directed_add_on,2024,Middle,CHOICES,3058123.0,dollars
+2025,directed_add_on,2024,Middle,Acute Care & CHOICES,203449729.0,dollars
+2025,directed_add_on,2024,West,MCO Acute Care,109023759.0,dollars
+2025,directed_add_on,2024,West,CHOICES,1844430.0,dollars
+2025,directed_add_on,2024,West,Acute Care & CHOICES,110868189.0,dollars
+2025,directed_add_on,2024,Total - Paid,MCO Acute Care,441547964.0,dollars
+2025,directed_add_on,2024,Total - Paid,CHOICES,7040239.0,dollars
+2025,directed_add_on,2024,Total - Paid,Acute Care & CHOICES,448588203.0,dollars
+2025,directed_add_on,2024,Total - PMPM,MCO Acute Care,23.8,pmpm
+2025,directed_add_on,2024,Total - PMPM,CHOICES,22.75,pmpm
+2025,directed_add_on,2024,Total - PMPM,Acute Care & CHOICES,23.78,pmpm
+2025,directed_add_on,2024,Member Months,MCO Acute Care,18553921.0,member_months
+2025,directed_add_on,2024,Member Months,CHOICES,309459.0,member_months
+2025,directed_add_on,2024,Member Months,Acute Care & CHOICES,18863380.0,member_months
+2025,directed_separate,2024,East,MCO Acute Care,440159696.0,dollars
+2025,directed_separate,2024,East,CHOICES,58864935.0,dollars
+2025,directed_separate,2024,East,Acute Care & CHOICES,499024631.0,dollars
+2025,directed_separate,2024,Middle,MCO Acute Care,525289633.0,dollars
+2025,directed_separate,2024,Middle,CHOICES,59142291.0,dollars
+2025,directed_separate,2024,Middle,Acute Care & CHOICES,584431925.0,dollars
+2025,directed_separate,2024,West,MCO Acute Care,277912372.0,dollars
+2025,directed_separate,2024,West,CHOICES,44795068.0,dollars
+2025,directed_separate,2024,West,Acute Care & CHOICES,322707440.0,dollars
+2025,directed_separate,2024,Total - Paid,MCO Acute Care,1243896834.0,dollars
+2025,directed_separate,2024,Total - Paid,CHOICES,162802295.0,dollars
+2025,directed_separate,2024,Total - Paid,Acute Care & CHOICES,1406699129.0,dollars
+2025,directed_separate,2024,Total - PMPM,MCO Acute Care,67.04,pmpm
+2025,directed_separate,2024,Total - PMPM,CHOICES,526.09,pmpm
+2025,directed_separate,2024,Total - PMPM,Acute Care & CHOICES,74.57,pmpm
+2025,directed_separate,2024,Member Months,MCO Acute Care,18553921.0,member_months
+2025,directed_separate,2024,Member Months,CHOICES,309459.0,member_months
+2025,directed_separate,2024,Member Months,Acute Care & CHOICES,18863380.0,member_months
+2025,directed_add_on,2025,East,MCO Acute Care,20974131.0,dollars
+2025,directed_add_on,2025,East,CHOICES,406980.0,dollars
+2025,directed_add_on,2025,East,Acute Care & CHOICES,21381111.0,dollars
+2025,directed_add_on,2025,Middle,MCO Acute Care,22962115.0,dollars
+2025,directed_add_on,2025,Middle,CHOICES,409796.0,dollars
+2025,directed_add_on,2025,Middle,Acute Care & CHOICES,23371911.0,dollars
+2025,directed_add_on,2025,West,MCO Acute Care,16503149.0,dollars
+2025,directed_add_on,2025,West,CHOICES,336052.0,dollars
+2025,directed_add_on,2025,West,Acute Care & CHOICES,16839202.0,dollars
+2025,directed_add_on,2025,TennCare Select,MCO Acute Care,2946558.0,dollars
+2025,directed_add_on,2025,TennCare Select,Acute Care & CHOICES,2946558.0,dollars
+2025,directed_add_on,2025,Total,MCO Acute Care,63385953.0,dollars
+2025,directed_add_on,2025,Total,CHOICES,1152828.0,dollars
+2025,directed_add_on,2025,Total,Acute Care & CHOICES,64538782.0,dollars
+2025,directed_add_on,2025,Total - PMPM,MCO Acute Care,3.87,pmpm
+2025,directed_add_on,2025,Total - PMPM,CHOICES,3.73,pmpm
+2025,directed_add_on,2025,Total - PMPM,Acute Care & CHOICES,3.87,pmpm
+2025,directed_add_on,2025,Member Months,MCO Acute Care,16381439.0,member_months
+2025,directed_add_on,2025,Member Months,CHOICES,309379.0,member_months
+2025,directed_add_on,2025,Member Months,Acute Care & CHOICES,16690818.0,member_months
+2025,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),East,255.04,pmpm
+2025,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),Middle,247.18,pmpm
+2025,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),West,203.62,pmpm
+2025,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),MCO Total,237.97,pmpm
+2025,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),TennCare Select,58.49,pmpm
+2025,acute_pmpm_excl_rx,2024,Medicaid (TANF & Related),NC + TCS,236.1,pmpm
+2025,acute_pmpm_excl_rx,2024,Disabled,East,1017.73,pmpm
+2025,acute_pmpm_excl_rx,2024,Disabled,Middle,1124.91,pmpm
+2025,acute_pmpm_excl_rx,2024,Disabled,West,1054.5,pmpm
+2025,acute_pmpm_excl_rx,2024,Disabled,MCO Total,1062.64,pmpm
+2025,acute_pmpm_excl_rx,2024,Disabled,TennCare Select,1015.84,pmpm
+2025,acute_pmpm_excl_rx,2024,Disabled,NC + TCS,1056.53,pmpm
+2025,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,East,161.41,pmpm
+2025,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,Middle,195.29,pmpm
+2025,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,West,176.35,pmpm
+2025,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,MCO Total,176.19,pmpm
+2025,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,TennCare Select,167.87,pmpm
+2025,acute_pmpm_excl_rx,2024,Duals/Waiver Duals,NC + TCS,175.97,pmpm
+2025,acute_pmpm_excl_rx,2024,All Eligibility Groups,East,304.35,pmpm
+2025,acute_pmpm_excl_rx,2024,All Eligibility Groups,Middle,297.21,pmpm
+2025,acute_pmpm_excl_rx,2024,All Eligibility Groups,West,271.16,pmpm
+2025,acute_pmpm_excl_rx,2024,All Eligibility Groups,MCO Total,292.51,pmpm
+2025,acute_pmpm_excl_rx,2024,All Eligibility Groups,TennCare Select,541.62,pmpm
+2025,acute_pmpm_excl_rx,2024,All Eligibility Groups,NC + TCS,297.96,pmpm
+2025,acute_pmpm_excl_rx,2024,All Eligibility Groups,CoverKids,253.19,pmpm
+2025,acute_pmpm_excl_rx,2024,Member Months,East,6408860.0,member_months
+2025,acute_pmpm_excl_rx,2024,Member Months,Middle,6709829.0,member_months
+2025,acute_pmpm_excl_rx,2024,Member Months,West,5029763.0,member_months
+2025,acute_pmpm_excl_rx,2024,Member Months,MCO Total,18148451.0,member_months
+2025,acute_pmpm_excl_rx,2024,Member Months,TennCare Select,405470.0,member_months
+2025,acute_pmpm_excl_rx,2024,Member Months,NC + TCS,18553921.0,member_months
+2025,acute_pmpm_excl_rx,2024,Member Months,CoverKids,455877.0,member_months
+2025,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),East,334.66,pmpm
+2025,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),Middle,301.52,pmpm
+2025,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),West,250.1,pmpm
+2025,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),MCO Total,298.84,pmpm
+2025,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),TennCare Select,119.36,pmpm
+2025,acute_pmpm_incl_rx,2024,Medicaid (TANF & Related),NC + TCS,296.97,pmpm
+2025,acute_pmpm_incl_rx,2024,Disabled,East,1470.63,pmpm
+2025,acute_pmpm_incl_rx,2024,Disabled,Middle,1498.99,pmpm
+2025,acute_pmpm_incl_rx,2024,Disabled,West,1395.68,pmpm
+2025,acute_pmpm_incl_rx,2024,Disabled,MCO Total,1454.86,pmpm
+2025,acute_pmpm_incl_rx,2024,Disabled,TennCare Select,1408.07,pmpm
+2025,acute_pmpm_incl_rx,2024,Disabled,NC + TCS,1448.75,pmpm
+2025,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,East,163.84,pmpm
+2025,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,Middle,197.57,pmpm
+2025,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,West,178.79,pmpm
+2025,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,MCO Total,178.58,pmpm
+2025,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,TennCare Select,170.25,pmpm
+2025,acute_pmpm_incl_rx,2024,Duals/Waiver Duals,NC + TCS,178.35,pmpm
+2025,acute_pmpm_incl_rx,2024,All Eligibility Groups,East,408.36,pmpm
+2025,acute_pmpm_incl_rx,2024,All Eligibility Groups,Middle,370.66,pmpm
+2025,acute_pmpm_incl_rx,2024,All Eligibility Groups,West,342.47,pmpm
+2025,acute_pmpm_incl_rx,2024,All Eligibility Groups,MCO Total,376.09,pmpm
+2025,acute_pmpm_incl_rx,2024,All Eligibility Groups,TennCare Select,625.2,pmpm
+2025,acute_pmpm_incl_rx,2024,All Eligibility Groups,NC + TCS,381.53,pmpm
+2025,acute_pmpm_incl_rx,2024,All Eligibility Groups,CoverKids,294.69,pmpm
+2025,acute_pmpm_incl_rx,2024,Member Months,East,6408860.0,member_months
+2025,acute_pmpm_incl_rx,2024,Member Months,Middle,6709829.0,member_months
+2025,acute_pmpm_incl_rx,2024,Member Months,West,5029763.0,member_months
+2025,acute_pmpm_incl_rx,2024,Member Months,MCO Total,18148451.0,member_months
+2025,acute_pmpm_incl_rx,2024,Member Months,TennCare Select,405470.0,member_months
+2025,acute_pmpm_incl_rx,2024,Member Months,NC + TCS,18553921.0,member_months
+2025,acute_pmpm_incl_rx,2024,Member Months,CoverKids,455877.0,member_months
+2025,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),East,353.33,pmpm
+2025,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),Middle,317.43,pmpm
+2025,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),West,263.65,pmpm
+2025,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),MCO Total,315.12,pmpm
+2025,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),TennCare Select,211.76,pmpm
+2025,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),NC + TCS,313.8,pmpm
+2025,acute_pmpm_incl_rx,2025,Disabled,East,1522.9,pmpm
+2025,acute_pmpm_incl_rx,2025,Disabled,Middle,1559.66,pmpm
+2025,acute_pmpm_incl_rx,2025,Disabled,West,1393.13,pmpm
+2025,acute_pmpm_incl_rx,2025,Disabled,MCO Total,1493.35,pmpm
+2025,acute_pmpm_incl_rx,2025,Disabled,TennCare Select,1691.48,pmpm
+2025,acute_pmpm_incl_rx,2025,Disabled,NC + TCS,1514.32,pmpm
+2025,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,East,171.11,pmpm
+2025,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,Middle,193.9,pmpm
+2025,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,West,178.41,pmpm
+2025,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,MCO Total,180.25,pmpm
+2025,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,TennCare Select,209.62,pmpm
+2025,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,NC + TCS,180.53,pmpm
+2025,acute_pmpm_incl_rx,2025,All Eligibility Groups,East,433.08,pmpm
+2025,acute_pmpm_incl_rx,2025,All Eligibility Groups,Middle,391.76,pmpm
+2025,acute_pmpm_incl_rx,2025,All Eligibility Groups,West,357.92,pmpm
+2025,acute_pmpm_incl_rx,2025,All Eligibility Groups,MCO Total,396.95,pmpm
+2025,acute_pmpm_incl_rx,2025,All Eligibility Groups,TennCare Select,734.49,pmpm
+2025,acute_pmpm_incl_rx,2025,All Eligibility Groups,NC + TCS,403.84,pmpm
+2025,acute_pmpm_incl_rx,2025,All Eligibility Groups,CoverKids,299.59,pmpm
+2025,acute_pmpm_incl_rx,2025,Member Months,East,5652268.0,member_months
+2025,acute_pmpm_incl_rx,2025,Member Months,Middle,5953112.0,member_months
+2025,acute_pmpm_incl_rx,2025,Member Months,West,4441938.0,member_months
+2025,acute_pmpm_incl_rx,2025,Member Months,MCO Total,16047318.0,member_months
+2025,acute_pmpm_incl_rx,2025,Member Months,TennCare Select,334121.0,member_months
+2025,acute_pmpm_incl_rx,2025,Member Months,NC + TCS,16381439.0,member_months
+2025,acute_pmpm_incl_rx,2025,Member Months,CoverKids,447221.0,member_months
+2025,choices,2025,CHOICES 1 & 2 Duals,Prior SFY member months,235435.0,member_months
+2025,choices,2025,CHOICES 1 & 2 Duals,Prior SFY PMPM,6157.53,pmpm
+2025,choices,2025,CHOICES 1 & 2 Duals,Prior SFY total,1449697501.0,dollars
+2025,choices,2025,CHOICES 1 & 2 Duals,SFY member months,220225.0,member_months
+2025,choices,2025,CHOICES 1 & 2 Duals,SFY PMPM,6721.19,pmpm
+2025,choices,2025,CHOICES 1 & 2 Duals,SFY total,1480170197.0,dollars
+2025,choices,2025,CHOICES 1 & 2 FIDE SNPs,SFY member months,10331.0,member_months
+2025,choices,2025,CHOICES 1 & 2 FIDE SNPs,SFY PMPM,6991.45,pmpm
+2025,choices,2025,CHOICES 1 & 2 FIDE SNPs,SFY total,72230776.0,dollars
+2025,choices,2025,CHOICES 1 & 2 Non-Duals,Prior SFY member months,39125.0,member_months
+2025,choices,2025,CHOICES 1 & 2 Non-Duals,Prior SFY PMPM,8638.98,pmpm
+2025,choices,2025,CHOICES 1 & 2 Non-Duals,Prior SFY total,337998416.0,dollars
+2025,choices,2025,CHOICES 1 & 2 Non-Duals,SFY member months,39134.0,member_months
+2025,choices,2025,CHOICES 1 & 2 Non-Duals,SFY PMPM,8845.87,pmpm
+2025,choices,2025,CHOICES 1 & 2 Non-Duals,SFY total,346177303.0,dollars
+2025,choices,2025,CHOICES 3 Duals,Prior SFY member months,25590.0,member_months
+2025,choices,2025,CHOICES 3 Duals,Prior SFY PMPM,1611.57,pmpm
+2025,choices,2025,CHOICES 3 Duals,Prior SFY total,41240015.0,dollars
+2025,choices,2025,CHOICES 3 Duals,SFY member months,27676.0,member_months
+2025,choices,2025,CHOICES 3 Duals,SFY PMPM,1711.7,pmpm
+2025,choices,2025,CHOICES 3 Duals,SFY total,47372249.0,dollars
+2025,choices,2025,CHOICES 3 FIDE SNPs,SFY member months,2469.0,member_months
+2025,choices,2025,CHOICES 3 FIDE SNPs,SFY PMPM,1855.26,pmpm
+2025,choices,2025,CHOICES 3 FIDE SNPs,SFY total,4581095.0,dollars
+2025,choices,2025,CHOICES 3 Non-Duals,Prior SFY member months,9309.0,member_months
+2025,choices,2025,CHOICES 3 Non-Duals,Prior SFY PMPM,3907.48,pmpm
+2025,choices,2025,CHOICES 3 Non-Duals,Prior SFY total,36375429.0,dollars
+2025,choices,2025,CHOICES 3 Non-Duals,SFY member months,9544.0,member_months
+2025,choices,2025,CHOICES 3 Non-Duals,SFY PMPM,3988.94,pmpm
+2025,choices,2025,CHOICES 3 Non-Duals,SFY total,38070311.0,dollars
+2025,choices,2025,Total,Prior SFY member months,309459.0,member_months
+2025,choices,2025,Total,Prior SFY PMPM,6027.65,pmpm
+2025,choices,2025,Total,Prior SFY total,1865311362.0,dollars
+2025,choices,2025,Total,SFY member months,309379.0,member_months
+2025,choices,2025,Total,SFY PMPM,6427.72,pmpm
+2025,choices,2025,Total,SFY total,1988601930.0,dollars
+2025,acute_pmpm_excl_rx,2025,Disabled,East,1030.15,pmpm
+2025,acute_pmpm_excl_rx,2025,Disabled,Middle,1155.08,pmpm
+2025,acute_pmpm_excl_rx,2025,Disabled,West,1019.59,pmpm
+2025,acute_pmpm_excl_rx,2025,Disabled,MCO Total,1065.76,pmpm
+2025,acute_pmpm_excl_rx,2025,Disabled,TennCare Select,1263.88,pmpm
+2025,acute_pmpm_excl_rx,2025,Disabled,NC + TCS,1086.72,pmpm
+2025,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,East,168.41,pmpm
+2025,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,Middle,191.37,pmpm
+2025,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,West,175.7,pmpm
+2025,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,MCO Total,177.6,pmpm
+2025,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,TennCare Select,206.97,pmpm
+2025,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,NC + TCS,177.88,pmpm
+2025,acute_pmpm_excl_rx,2025,All Eligibility Groups,East,323.76,pmpm
+2025,acute_pmpm_excl_rx,2025,All Eligibility Groups,Middle,315.66,pmpm
+2025,acute_pmpm_excl_rx,2025,All Eligibility Groups,West,283.71,pmpm
+2025,acute_pmpm_excl_rx,2025,All Eligibility Groups,MCO Total,309.67,pmpm
+2025,acute_pmpm_excl_rx,2025,All Eligibility Groups,TennCare Select,647.2,pmpm
+2025,acute_pmpm_excl_rx,2025,All Eligibility Groups,NC + TCS,316.55,pmpm
+2025,acute_pmpm_excl_rx,2025,All Eligibility Groups,CoverKids,257.23,pmpm
+2025,acute_pmpm_excl_rx,2025,Member Months,East,5652268.0,member_months
+2025,acute_pmpm_excl_rx,2025,Member Months,Middle,5953112.0,member_months
+2025,acute_pmpm_excl_rx,2025,Member Months,West,4441938.0,member_months
+2025,acute_pmpm_excl_rx,2025,Member Months,MCO Total,16047318.0,member_months
+2025,acute_pmpm_excl_rx,2025,Member Months,TennCare Select,334121.0,member_months
+2025,acute_pmpm_excl_rx,2025,Member Months,NC + TCS,16381439.0,member_months
+2025,acute_pmpm_excl_rx,2025,Member Months,CoverKids,447221.0,member_months
+2026,expenditures,2025,East,MCO Acute Care,1860075160.0,dollars
+2026,expenditures,2025,East,CHOICES,700457243.0,dollars
+2026,expenditures,2025,East,Acute Care & CHOICES,2560532403.0,dollars
+2026,expenditures,2025,East,Pharmacy,698943413.0,dollars
+2026,expenditures,2025,East,Total,3259475816.0,dollars
+2026,expenditures,2025,Middle,MCO Acute Care,1910105219.0,dollars
+2026,expenditures,2025,Middle,CHOICES,707382798.0,dollars
+2026,expenditures,2025,Middle,Acute Care & CHOICES,2617488017.0,dollars
+2026,expenditures,2025,Middle,Pharmacy,524445226.0,dollars
+2026,expenditures,2025,Middle,Total,3141933243.0,dollars
+2026,expenditures,2025,West,MCO Acute Care,1281944599.0,dollars
+2026,expenditures,2025,West,CHOICES,603602987.0,dollars
+2026,expenditures,2025,West,Acute Care & CHOICES,1885547586.0,dollars
+2026,expenditures,2025,West,Pharmacy,382778450.0,dollars
+2026,expenditures,2025,West,Total,2268326036.0,dollars
+2026,expenditures,2025,TennCare Select,MCO Acute Care,191233888.0,dollars
+2026,expenditures,2025,TennCare Select,Acute Care & CHOICES,191233888.0,dollars
+2026,expenditures,2025,TennCare Select,Total,191233888.0,dollars
+2026,expenditures,2025,Total - Paid,MCO Acute Care,5243358866.0,dollars
+2026,expenditures,2025,Total - Paid,CHOICES,2011443028.0,dollars
+2026,expenditures,2025,Total - Paid,Acute Care & CHOICES,7254801894.0,dollars
+2026,expenditures,2025,Total - Paid,Pharmacy,1606167089.0,dollars
+2026,expenditures,2025,Total - Paid,Total,8860968984.0,dollars
+2026,expenditures,2025,Total - PMPM,MCO Acute Care,321.63,pmpm
+2026,expenditures,2025,Total - PMPM,CHOICES,6487.92,pmpm
+2026,expenditures,2025,Total - PMPM,Acute Care & CHOICES,436.71,pmpm
+2026,expenditures,2025,Total - PMPM,Pharmacy,95.42,pmpm
+2026,expenditures,2025,Total - PMPM,Total,526.43,pmpm
+2026,expenditures,2025,Member Months,MCO Acute Care,16302368.0,member_months
+2026,expenditures,2025,Member Months,CHOICES,310029.0,member_months
+2026,expenditures,2025,Member Months,Acute Care & CHOICES,16612397.0,member_months
+2026,expenditures,2025,Member Months,Pharmacy,16832308.0,member_months
+2026,expenditures,2025,Member Months,Total,16832308.0,member_months
+2026,expenditures,2026,East,MCO Acute Care,1930559310.0,dollars
+2026,expenditures,2026,East,CHOICES,761386968.0,dollars
+2026,expenditures,2026,East,Acute Care & CHOICES,2691946279.0,dollars
+2026,expenditures,2026,East,Pharmacy,724172089.0,dollars
+2026,expenditures,2026,East,Total,3416118368.0,dollars
+2026,expenditures,2026,Middle,MCO Acute Care,1989299714.0,dollars
+2026,expenditures,2026,Middle,CHOICES,762330756.0,dollars
+2026,expenditures,2026,Middle,Acute Care & CHOICES,2751630470.0,dollars
+2026,expenditures,2026,Middle,Pharmacy,539324831.0,dollars
+2026,expenditures,2026,Middle,Total,3290955300.0,dollars
+2026,expenditures,2026,West,MCO Acute Care,1274786111.0,dollars
+2026,expenditures,2026,West,CHOICES,649460578.0,dollars
+2026,expenditures,2026,West,Acute Care & CHOICES,1924246689.0,dollars
+2026,expenditures,2026,West,Pharmacy,387977664.0,dollars
+2026,expenditures,2026,West,Total,2312224353.0,dollars
+2026,expenditures,2026,TennCare Select,MCO Acute Care,168605719.0,dollars
+2026,expenditures,2026,TennCare Select,Acute Care & CHOICES,168605719.0,dollars
+2026,expenditures,2026,TennCare Select,Total,168605719.0,dollars
+2026,expenditures,2026,Total - Paid,MCO Acute Care,5363250854.0,dollars
+2026,expenditures,2026,Total - Paid,CHOICES,2173178302.0,dollars
+2026,expenditures,2026,Total - Paid,Acute Care & CHOICES,7536429156.0,dollars
+2026,expenditures,2026,Total - Paid,Pharmacy,1651474584.0,dollars
+2026,expenditures,2026,Total - Paid,Total,9187903740.0,dollars
+2026,expenditures,2026,Total - PMPM,MCO Acute Care,335.47,pmpm
+2026,expenditures,2026,Total - PMPM,CHOICES,6760.42,pmpm
+2026,expenditures,2026,Total - PMPM,Acute Care & CHOICES,462.11,pmpm
+2026,expenditures,2026,Total - PMPM,Pharmacy,101.26,pmpm
+2026,expenditures,2026,Total - PMPM,Total,563.37,pmpm
+2026,expenditures,2026,Member Months,MCO Acute Care,15987391.0,member_months
+2026,expenditures,2026,Member Months,CHOICES,321456.0,member_months
+2026,expenditures,2026,Member Months,Acute Care & CHOICES,16308847.0,member_months
+2026,expenditures,2026,Member Months,Pharmacy,16308847.0,member_months
+2026,expenditures,2026,Member Months,Total,16308847.0,member_months
+2026,directed_add_on,2025,East,MCO Acute Care,17793439.0,dollars
+2026,directed_add_on,2025,East,CHOICES,198904.0,dollars
+2026,directed_add_on,2025,East,Acute Care & CHOICES,17992343.0,dollars
+2026,directed_add_on,2025,Middle,MCO Acute Care,20104270.0,dollars
+2026,directed_add_on,2025,Middle,CHOICES,203884.0,dollars
+2026,directed_add_on,2025,Middle,Acute Care & CHOICES,20308154.0,dollars
+2026,directed_add_on,2025,West,MCO Acute Care,13885320.0,dollars
+2026,directed_add_on,2025,West,CHOICES,167894.0,dollars
+2026,directed_add_on,2025,West,Acute Care & CHOICES,14053214.0,dollars
+2026,directed_add_on,2025,Total - Paid,MCO Acute Care,54753715.0,dollars
+2026,directed_add_on,2025,Total - Paid,CHOICES,570682.0,dollars
+2026,directed_add_on,2025,Total - Paid,Acute Care & CHOICES,55324397.0,dollars
+2026,directed_add_on,2025,Total - PMPM,MCO Acute Care,3.36,pmpm
+2026,directed_add_on,2025,Total - PMPM,CHOICES,1.84,pmpm
+2026,directed_add_on,2025,Total - PMPM,Acute Care & CHOICES,3.33,pmpm
+2026,directed_add_on,2025,Member Months,MCO Acute Care,16302368.0,member_months
+2026,directed_add_on,2025,Member Months,CHOICES,310029.0,member_months
+2026,directed_add_on,2025,Member Months,Acute Care & CHOICES,16612397.0,member_months
+2026,directed_separate,2025,East,MCO Acute Care,1007544569.0,dollars
+2026,directed_separate,2025,East,CHOICES,52088924.0,dollars
+2026,directed_separate,2025,East,Acute Care & CHOICES,1059633493.0,dollars
+2026,directed_separate,2025,Middle,MCO Acute Care,1089223005.0,dollars
+2026,directed_separate,2025,Middle,CHOICES,53395027.0,dollars
+2026,directed_separate,2025,Middle,Acute Care & CHOICES,1142618032.0,dollars
+2026,directed_separate,2025,West,MCO Acute Care,832234965.0,dollars
+2026,directed_separate,2025,West,CHOICES,41143180.0,dollars
+2026,directed_separate,2025,West,Acute Care & CHOICES,873378145.0,dollars
+2026,directed_separate,2025,Total - Paid,MCO Acute Care,2930276386.0,dollars
+2026,directed_separate,2025,Total - Paid,CHOICES,146627131.0,dollars
+2026,directed_separate,2025,Total - Paid,Acute Care & CHOICES,3076903517.0,dollars
+2026,directed_separate,2025,Total - PMPM,MCO Acute Care,179.75,pmpm
+2026,directed_separate,2025,Total - PMPM,CHOICES,472.95,pmpm
+2026,directed_separate,2025,Total - PMPM,Acute Care & CHOICES,185.22,pmpm
+2026,directed_separate,2025,Member Months,MCO Acute Care,16302368.0,member_months
+2026,directed_separate,2025,Member Months,CHOICES,310029.0,member_months
+2026,directed_separate,2025,Member Months,Acute Care & CHOICES,16612397.0,member_months
+2026,directed_add_on,2026,East,MCO Acute Care,19345744.0,dollars
+2026,directed_add_on,2026,East,CHOICES,404407.0,dollars
+2026,directed_add_on,2026,East,Acute Care & CHOICES,19750151.0,dollars
+2026,directed_add_on,2026,Middle,MCO Acute Care,21958927.0,dollars
+2026,directed_add_on,2026,Middle,CHOICES,424171.0,dollars
+2026,directed_add_on,2026,Middle,Acute Care & CHOICES,22383098.0,dollars
+2026,directed_add_on,2026,West,MCO Acute Care,14671923.0,dollars
+2026,directed_add_on,2026,West,CHOICES,324930.0,dollars
+2026,directed_add_on,2026,West,Acute Care & CHOICES,14996853.0,dollars
+2026,directed_add_on,2026,TennCare Select,MCO Acute Care,3157301.0,dollars
+2026,directed_add_on,2026,TennCare Select,Acute Care & CHOICES,3157301.0,dollars
+2026,directed_add_on,2026,Total,MCO Acute Care,59133895.0,dollars
+2026,directed_add_on,2026,Total,CHOICES,1153508.0,dollars
+2026,directed_add_on,2026,Total,Acute Care & CHOICES,60287403.0,dollars
+2026,directed_add_on,2026,Total - PMPM,MCO Acute Care,3.7,pmpm
+2026,directed_add_on,2026,Total - PMPM,CHOICES,3.59,pmpm
+2026,directed_add_on,2026,Total - PMPM,Acute Care & CHOICES,3.7,pmpm
+2026,directed_add_on,2026,Member Months,MCO Acute Care,15987391.0,member_months
+2026,directed_add_on,2026,Member Months,CHOICES,321456.0,member_months
+2026,directed_add_on,2026,Member Months,Acute Care & CHOICES,16308847.0,member_months
+2026,directed_separate,2026,East,MCO Acute Care,1132259525.0,dollars
+2026,directed_separate,2026,East,CHOICES,45190406.0,dollars
+2026,directed_separate,2026,East,Acute Care & CHOICES,1177449930.0,dollars
+2026,directed_separate,2026,Middle,MCO Acute Care,1125454645.0,dollars
+2026,directed_separate,2026,Middle,CHOICES,44602250.0,dollars
+2026,directed_separate,2026,Middle,Acute Care & CHOICES,1170056895.0,dollars
+2026,directed_separate,2026,West,MCO Acute Care,1131268168.0,dollars
+2026,directed_separate,2026,West,CHOICES,40321902.0,dollars
+2026,directed_separate,2026,West,Acute Care & CHOICES,1171590070.0,dollars
+2026,directed_separate,2026,TennCare Select,MCO Acute Care,1493075.0,dollars
+2026,directed_separate,2026,TennCare Select,Acute Care & CHOICES,1493075.0,dollars
+2026,directed_separate,2026,Total,MCO Acute Care,3390475413.0,dollars
+2026,directed_separate,2026,Total,CHOICES,130114558.0,dollars
+2026,directed_separate,2026,Total,Acute Care & CHOICES,3520589970.0,dollars
+2026,directed_separate,2026,Total - PMPM,MCO Acute Care,212.07,pmpm
+2026,directed_separate,2026,Total - PMPM,CHOICES,404.77,pmpm
+2026,directed_separate,2026,Total - PMPM,Acute Care & CHOICES,215.87,pmpm
+2026,directed_separate,2026,Member Months,MCO Acute Care,15987391.0,member_months
+2026,directed_separate,2026,Member Months,CHOICES,321456.0,member_months
+2026,directed_separate,2026,Member Months,Acute Care & CHOICES,16308847.0,member_months
+2026,acute_pmpm_excl_rx,2025,Medicaid (TANF & Related),East,272.66,pmpm
+2026,acute_pmpm_excl_rx,2025,Medicaid (TANF & Related),Middle,263.18,pmpm
+2026,acute_pmpm_excl_rx,2025,Medicaid (TANF & Related),West,216.64,pmpm
+2026,acute_pmpm_excl_rx,2025,Medicaid (TANF & Related),MCO Total,253.76,pmpm
+2026,acute_pmpm_excl_rx,2025,Medicaid (TANF & Related),TennCare Select,92.31,pmpm
+2026,acute_pmpm_excl_rx,2025,Medicaid (TANF & Related),NC + TCS,252.9,pmpm
+2026,acute_pmpm_excl_rx,2025,Disabled,East,1066.17,pmpm
+2026,acute_pmpm_excl_rx,2025,Disabled,Middle,1198.53,pmpm
+2026,acute_pmpm_excl_rx,2025,Disabled,West,1055.09,pmpm
+2026,acute_pmpm_excl_rx,2025,Disabled,MCO Total,1104.24,pmpm
+2026,acute_pmpm_excl_rx,2025,Disabled,TennCare Select,1122.24,pmpm
+2026,acute_pmpm_excl_rx,2025,Disabled,NC + TCS,1106.24,pmpm
+2026,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,East,191.59,pmpm
+2026,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,Middle,217.81,pmpm
+2026,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,West,200.01,pmpm
+2026,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,MCO Total,202.11,pmpm
+2026,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,TennCare Select,222.85,pmpm
+2026,acute_pmpm_excl_rx,2025,Duals/Waiver Duals,NC + TCS,202.66,pmpm
+2026,acute_pmpm_excl_rx,2025,All Eligibility Groups,East,329.13,pmpm
+2026,acute_pmpm_excl_rx,2025,All Eligibility Groups,Middle,321.2,pmpm
+2026,acute_pmpm_excl_rx,2025,All Eligibility Groups,West,288.99,pmpm
+2026,acute_pmpm_excl_rx,2025,All Eligibility Groups,MCO Total,315.09,pmpm
+2026,acute_pmpm_excl_rx,2025,All Eligibility Groups,TennCare Select,712.97,pmpm
+2026,acute_pmpm_excl_rx,2025,All Eligibility Groups,NC + TCS,321.63,pmpm
+2026,acute_pmpm_excl_rx,2025,All Eligibility Groups,CoverKids,278.35,pmpm
+2026,acute_pmpm_excl_rx,2025,Member Months,East,5651419.0,member_months
+2026,acute_pmpm_excl_rx,2025,Member Months,Middle,5946838.0,member_months
+2026,acute_pmpm_excl_rx,2025,Member Months,West,4435888.0,member_months
+2026,acute_pmpm_excl_rx,2025,Member Months,MCO Total,16034145.0,member_months
+2026,acute_pmpm_excl_rx,2025,Member Months,TennCare Select,268223.0,member_months
+2026,acute_pmpm_excl_rx,2025,Member Months,NC + TCS,16302368.0,member_months
+2026,acute_pmpm_excl_rx,2025,Member Months,CoverKids,447505.0,member_months
+2026,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),East,363.0,pmpm
+2026,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),Middle,324.31,pmpm
+2026,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),West,269.49,pmpm
+2026,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),MCO Total,322.67,pmpm
+2026,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),TennCare Select,161.21,pmpm
+2026,acute_pmpm_incl_rx,2025,Medicaid (TANF & Related),NC + TCS,321.81,pmpm
+2026,acute_pmpm_incl_rx,2025,Disabled,East,1568.14,pmpm
+2026,acute_pmpm_incl_rx,2025,Disabled,Middle,1620.79,pmpm
+2026,acute_pmpm_incl_rx,2025,Disabled,West,1439.68,pmpm
+2026,acute_pmpm_incl_rx,2025,Disabled,MCO Total,1543.35,pmpm
+2026,acute_pmpm_incl_rx,2025,Disabled,TennCare Select,1561.36,pmpm
+2026,acute_pmpm_incl_rx,2025,Disabled,NC + TCS,1545.36,pmpm
+2026,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,East,194.37,pmpm
+2026,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,Middle,219.88,pmpm
+2026,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,West,201.97,pmpm
+2026,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,MCO Total,204.43,pmpm
+2026,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,TennCare Select,225.17,pmpm
+2026,acute_pmpm_incl_rx,2025,Duals/Waiver Duals,NC + TCS,204.98,pmpm
+2026,acute_pmpm_incl_rx,2025,All Eligibility Groups,East,447.34,pmpm
+2026,acute_pmpm_incl_rx,2025,All Eligibility Groups,Middle,405.11,pmpm
+2026,acute_pmpm_incl_rx,2025,All Eligibility Groups,West,370.96,pmpm
+2026,acute_pmpm_incl_rx,2025,All Eligibility Groups,MCO Total,410.51,pmpm
+2026,acute_pmpm_incl_rx,2025,All Eligibility Groups,TennCare Select,808.39,pmpm
+2026,acute_pmpm_incl_rx,2025,All Eligibility Groups,NC + TCS,417.05,pmpm
+2026,acute_pmpm_incl_rx,2025,All Eligibility Groups,CoverKids,333.16,pmpm
+2026,acute_pmpm_incl_rx,2025,Member Months,East,5651419.0,member_months
+2026,acute_pmpm_incl_rx,2025,Member Months,Middle,5946838.0,member_months
+2026,acute_pmpm_incl_rx,2025,Member Months,West,4435888.0,member_months
+2026,acute_pmpm_incl_rx,2025,Member Months,MCO Total,16034145.0,member_months
+2026,acute_pmpm_incl_rx,2025,Member Months,TennCare Select,268223.0,member_months
+2026,acute_pmpm_incl_rx,2025,Member Months,NC + TCS,16302368.0,member_months
+2026,acute_pmpm_incl_rx,2025,Member Months,CoverKids,447505.0,member_months
+2026,acute_pmpm_excl_rx,2026,Medicaid (TANF & Related),East,284.2,pmpm
+2026,acute_pmpm_excl_rx,2026,Medicaid (TANF & Related),Middle,273.33,pmpm
+2026,acute_pmpm_excl_rx,2026,Medicaid (TANF & Related),West,219.41,pmpm
+2026,acute_pmpm_excl_rx,2026,Medicaid (TANF & Related),MCO Total,262.46,pmpm
+2026,acute_pmpm_excl_rx,2026,Medicaid (TANF & Related),TennCare Select,125.04,pmpm
+2026,acute_pmpm_excl_rx,2026,Medicaid (TANF & Related),NC + TCS,260.89,pmpm
+2026,acute_pmpm_excl_rx,2026,Disabled,East,1133.78,pmpm
+2026,acute_pmpm_excl_rx,2026,Disabled,Middle,1289.7,pmpm
+2026,acute_pmpm_excl_rx,2026,Disabled,West,1052.82,pmpm
+2026,acute_pmpm_excl_rx,2026,Disabled,MCO Total,1157.6,pmpm
+2026,acute_pmpm_excl_rx,2026,Disabled,TennCare Select,1180.63,pmpm
+2026,acute_pmpm_excl_rx,2026,Disabled,NC + TCS,1159.73,pmpm
+2026,acute_pmpm_excl_rx,2026,Duals/Waiver Duals,East,237.57,pmpm
+2026,acute_pmpm_excl_rx,2026,Duals/Waiver Duals,Middle,268.69,pmpm
+2026,acute_pmpm_excl_rx,2026,Duals/Waiver Duals,West,232.1,pmpm
+2026,acute_pmpm_excl_rx,2026,Duals/Waiver Duals,MCO Total,245.68,pmpm
+2026,acute_pmpm_excl_rx,2026,Duals/Waiver Duals,TennCare Select,236.19,pmpm
+2026,acute_pmpm_excl_rx,2026,Duals/Waiver Duals,NC + TCS,245.63,pmpm
+2026,acute_pmpm_excl_rx,2026,All Eligibility Groups,East,348.98,pmpm
+2026,acute_pmpm_excl_rx,2026,All Eligibility Groups,Middle,340.26,pmpm
+2026,acute_pmpm_excl_rx,2026,All Eligibility Groups,West,294.73,pmpm
+2026,acute_pmpm_excl_rx,2026,All Eligibility Groups,MCO Total,330.79,pmpm
+2026,acute_pmpm_excl_rx,2026,All Eligibility Groups,TennCare Select,594.38,pmpm
+2026,acute_pmpm_excl_rx,2026,All Eligibility Groups,NC + TCS,335.47,pmpm
+2026,acute_pmpm_excl_rx,2026,All Eligibility Groups,CoverKids,284.93,pmpm
+2026,acute_pmpm_excl_rx,2026,Member Months,East,5531954.0,member_months
+2026,acute_pmpm_excl_rx,2026,Member Months,Middle,5846466.0,member_months
+2026,acute_pmpm_excl_rx,2026,Member Months,West,4325303.0,member_months
+2026,acute_pmpm_excl_rx,2026,Member Months,MCO Total,15703723.0,member_months
+2026,acute_pmpm_excl_rx,2026,Member Months,TennCare Select,283667.0,member_months
+2026,acute_pmpm_excl_rx,2026,Member Months,NC + TCS,15987391.0,member_months
+2026,acute_pmpm_excl_rx,2026,Member Months,CoverKids,444511.0,member_months
+2026,acute_pmpm_incl_rx,2026,Medicaid (TANF & Related),East,381.7,pmpm
+2026,acute_pmpm_incl_rx,2026,Medicaid (TANF & Related),Middle,339.21,pmpm
+2026,acute_pmpm_incl_rx,2026,Medicaid (TANF & Related),West,276.66,pmpm
+2026,acute_pmpm_incl_rx,2026,Medicaid (TANF & Related),MCO Total,336.88,pmpm
+2026,acute_pmpm_incl_rx,2026,Medicaid (TANF & Related),TennCare Select,199.47,pmpm
+2026,acute_pmpm_incl_rx,2026,Medicaid (TANF & Related),NC + TCS,335.32,pmpm
+2026,acute_pmpm_incl_rx,2026,Disabled,East,1676.63,pmpm
+2026,acute_pmpm_incl_rx,2026,Disabled,Middle,1743.29,pmpm
+2026,acute_pmpm_incl_rx,2026,Disabled,West,1471.16,pmpm
+2026,acute_pmpm_incl_rx,2026,Disabled,MCO Total,1633.03,pmpm
+2026,acute_pmpm_incl_rx,2026,Disabled,TennCare Select,1656.06,pmpm
+2026,acute_pmpm_incl_rx,2026,Disabled,NC + TCS,1635.17,pmpm
+2026,acute_pmpm_incl_rx,2026,Duals/Waiver Duals,East,240.62,pmpm
+2026,acute_pmpm_incl_rx,2026,Duals/Waiver Duals,Middle,270.95,pmpm
+2026,acute_pmpm_incl_rx,2026,Duals/Waiver Duals,West,234.25,pmpm
+2026,acute_pmpm_incl_rx,2026,Duals/Waiver Duals,MCO Total,248.22,pmpm
+2026,acute_pmpm_incl_rx,2026,Duals/Waiver Duals,TennCare Select,238.73,pmpm
+2026,acute_pmpm_incl_rx,2026,Duals/Waiver Duals,NC + TCS,248.17,pmpm
+2026,acute_pmpm_incl_rx,2026,All Eligibility Groups,East,475.01,pmpm
+2026,acute_pmpm_incl_rx,2026,All Eligibility Groups,Middle,429.2,pmpm
+2026,acute_pmpm_incl_rx,2026,All Eligibility Groups,West,380.96,pmpm
+2026,acute_pmpm_incl_rx,2026,All Eligibility Groups,MCO Total,432.05,pmpm
+2026,acute_pmpm_incl_rx,2026,All Eligibility Groups,TennCare Select,695.64,pmpm
+2026,acute_pmpm_incl_rx,2026,All Eligibility Groups,NC + TCS,436.73,pmpm
+2026,acute_pmpm_incl_rx,2026,All Eligibility Groups,CoverKids,344.39,pmpm
+2026,acute_pmpm_incl_rx,2026,Member Months,East,5531954.0,member_months
+2026,acute_pmpm_incl_rx,2026,Member Months,Middle,5846466.0,member_months
+2026,acute_pmpm_incl_rx,2026,Member Months,West,4325303.0,member_months
+2026,acute_pmpm_incl_rx,2026,Member Months,MCO Total,15703723.0,member_months
+2026,acute_pmpm_incl_rx,2026,Member Months,TennCare Select,283667.0,member_months
+2026,acute_pmpm_incl_rx,2026,Member Months,NC + TCS,15987391.0,member_months
+2026,acute_pmpm_incl_rx,2026,Member Months,CoverKids,444511.0,member_months
+2026,choices,2026,CHOICES 1 & 2 Duals,Prior SFY member months,216732.0,member_months
+2026,choices,2026,CHOICES 1 & 2 Duals,Prior SFY PMPM,6770.53,pmpm
+2026,choices,2026,CHOICES 1 & 2 Duals,Prior SFY total,1467392770.0,dollars
+2026,choices,2026,CHOICES 1 & 2 Duals,SFY member months,189321.0,member_months
+2026,choices,2026,CHOICES 1 & 2 Duals,SFY PMPM,7154.9,pmpm
+2026,choices,2026,CHOICES 1 & 2 Duals,SFY total,1354575311.0,dollars
+2026,choices,2026,CHOICES 1 & 2 FIDE SNPs,Prior SFY member months,14238.0,member_months
+2026,choices,2026,CHOICES 1 & 2 FIDE SNPs,Prior SFY PMPM,7015.71,pmpm
+2026,choices,2026,CHOICES 1 & 2 FIDE SNPs,Prior SFY total,99889004.0,dollars
+2026,choices,2026,CHOICES 1 & 2 FIDE SNPs,SFY member months,46127.0,member_months
+2026,choices,2026,CHOICES 1 & 2 FIDE SNPs,SFY PMPM,7164.28,pmpm
+2026,choices,2026,CHOICES 1 & 2 FIDE SNPs,SFY total,330470209.0,dollars
+2026,choices,2026,CHOICES 1 & 2 Non-Duals,Prior SFY member months,39351.0,member_months
+2026,choices,2026,CHOICES 1 & 2 Non-Duals,Prior SFY PMPM,8940.4,pmpm
+2026,choices,2026,CHOICES 1 & 2 Non-Duals,Prior SFY total,351810278.0,dollars
+2026,choices,2026,CHOICES 1 & 2 Non-Duals,SFY member months,40212.0,member_months
+2026,choices,2026,CHOICES 1 & 2 Non-Duals,SFY PMPM,9350.81,pmpm
+2026,choices,2026,CHOICES 1 & 2 Non-Duals,SFY total,376013856.0,dollars
+2026,choices,2026,CHOICES 3 Duals,Prior SFY member months,26095.0,member_months
+2026,choices,2026,CHOICES 3 Duals,Prior SFY PMPM,1749.32,pmpm
+2026,choices,2026,CHOICES 3 Duals,Prior SFY total,45648591.0,dollars
+2026,choices,2026,CHOICES 3 Duals,SFY member months,20881.0,member_months
+2026,choices,2026,CHOICES 3 Duals,SFY PMPM,1803.22,pmpm
+2026,choices,2026,CHOICES 3 Duals,SFY total,37652130.0,dollars
+2026,choices,2026,CHOICES 3 FIDE SNPs,Prior SFY member months,3965.0,member_months
+2026,choices,2026,CHOICES 3 FIDE SNPs,Prior SFY PMPM,1956.76,pmpm
+2026,choices,2026,CHOICES 3 FIDE SNPs,Prior SFY total,7757586.0,dollars
+2026,choices,2026,CHOICES 3 FIDE SNPs,SFY member months,14116.0,member_months
+2026,choices,2026,CHOICES 3 FIDE SNPs,SFY PMPM,1886.19,pmpm
+2026,choices,2026,CHOICES 3 FIDE SNPs,SFY total,26624821.0,dollars
+2026,choices,2026,CHOICES 3 Non-Duals,Prior SFY member months,9648.0,member_months
+2026,choices,2026,CHOICES 3 Non-Duals,Prior SFY PMPM,4036.36,pmpm
+2026,choices,2026,CHOICES 3 Non-Duals,Prior SFY total,38944800.0,dollars
+2026,choices,2026,CHOICES 3 Non-Duals,SFY member months,10799.0,member_months
+2026,choices,2026,CHOICES 3 Non-Duals,SFY PMPM,4430.17,pmpm
+2026,choices,2026,CHOICES 3 Non-Duals,SFY total,47841976.0,dollars
+2026,choices,2026,Total,Prior SFY member months,310029.0,member_months
+2026,choices,2026,Total,Prior SFY PMPM,6487.92,pmpm
+2026,choices,2026,Total,Prior SFY total,2011443028.0,dollars
+2026,choices,2026,Total,SFY member months,321456.0,member_months
+2026,choices,2026,Total,SFY PMPM,6760.42,pmpm
+2026,choices,2026,Total,SFY total,2173178302.0,dollars
+2026,acute_pmpm_excl_rx,2025,TANF & Related,East,272.66,pmpm
+2026,acute_pmpm_excl_rx,2025,TANF & Related,Middle,263.18,pmpm
+2026,acute_pmpm_excl_rx,2025,TANF & Related,West,216.64,pmpm
+2026,acute_pmpm_excl_rx,2025,TANF & Related,MCO Total,253.76,pmpm
+2026,acute_pmpm_excl_rx,2025,TANF & Related,TennCare Select,92.31,pmpm
+2026,acute_pmpm_excl_rx,2025,TANF & Related,NC + TCS,252.9,pmpm
+2026,acute_pmpm_excl_rx,2026,TANF & Related,East,284.2,pmpm
+2026,acute_pmpm_excl_rx,2026,TANF & Related,Middle,273.33,pmpm
+2026,acute_pmpm_excl_rx,2026,TANF & Related,West,219.41,pmpm
+2026,acute_pmpm_excl_rx,2026,TANF & Related,MCO Total,262.46,pmpm
+2026,acute_pmpm_excl_rx,2026,TANF & Related,TennCare Select,125.04,pmpm
+2026,acute_pmpm_excl_rx,2026,TANF & Related,NC + TCS,260.89,pmpm
