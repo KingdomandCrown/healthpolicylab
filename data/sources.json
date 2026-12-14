@@ -5,8 +5,8 @@
     "url": "https://meps.ahrq.gov/mepsweb/data_stats/state_tables.jsp",
     "download_url": "https://meps.ahrq.gov/mepsweb/data_stats/summ_tables/insr/excel/",
     "vintage": "1996-2025 (no 2007 survey)",
-    "retrieved": "2026-12-12",
-    "citation": "Agency for Healthcare Research and Quality. Medical Expenditure Panel Survey Insurance Component, State Tables (Table II), 1996-2025. meps.ahrq.gov. https://meps.ahrq.gov/mepsweb/data_stats/state_tables.jsp. Accessed 2026-12-12.",
+    "retrieved": "2026-12-14",
+    "citation": "Agency for Healthcare Research and Quality. Medical Expenditure Panel Survey Insurance Component, State Tables (Table II), 1996-2025. meps.ahrq.gov. https://meps.ahrq.gov/mepsweb/data_stats/state_tables.jsp. Accessed 2026-12-14.",
     "script": "scripts/fetch_meps_ic.py",
     "outputs": [
       "data/clean/ks/meps_ic_premiums.csv",
@@ -474,8 +474,8 @@
     "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page",
     "download_url": "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-5.zip",
     "vintage": "FY 2026 final rule (CMS-1833-F)",
-    "retrieved": "2026-12-12",
-    "citation": "Centers for Medicare & Medicaid Services. FY 2026 IPPS Final Rule (CMS-1833-F) Tables 2, 3, 5 and Impact File. www.cms.gov. https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page. Accessed 2026-12-12.",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. FY 2026 IPPS Final Rule (CMS-1833-F) Tables 2, 3, 5 and Impact File. www.cms.gov. https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page. Accessed 2026-12-14.",
     "script": "scripts/fetch_cms_payment_rates.py",
     "outputs": [
       "data/clean/ks/medicare_hospital_factors.csv",
@@ -491,8 +491,8 @@
     "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates/october-2026-addendum-b",
     "download_url": "https://www.cms.gov/files/zip/October-2026-OPPS-Addendum-B.zip",
     "vintage": "CY 2026, october-2026 quarterly update",
-    "retrieved": "2026-12-12",
-    "citation": "Centers for Medicare & Medicaid Services. Addendum B: OPPS Payment by HCPCS Code for CY 2026 (October 2026 update). www.cms.gov. https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates/october-2026-addendum-b. Accessed 2026-12-12.",
+    "retrieved": "2026-12-14",
+    "citation": "Centers for Medicare & Medicaid Services. Addendum B: OPPS Payment by HCPCS Code for CY 2026 (October 2026 update). www.cms.gov. https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/quarterly-addenda-updates/october-2026-addendum-b. Accessed 2026-12-14.",
     "script": "scripts/fetch_cms_payment_rates.py",
     "outputs": [
       "data/reference/opps_addendum_b.csv"

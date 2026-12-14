@@ -1,0 +1,286 @@
+FIPS,State,County_Name,Attribute,Value
+47001,TN,Anderson County,Population_2020,77123
+47001,TN,Anderson County,RUCC_2023,2
+47001,TN,Anderson County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47003,TN,Bedford County,Population_2020,50237
+47003,TN,Bedford County,RUCC_2023,4
+47003,TN,Bedford County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+47005,TN,Benton County,Population_2020,15864
+47005,TN,Benton County,RUCC_2023,9
+47005,TN,Benton County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+47007,TN,Bledsoe County,Population_2020,14913
+47007,TN,Bledsoe County,RUCC_2023,8
+47007,TN,Bledsoe County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47009,TN,Blount County,Population_2020,135280
+47009,TN,Blount County,RUCC_2023,2
+47009,TN,Blount County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47011,TN,Bradley County,Population_2020,108620
+47011,TN,Bradley County,RUCC_2023,3
+47011,TN,Bradley County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47013,TN,Campbell County,Population_2020,39272
+47013,TN,Campbell County,RUCC_2023,2
+47013,TN,Campbell County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47015,TN,Cannon County,Population_2020,14506
+47015,TN,Cannon County,RUCC_2023,1
+47015,TN,Cannon County,Description,Metro - Counties in metro areas of 1 million population or more
+47017,TN,Carroll County,Population_2020,28440
+47017,TN,Carroll County,RUCC_2023,6
+47017,TN,Carroll County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47019,TN,Carter County,Population_2020,56356
+47019,TN,Carter County,RUCC_2023,3
+47019,TN,Carter County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47021,TN,Cheatham County,Population_2020,41072
+47021,TN,Cheatham County,RUCC_2023,1
+47021,TN,Cheatham County,Description,Metro - Counties in metro areas of 1 million population or more
+47023,TN,Chester County,Population_2020,17341
+47023,TN,Chester County,RUCC_2023,3
+47023,TN,Chester County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47025,TN,Claiborne County,Population_2020,32043
+47025,TN,Claiborne County,RUCC_2023,6
+47025,TN,Claiborne County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47027,TN,Clay County,Population_2020,7581
+47027,TN,Clay County,RUCC_2023,8
+47027,TN,Clay County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47029,TN,Cocke County,Population_2020,35999
+47029,TN,Cocke County,RUCC_2023,6
+47029,TN,Cocke County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47031,TN,Coffee County,Population_2020,57889
+47031,TN,Coffee County,RUCC_2023,4
+47031,TN,Coffee County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+47033,TN,Crockett County,Population_2020,13911
+47033,TN,Crockett County,RUCC_2023,3
+47033,TN,Crockett County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47035,TN,Cumberland County,Population_2020,61145
+47035,TN,Cumberland County,RUCC_2023,4
+47035,TN,Cumberland County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+47037,TN,Davidson County,Population_2020,715884
+47037,TN,Davidson County,RUCC_2023,1
+47037,TN,Davidson County,Description,Metro - Counties in metro areas of 1 million population or more
+47039,TN,Decatur County,Population_2020,11435
+47039,TN,Decatur County,RUCC_2023,9
+47039,TN,Decatur County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+47041,TN,DeKalb County,Population_2020,20080
+47041,TN,DeKalb County,RUCC_2023,8
+47041,TN,DeKalb County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47043,TN,Dickson County,Population_2020,54315
+47043,TN,Dickson County,RUCC_2023,1
+47043,TN,Dickson County,Description,Metro - Counties in metro areas of 1 million population or more
+47045,TN,Dyer County,Population_2020,36801
+47045,TN,Dyer County,RUCC_2023,6
+47045,TN,Dyer County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47047,TN,Fayette County,Population_2020,41990
+47047,TN,Fayette County,RUCC_2023,1
+47047,TN,Fayette County,Description,Metro - Counties in metro areas of 1 million population or more
+47049,TN,Fentress County,Population_2020,18489
+47049,TN,Fentress County,RUCC_2023,8
+47049,TN,Fentress County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47051,TN,Franklin County,Population_2020,42774
+47051,TN,Franklin County,RUCC_2023,7
+47051,TN,Franklin County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+47053,TN,Gibson County,Population_2020,50429
+47053,TN,Gibson County,RUCC_2023,3
+47053,TN,Gibson County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47055,TN,Giles County,Population_2020,30346
+47055,TN,Giles County,RUCC_2023,6
+47055,TN,Giles County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47057,TN,Grainger County,Population_2020,23527
+47057,TN,Grainger County,RUCC_2023,2
+47057,TN,Grainger County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47059,TN,Greene County,Population_2020,70152
+47059,TN,Greene County,RUCC_2023,4
+47059,TN,Greene County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+47061,TN,Grundy County,Population_2020,13529
+47061,TN,Grundy County,RUCC_2023,8
+47061,TN,Grundy County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47063,TN,Hamblen County,Population_2020,64499
+47063,TN,Hamblen County,RUCC_2023,3
+47063,TN,Hamblen County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47065,TN,Hamilton County,Population_2020,366207
+47065,TN,Hamilton County,RUCC_2023,2
+47065,TN,Hamilton County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47067,TN,Hancock County,Population_2020,6662
+47067,TN,Hancock County,RUCC_2023,8
+47067,TN,Hancock County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47069,TN,Hardeman County,Population_2020,25462
+47069,TN,Hardeman County,RUCC_2023,6
+47069,TN,Hardeman County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47071,TN,Hardin County,Population_2020,26831
+47071,TN,Hardin County,RUCC_2023,6
+47071,TN,Hardin County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47073,TN,Hawkins County,Population_2020,56721
+47073,TN,Hawkins County,RUCC_2023,2
+47073,TN,Hawkins County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47075,TN,Haywood County,Population_2020,17864
+47075,TN,Haywood County,RUCC_2023,6
+47075,TN,Haywood County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47077,TN,Henderson County,Population_2020,27842
+47077,TN,Henderson County,RUCC_2023,6
+47077,TN,Henderson County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47079,TN,Henry County,Population_2020,32199
+47079,TN,Henry County,RUCC_2023,7
+47079,TN,Henry County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+47081,TN,Hickman County,Population_2020,24925
+47081,TN,Hickman County,RUCC_2023,1
+47081,TN,Hickman County,Description,Metro - Counties in metro areas of 1 million population or more
+47083,TN,Houston County,Population_2020,8283
+47083,TN,Houston County,RUCC_2023,8
+47083,TN,Houston County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47085,TN,Humphreys County,Population_2020,18990
+47085,TN,Humphreys County,RUCC_2023,8
+47085,TN,Humphreys County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47087,TN,Jackson County,Population_2020,11617
+47087,TN,Jackson County,RUCC_2023,8
+47087,TN,Jackson County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47089,TN,Jefferson County,Population_2020,54683
+47089,TN,Jefferson County,RUCC_2023,3
+47089,TN,Jefferson County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47091,TN,Johnson County,Population_2020,17948
+47091,TN,Johnson County,RUCC_2023,8
+47091,TN,Johnson County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47093,TN,Knox County,Population_2020,478971
+47093,TN,Knox County,RUCC_2023,2
+47093,TN,Knox County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47095,TN,Lake County,Population_2020,7005
+47095,TN,Lake County,RUCC_2023,9
+47095,TN,Lake County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+47097,TN,Lauderdale County,Population_2020,25143
+47097,TN,Lauderdale County,RUCC_2023,6
+47097,TN,Lauderdale County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47099,TN,Lawrence County,Population_2020,44159
+47099,TN,Lawrence County,RUCC_2023,6
+47099,TN,Lawrence County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47101,TN,Lewis County,Population_2020,12582
+47101,TN,Lewis County,RUCC_2023,8
+47101,TN,Lewis County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47103,TN,Lincoln County,Population_2020,35319
+47103,TN,Lincoln County,RUCC_2023,6
+47103,TN,Lincoln County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47105,TN,Loudon County,Population_2020,54886
+47105,TN,Loudon County,RUCC_2023,2
+47105,TN,Loudon County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47107,TN,McMinn County,Population_2020,53276
+47107,TN,McMinn County,RUCC_2023,4
+47107,TN,McMinn County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+47109,TN,McNairy County,Population_2020,25866
+47109,TN,McNairy County,RUCC_2023,8
+47109,TN,McNairy County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47111,TN,Macon County,Population_2020,25216
+47111,TN,Macon County,RUCC_2023,1
+47111,TN,Macon County,Description,Metro - Counties in metro areas of 1 million population or more
+47113,TN,Madison County,Population_2020,98823
+47113,TN,Madison County,RUCC_2023,3
+47113,TN,Madison County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47115,TN,Marion County,Population_2020,28837
+47115,TN,Marion County,RUCC_2023,2
+47115,TN,Marion County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47117,TN,Marshall County,Population_2020,34318
+47117,TN,Marshall County,RUCC_2023,6
+47117,TN,Marshall County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47119,TN,Maury County,Population_2020,100974
+47119,TN,Maury County,RUCC_2023,1
+47119,TN,Maury County,Description,Metro - Counties in metro areas of 1 million population or more
+47121,TN,Meigs County,Population_2020,12758
+47121,TN,Meigs County,RUCC_2023,8
+47121,TN,Meigs County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47123,TN,Monroe County,Population_2020,46250
+47123,TN,Monroe County,RUCC_2023,6
+47123,TN,Monroe County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47125,TN,Montgomery County,Population_2020,220069
+47125,TN,Montgomery County,RUCC_2023,2
+47125,TN,Montgomery County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47127,TN,Moore County,Population_2020,6461
+47127,TN,Moore County,RUCC_2023,9
+47127,TN,Moore County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+47129,TN,Morgan County,Population_2020,21035
+47129,TN,Morgan County,RUCC_2023,2
+47129,TN,Morgan County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47131,TN,Obion County,Population_2020,30787
+47131,TN,Obion County,RUCC_2023,7
+47131,TN,Obion County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+47133,TN,Overton County,Population_2020,22511
+47133,TN,Overton County,RUCC_2023,9
+47133,TN,Overton County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+47135,TN,Perry County,Population_2020,8366
+47135,TN,Perry County,RUCC_2023,9
+47135,TN,Perry County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+47137,TN,Pickett County,Population_2020,5001
+47137,TN,Pickett County,RUCC_2023,9
+47137,TN,Pickett County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+47139,TN,Polk County,Population_2020,17544
+47139,TN,Polk County,RUCC_2023,3
+47139,TN,Polk County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47141,TN,Putnam County,Population_2020,79854
+47141,TN,Putnam County,RUCC_2023,4
+47141,TN,Putnam County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+47143,TN,Rhea County,Population_2020,32870
+47143,TN,Rhea County,RUCC_2023,6
+47143,TN,Rhea County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47145,TN,Roane County,Population_2020,53404
+47145,TN,Roane County,RUCC_2023,2
+47145,TN,Roane County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47147,TN,Robertson County,Population_2020,72803
+47147,TN,Robertson County,RUCC_2023,1
+47147,TN,Robertson County,Description,Metro - Counties in metro areas of 1 million population or more
+47149,TN,Rutherford County,Population_2020,341486
+47149,TN,Rutherford County,RUCC_2023,1
+47149,TN,Rutherford County,Description,Metro - Counties in metro areas of 1 million population or more
+47151,TN,Scott County,Population_2020,21850
+47151,TN,Scott County,RUCC_2023,8
+47151,TN,Scott County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47153,TN,Sequatchie County,Population_2020,15826
+47153,TN,Sequatchie County,RUCC_2023,2
+47153,TN,Sequatchie County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47155,TN,Sevier County,Population_2020,98380
+47155,TN,Sevier County,RUCC_2023,4
+47155,TN,Sevier County,Description,"Nonmetro - Urban population of 20,000 or more, adjacent to a metro area"
+47157,TN,Shelby County,Population_2020,929744
+47157,TN,Shelby County,RUCC_2023,1
+47157,TN,Shelby County,Description,Metro - Counties in metro areas of 1 million population or more
+47159,TN,Smith County,Population_2020,19904
+47159,TN,Smith County,RUCC_2023,1
+47159,TN,Smith County,Description,Metro - Counties in metro areas of 1 million population or more
+47161,TN,Stewart County,Population_2020,13657
+47161,TN,Stewart County,RUCC_2023,2
+47161,TN,Stewart County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47163,TN,Sullivan County,Population_2020,158163
+47163,TN,Sullivan County,RUCC_2023,2
+47163,TN,Sullivan County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47165,TN,Sumner County,Population_2020,196281
+47165,TN,Sumner County,RUCC_2023,1
+47165,TN,Sumner County,Description,Metro - Counties in metro areas of 1 million population or more
+47167,TN,Tipton County,Population_2020,60970
+47167,TN,Tipton County,RUCC_2023,1
+47167,TN,Tipton County,Description,Metro - Counties in metro areas of 1 million population or more
+47169,TN,Trousdale County,Population_2020,11615
+47169,TN,Trousdale County,RUCC_2023,1
+47169,TN,Trousdale County,Description,Metro - Counties in metro areas of 1 million population or more
+47171,TN,Unicoi County,Population_2020,17928
+47171,TN,Unicoi County,RUCC_2023,3
+47171,TN,Unicoi County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47173,TN,Union County,Population_2020,19802
+47173,TN,Union County,RUCC_2023,2
+47173,TN,Union County,Description,"Metro - Counties in metro areas of 250,000 to 1 million population"
+47175,TN,Van Buren County,Population_2020,6168
+47175,TN,Van Buren County,RUCC_2023,9
+47175,TN,Van Buren County,Description,"Nonmetro - Urban population of fewer than 5,000, not adjacent to a metro area"
+47177,TN,Warren County,Population_2020,40953
+47177,TN,Warren County,RUCC_2023,6
+47177,TN,Warren County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47179,TN,Washington County,Population_2020,133001
+47179,TN,Washington County,RUCC_2023,3
+47179,TN,Washington County,Description,"Metro - Counties in metro areas of fewer than 250,000 population"
+47181,TN,Wayne County,Population_2020,16232
+47181,TN,Wayne County,RUCC_2023,8
+47181,TN,Wayne County,Description,"Nonmetro - Urban population of fewer than 5,000, adjacent to a metro area"
+47183,TN,Weakley County,Population_2020,32902
+47183,TN,Weakley County,RUCC_2023,6
+47183,TN,Weakley County,Description,"Nonmetro - Urban population of 5,000 to 20,000, adjacent to a metro area"
+47185,TN,White County,Population_2020,27351
+47185,TN,White County,RUCC_2023,7
+47185,TN,White County,Description,"Nonmetro - Urban population of 5,000 to 20,000, not adjacent to a metro area"
+47187,TN,Williamson County,Population_2020,247726
+47187,TN,Williamson County,RUCC_2023,1
+47187,TN,Williamson County,Description,Metro - Counties in metro areas of 1 million population or more
+47189,TN,Wilson County,Population_2020,147737
+47189,TN,Wilson County,RUCC_2023,1
+47189,TN,Wilson County,Description,Metro - Counties in metro areas of 1 million population or more
